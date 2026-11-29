@@ -42,6 +42,12 @@ export default function RegionalPageTemplate({
   ).filter((s) => s !== slug);
 
   const regionName = slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1);
+  const priorityCity = slug === "jakarta" || slug === "depok" || slug === "tangerang";
+  const purchaseContext = slug === "tangerang"
+    ? (isEn ? "Our physical factory is in Cisauk, Tangerang Regency. Confirm pickup or delivery arrangements before ordering." : "Pabrik fisik berada di Cisauk, Kabupaten Tangerang. Konfirmasi jadwal pengambilan atau pengiriman sebelum memesan.")
+    : slug === "jakarta"
+      ? (isEn ? "We supply all five Jakarta municipalities from Cisauk. For sites with restricted truck access, confirm the delivery route and offloading point." : "Pengiriman dari Cisauk melayani lima kota administrasi Jakarta. Jika akses truk terbatas, konfirmasikan rute dan titik penurunan barang.")
+      : (isEn ? "For residential projects in Depok, confirm the delivery address, access width and offloading area before ordering." : "Untuk proyek hunian di Depok, konfirmasi alamat, lebar akses kendaraan dan area penurunan sebelum pemesanan.");
 
   const customFaqsId = [
     {
@@ -128,10 +134,38 @@ export default function RegionalPageTemplate({
       <JsonLd page={schemaPage} lang={lang} faqs={faqsToRender} />
 
       <PageHero
+        variant={priorityCity ? "sales" : "default"}
+        compactMobile={priorityCity}
         eyebrow={data.eyebrow}
         title={data.h1}
-        description={data.heroDesc}
-      />
+        description={priorityCity ? (isEn ? "Factory-direct paving blocks from Cisauk, with delivery and optional installation for your project." : "Paving block langsung dari pabrik Cisauk. Gratis kirim & penurunan Jabodetabek, tersedia jasa pasang sesuai kebutuhan.") : data.heroDesc}
+      >
+        {priorityCity && (
+          <div className="space-y-3 text-white">
+            <p className="text-sm">{isEn ? "Material starts from" : "Harga material mulai"} <strong className="block text-3xl font-heading">{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong></p>
+            <a id={`regional-${slug}-hero-whatsapp`} href={getWhatsAppUrl("primary", slug, lang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#166534] px-6 py-3 font-bold text-white hover:bg-[#14532d] focus-visible:ring-2 focus-visible:ring-white">
+              <MessageSquare className="w-5 h-5" aria-hidden="true" />
+              {isEn ? "Check Price & Stock" : "Cek Harga & Stok via WhatsApp"}
+            </a>
+            <p className="text-xs text-slate-200">{BUSINESS_FACTS.pricing.scope[lang]}</p>
+          </div>
+        )}
+      </PageHero>
+
+      {priorityCity && (
+        <section aria-labelledby="regional-buying-guide" className="bg-white border-b border-stone-200 py-8 sm:py-10">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 id="regional-buying-guide" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{isEn ? `Ordering paving blocks for ${regionName}` : `Cara membeli paving block untuk ${regionName}`}</h2>
+            <p className="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed">{purchaseContext}</p>
+            <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
+              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Price per m² & cost example" : "Harga per m² & contoh perhitungan"}</Link>
+              <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See actual factory documentation" : "Lihat dokumentasi pabrik asli"}</Link>
+            </div>
+            <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations for examples, not proof of work in a specific city." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan sebagai referensi, bukan klaim proyek di kota tertentu."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
+          </div>
+        </section>
+      )}
 
       {/* Factual Factory Origin & Logistics Transparency Banner */}
       <section className="bg-surface border-b border-stone-200/40 py-12 sm:py-16">
@@ -155,6 +189,7 @@ export default function RegionalPageTemplate({
                 <p className="text-slate-600 text-sm sm:text-base font-sans leading-relaxed mb-4">
                   {data.factoryContextNotice}
                 </p>
+                {priorityCity && <p className="mb-4 text-slate-600 text-sm sm:text-base leading-relaxed">{data.heroDesc}</p>}
                 <div className="flex flex-wrap items-center gap-y-2 gap-x-6 text-xs sm:text-sm text-slate-700 font-semibold">
                   <span className="inline-flex items-center gap-1.5">
                     <MapPin className="w-4 h-4 text-primary" aria-hidden="true" />
