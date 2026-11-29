@@ -555,7 +555,7 @@ export const REGIONAL_PAGES_DATA: Record<
     id: {
       slug: "jakarta",
       eyebrow: "PRODUSEN & SUPPLIER PAVING BLOCK",
-      h1: "Supplier Paving Block Jakarta & Jasa Pemasangan",
+      h1: "Jual Paving Block Jakarta & Jasa Pasang",
       heroDesc:
         "Kaha Block melayani supplier dan jual paving block/conblock untuk Jakarta langsung dari fasilitas produksi di Cisauk, Kabupaten Tangerang, sekaligus jasa pasang paving block dan pekerjaan kontraktor untuk Jakarta Selatan, Jakarta Timur, Jakarta Barat, Jakarta Utara, dan Jakarta Pusat. Layanan ditujukan untuk rumah tinggal, carport, perumahan, ruko, kantor, area parkir, pergudangan, fasilitas umum, serta kebutuhan proyek yang memerlukan pengadaan material dan pemasangan dalam satu koordinasi.",
       factoryContextNotice:
@@ -799,7 +799,7 @@ export const REGIONAL_PAGES_DATA: Record<
     id: {
       slug: "tangerang",
       eyebrow: "PABRIK UTAMA & SUPPLIER DIRECT",
-      h1: "Pabrik & Supplier Paving Block Tangerang + Jasa Pasang",
+      h1: "Pabrik & Jual Paving Block Tangerang",
       heroDesc:
         "PT Kaha Sukses Mandiri (Kaha Block) mengoperasikan fasilitas produksi seluas 9.080 m² di Cisauk, Kabupaten Tangerang. Kami melayani pabrik/supplier, jual dan pengadaan paving block/conblock, konsultasi harga sesuai spesifikasi dan volume, pengiriman, serta jasa pasang untuk Kabupaten Tangerang, Kota Tangerang, Tangerang Selatan, dan Cisauk.",
       factoryContextNotice:
@@ -1193,7 +1193,7 @@ export const REGIONAL_PAGES_DATA: Record<
     id: {
       slug: "depok",
       eyebrow: "PRODUSEN & SUPPLIER PAVING BLOCK",
-      h1: "Supplier Paving Block Depok & Jasa Pemasangan",
+      h1: "Jual Paving Block Depok & Jasa Pasang",
       heroDesc:
         "Kaha Block menyediakan pengadaan paving block presisi langsung dari fasilitas pabrik di Cisauk, Kabupaten Tangerang, untuk melayani kebutuhan proyek perumahan, ruko komersial, dan jalan lingkungan di wilayah Kota Depok.",
       factoryContextNotice:

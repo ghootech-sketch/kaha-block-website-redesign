@@ -172,9 +172,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaJakarta: {
     path: "/area-layanan/jakarta",
     id: {
-      title: "Supplier & Vendor Paving Block Jakarta + Jasa Pasang | KAHA BLOCK",
+      title: "Jual Paving Block Jakarta & Jasa Pasang | Kaha Block",
       description:
-        "Supplier dan vendor paving block/conblock untuk proyek Jakarta langsung dari pabrik Cisauk. Melayani pengadaan material, harga proyek, jasa pasang, pengiriman dan penurunan.",
+        "Jual paving block Jakarta mulai Rp90.000/m² untuk material. Kirim langsung dari pabrik Cisauk, gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
     },
     en: {
       title: "Paving Block Supplier Jakarta & Installation | KAHA BLOCK",
@@ -185,9 +185,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaTangerang: {
     path: "/area-layanan/tangerang",
     id: {
-      title: "Pabrik, Supplier & Vendor Paving Block Tangerang | KAHA BLOCK",
+      title: "Pabrik & Jual Paving Block Tangerang | Kaha Block",
       description:
-        "Pabrik, supplier dan vendor paving block/conblock di Cisauk Tangerang. Melayani pengadaan proyek, mutu K-250/K-300/K-400, harga material dan jasa pasang Tangerang Raya.",
+        "Pabrik dan jual paving block Tangerang di Cisauk. Material mulai Rp90.000/m², pilihan K-250/K-300/K-400 sesuai produk, gratis kirim Jabodetabek.",
     },
     en: {
       title: "Paving Block Factory Tangerang & Installation | KAHA BLOCK",
@@ -211,9 +211,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaDepok: {
     path: "/area-layanan/depok",
     id: {
-      title: "Supplier & Vendor Paving Block Depok + Jasa Pasang | KAHA BLOCK",
+      title: "Jual Paving Block Depok & Jasa Pasang | Kaha Block",
       description:
-        "Supplier dan vendor paving block/conblock untuk proyek Depok, pilihan mutu K-250/K-300/K-400, jasa pasang, serta pengiriman langsung dari pabrik Cisauk.",
+        "Jual paving block Depok mulai Rp90.000/m² untuk material. Pengiriman dari pabrik Cisauk, gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
     },
     en: {
       title: "Paving Block Supplier Depok & Installation | KAHA BLOCK",

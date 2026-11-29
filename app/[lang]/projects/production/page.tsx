@@ -98,6 +98,7 @@ export default async function ProductionGalleryPage({
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
             <a href="https://maps.google.com/maps?cid=18157894041875342625" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{currentLang === "en" ? "Factory on Google Maps" : "Lokasi pabrik Kaha Block di Google Maps"}</a>
             <Link href={"/" + currentLang + "/harga-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Material pricing" : "Harga paving block langsung pabrik"}</Link>
+            <Link href={`/${currentLang}/area-layanan/tangerang`} className="text-primary hover:underline">{currentLang === "en" ? "Paving block supply across Tangerang" : "Jual paving block Tangerang dari pabrik Cisauk"}</Link>
             <Link href={"/" + currentLang + "/jasa-pemasangan-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Installation services" : "Jasa pasang paving block"}</Link>
           </div>
         </div>
