@@ -52,11 +52,12 @@ export default async function Products({
 
       <PageHero
         variant="sales"
+        compactMobile
         eyebrow={dict.eyebrow}
         title={dict.title}
         description={
           <>
-            {dict.specs}
+            {currentLang === "id" ? "Paving block langsung pabrik Cisauk: pilihan model, ketebalan 6/8/10 cm dan mutu sesuai kebutuhan proyek." : "Factory-direct paving blocks: choose models, 6/8/10 cm thicknesses and concrete grades for your project."}
             <br />
             <span className="text-accent font-bold block mt-2">{dict.availability}</span>
           </>
@@ -65,10 +66,7 @@ export default async function Products({
       >
         <SalesHeroActions lang={currentLang} topic="products" />
       </PageHero>
-      <LandingProof lang={currentLang} />
-      <ColorLandingLink lang={currentLang} />
-
-      <section className="bg-dark text-white border-b border-stone-800 py-8 sm:py-10">
+      <section className="bg-dark text-white border-b border-stone-800 py-5 sm:py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
             <div>
@@ -77,22 +75,25 @@ export default async function Products({
               </span>
               <h2 className="mt-2 text-xl sm:text-2xl font-bold font-heading">
                 {currentLang === "id"
-                  ? "Cari harga per m², per biji, mutu atau biaya pasang?"
-                  : "Looking for price per m², unit, grade or installation cost?"}
+                  ? "Harga paving block per m², pilihan model & stok"
+                  : "Paving block price per m², models & stock"}
               </h2>
               <p className="mt-2 text-sm text-slate-300">
                 {currentLang === "id"
-                  ? "Material mulai " + BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id + "*. Bandingkan harga dengan model, ketebalan, mutu dan ruang lingkup yang sama."
-                  : "Material starts from " + BUSINESS_FACTS.pricing.materialStartingPriceDisplay.en + "*. Compare quotations using the same model, thickness, grade and work scope."}
+                  ? "Material mulai " + BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id + "*. Harga akhir mengikuti model, ketebalan, mutu, volume dan lokasi. Jasa pasang dihitung terpisah."
+                  : "Material starts from " + BUSINESS_FACTS.pricing.materialStartingPriceDisplay.en + "*. Final price depends on model, thickness, grade, volume and location. Installation is quoted separately."}
               </p>
             </div>
             <div className="flex flex-col gap-3 shrink-0">
-              <a href={getWhatsAppUrl("primary", "products", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-primary px-6 py-3 font-bold text-white hover:bg-primary-hover focus-visible:ring-2 focus-visible:ring-white">{currentLang === "id" ? "Tanyakan Harga & Stok Produk" : "Ask About Product Price & Stock"}</a>
+              <a id="catalog-price-whatsapp" href={getWhatsAppUrl("primary", "products", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#166534] px-6 py-3 font-bold text-white hover:bg-[#14532d] focus-visible:ring-2 focus-visible:ring-white">{currentLang === "id" ? "Tanyakan Harga & Stok Produk" : "Ask About Product Price & Stock"}</a>
+              <a href="#catalog-models" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-white/30 px-4 text-sm font-semibold text-white hover:bg-white/10">{currentLang === "id" ? "Lihat Model & Spesifikasi" : "Browse Models & Specifications"}</a>
               <Link href={`/${currentLang}/harga-paving-block`} className="text-sm text-white underline text-center">{currentLang === "id" ? "Baca panduan harga" : "Read the pricing guide"}</Link>
             </div>
           </div>
         </div>
       </section>
+      <LandingProof lang={currentLang} />
+      <ColorLandingLink lang={currentLang} />
 
       <div className="bg-white px-4 pt-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
@@ -103,7 +104,7 @@ export default async function Products({
       {/* =========================================================================
           1. PRODUCT NAVIGATOR (White Canvas)
          ========================================================================= */}
-      <section className="bg-white border-b border-stone-200/40 py-16 sm:py-20 lg:py-28">
+      <section id="catalog-models" className="scroll-mt-28 bg-white border-b border-stone-200/40 py-8 sm:py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Product Navigator Panel */}
           {dict.navigator && (
@@ -162,7 +163,7 @@ export default async function Products({
       {/* =========================================================================
           2. PRODUCT GRID SECTION (Surface Background)
          ========================================================================= */}
-      <section className="bg-surface border-b border-stone-200/40 py-16 sm:py-20 lg:py-28">
+      <section className="bg-surface border-b border-stone-200/40 py-8 sm:py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {products.map((product, index) => {
@@ -247,6 +248,7 @@ export default async function Products({
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5 text-accent" aria-hidden="true" />
                       </Link>
                       <a 
+                        id={`catalog-product-whatsapp-${product.slug}`}
                         href={getWhatsAppUrl("primary", `product:${product.name}`, currentLang)} 
                         target="_blank" 
                         rel="noopener noreferrer"
@@ -331,6 +333,7 @@ export default async function Products({
                 {currentLang === "en" ? BUSINESS_FACTS.pricing.scope.en : BUSINESS_FACTS.pricing.scope.id}
               </p>
               <a
+                id="catalog-project-price-whatsapp"
                 href={getWhatsAppUrl("primary", "pricing", currentLang)}
                 target="_blank"
                 rel="noopener noreferrer"

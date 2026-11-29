@@ -25,8 +25,9 @@ export default function PageHero({
   const {
     props: { srcSet: desktopSrcSet },
   } = getImageProps({ ...common, src: "/images/hero/hero-main.webp" });
-  const { props: mobileProps } = getImageProps({ ...common, src: "/images/hero/hero-mobile.webp" });
-  const mobileFallbackSrc = variant === "sales" ? "/images/hero/hero-mobile.webp" : "/_next/image?url=%2Fimages%2Fhero%2Fhero-mobile.webp&w=750&q=75";
+  const mobileSource = variant === "sales" ? "/images/hero/hero-mobile-sales.webp" : "/images/hero/hero-mobile.webp";
+  const { props: mobileProps } = getImageProps({ ...common, src: mobileSource });
+  const mobileFallbackSrc = variant === "sales" ? mobileSource : "/_next/image?url=%2Fimages%2Fhero%2Fhero-mobile.webp&w=750&q=75";
 
   return (
     <>
@@ -35,7 +36,7 @@ export default function PageHero({
         rel="preload"
         as="image"
         media="(max-width: 767px)"
-        href={variant === "sales" ? "/images/hero/hero-mobile.webp" : undefined}
+        href={variant === "sales" ? mobileSource : undefined}
         imageSrcSet={mobileProps.srcSet}
         imageSizes="100vw"
         fetchPriority="high"
