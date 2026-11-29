@@ -7,6 +7,7 @@ interface PageHeroProps {
   description?: string | React.ReactNode;
   children?: React.ReactNode;
   variant?: "default" | "sales";
+  compactMobile?: boolean;
   // Retained for API compatibility but ignored to enforce Homepage visual consistency
   backgroundImage?: string;
   mobileBackgroundImage?: string;
@@ -18,6 +19,7 @@ export default function PageHero({
   description,
   children,
   variant = "default",
+  compactMobile = false,
 }: PageHeroProps) {
   const common = { unoptimized: variant === "sales", alt: "", fill: true, priority: true, className: "object-cover object-center" };
   const {
@@ -50,7 +52,7 @@ export default function PageHero({
 
       <section
         data-navbar-hero="true"
-        className={variant === "sales" ? "relative isolate overflow-hidden bg-dark min-h-[560px] lg:min-h-[620px] flex flex-col justify-center pt-28 sm:pt-32 pb-10 sm:pb-12" : "relative isolate overflow-hidden bg-dark min-h-[580px] sm:min-h-[620px] lg:min-h-[100svh] lg:h-auto flex flex-col justify-center pt-20 sm:pt-24 lg:pt-26 xl:pt-28 pb-6 sm:pb-8 lg:pb-6"}
+        className={variant === "sales" ? (compactMobile ? "relative isolate overflow-hidden bg-dark sm:min-h-[560px] lg:min-h-[620px] flex flex-col justify-center pt-24 sm:pt-32 pb-6 sm:pb-12" : "relative isolate overflow-hidden bg-dark min-h-[560px] lg:min-h-[620px] flex flex-col justify-center pt-28 sm:pt-32 pb-10 sm:pb-12") : "relative isolate overflow-hidden bg-dark min-h-[580px] sm:min-h-[620px] lg:min-h-[100svh] lg:h-auto flex flex-col justify-center pt-20 sm:pt-24 lg:pt-26 xl:pt-28 pb-6 sm:pb-8 lg:pb-6"}
       >
         {/* Background Images */}
         <div className="absolute inset-0 -z-30 pointer-events-none select-none">
