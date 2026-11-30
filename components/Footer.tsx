@@ -66,7 +66,7 @@ export default function Footer({ lang }: { lang: Locale }) {
                 { href: `/${lang}/contact`, label: dict.nav.contact },
               ].map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <Link prefetch={false}
                     href={link.href}
                     className="text-gray-300 hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded py-0.5 inline-flex items-center min-h-[44px]"
                   >

@@ -178,7 +178,7 @@ export default async function Products({
                   id={anchorId}
                 >
                   {/* 3:2 Product Image Container */}
-                  <Link
+                  <Link prefetch={false}
                     href={productDetailUrl}
                     className="relative aspect-[3/2] w-full bg-gray-100 overflow-hidden block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
@@ -201,7 +201,7 @@ export default async function Products({
                   <div className="p-6 sm:p-7 flex-grow flex flex-col justify-between">
                     <div>
                       <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3.5 font-heading">
-                        <Link
+                        <Link prefetch={false}
                           href={productDetailUrl}
                           className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                         >
@@ -240,7 +240,7 @@ export default async function Products({
 
                     {/* Bottom-Aligned CTAs: Detail Specs Link + WhatsApp Order */}
                     <div className="mt-auto pt-3 space-y-2.5">
-                      <Link
+                      <Link prefetch={false}
                         href={productDetailUrl}
                         className="inline-flex items-center justify-center w-full min-h-[40px] bg-slate-50 hover:bg-slate-100 text-slate-800 border border-slate-200/90 rounded-xl font-semibold text-xs sm:text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading"
                       >

@@ -14,6 +14,10 @@ const contentSecurityPolicy = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  // Keep responsive image optimization; reuse cached transformations longer.
+  images: {
+    minimumCacheTTL: 604800,
+  },
   async headers() {
     return [
       {

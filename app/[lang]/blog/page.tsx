@@ -239,7 +239,7 @@ export default async function BlogIndexPage({
 
                   {/* Title */}
                   <h3 className="text-xl md:text-2xl font-light text-slate-900 group-hover:text-accent transition-colors leading-snug mb-3 line-clamp-2 font-heading tracking-tight">
-                    <Link href={`/${currentLang}/blog/${post.slug}`}>
+                    <Link prefetch={false} href={`/${currentLang}/blog/${post.slug}`}>
                       {post.title}
                     </Link>
                   </h3>
@@ -260,7 +260,7 @@ export default async function BlogIndexPage({
                         )}
                       </span>
                     </div>
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/blog/${post.slug}`}
                       className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-900 hover:text-accent transition-colors font-heading"
                     >
