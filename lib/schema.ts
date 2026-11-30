@@ -133,7 +133,7 @@ export function generateStructuredDataGraph({
         availableLanguage: ["id", "en"],
       },
     ],
-    sameAs: [BUSINESS_FACTS.social.instagram, BUSINESS_FACTS.social.facebook, "https://maps.google.com/maps?cid=18157894041875342625"],
+    sameAs: [BUSINESS_FACTS.social.instagram, BUSINESS_FACTS.social.facebook, BUSINESS_FACTS.social.youtube, BUSINESS_FACTS.social.tiktok, BUSINESS_FACTS.maps.googleMapsUrl],
   };
 
   // 2. WebSite Entity

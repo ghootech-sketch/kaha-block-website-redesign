@@ -139,7 +139,9 @@ export const BUSINESS_FACTS = {
   // Verified Online Profiles
   social: {
     instagram: "https://www.instagram.com/kahablock/",
-    facebook: "https://web.facebook.com/richardkahablock.id",
+    facebook: "https://www.facebook.com/richardkahablock.id",
+    youtube: "https://www.youtube.com/@RichardKahaBlockOfficial",
+    tiktok: "https://www.tiktok.com/@kahablocksuksesmandiri",
     facebookProfileText: "Richard Kahablock id",
   },
 } as const;
