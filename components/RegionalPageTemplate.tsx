@@ -47,7 +47,11 @@ export default function RegionalPageTemplate({
     ? (isEn ? "Our physical factory is in Cisauk, Tangerang Regency. Confirm pickup or delivery arrangements before ordering." : "Pabrik fisik berada di Cisauk, Kabupaten Tangerang. Konfirmasi jadwal pengambilan atau pengiriman sebelum memesan.")
     : slug === "jakarta"
       ? (isEn ? "We supply all five Jakarta municipalities from Cisauk. For sites with restricted truck access, confirm the delivery route and offloading point." : "Pengiriman dari Cisauk melayani lima kota administrasi Jakarta. Jika akses truk terbatas, konfirmasikan rute dan titik penurunan barang.")
-      : (isEn ? "For residential projects in Depok, confirm the delivery address, access width and offloading area before ordering." : "Untuk proyek hunian di Depok, konfirmasi alamat, lebar akses kendaraan dan area penurunan sebelum pemesanan.");
+      : slug === "depok"
+        ? (isEn ? "For residential projects in Depok, confirm the delivery address, access width and offloading area before ordering." : "Untuk proyek hunian di Depok, konfirmasi alamat, lebar akses kendaraan dan area penurunan sebelum pemesanan.")
+        : slug === "bekasi"
+          ? (isEn ? "For residential or industrial sites in Bekasi, including Cikarang, send the exact site address, truck access conditions, unloading point and required delivery schedule before requesting a quotation." : "Untuk kebutuhan paving block di Bekasi, termasuk proyek kawasan industri Cikarang, sertakan alamat proyek, akses truk, titik penurunan dan jadwal penerimaan material saat meminta penawaran.")
+          : (isEn ? "For projects in Bogor City or Regency, share the exact address and road access, including any steep or narrow approaches, so the team can discuss delivery and installation requirements." : "Untuk proyek di Kota atau Kabupaten Bogor, sertakan alamat dan kondisi akses jalan, termasuk tanjakan atau jalan sempit jika ada, agar tim dapat mendiskusikan kebutuhan pengiriman dan pemasangan.");
 
   const customFaqsId = [
     {
@@ -152,20 +156,23 @@ export default function RegionalPageTemplate({
         )}
       </PageHero>
 
-      {priorityCity && (
-        <section aria-labelledby="regional-buying-guide" className="bg-white border-b border-stone-200 py-8 sm:py-10">
+      <section aria-labelledby="regional-buying-guide" className="bg-white border-b border-stone-200 py-8 sm:py-10">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <h2 id="regional-buying-guide" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{isEn ? `Ordering paving blocks for ${regionName}` : `Cara membeli paving block untuk ${regionName}`}</h2>
             <p className="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed">{purchaseContext}</p>
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
               <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
-              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Price per m² & cost example" : "Harga per m² & contoh perhitungan"}</Link>
+              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : "Hitung harga material paving block per m²"}</Link>
               <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See actual factory documentation" : "Lihat dokumentasi pabrik asli"}</Link>
+            </div>
+            <p className="mt-4 text-sm text-slate-700"><strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong>{" — "}{BUSINESS_FACTS.pricing.scope[lang]}{" "}{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[lang]}</p>
+            <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+              <Link href={"/" + lang + "/blog/harga-paving-block-conblock-" + slug + "-2026"} className="text-primary hover:underline">{isEn ? "Pricing guide for " + regionName : "Panduan harga paving block " + regionName}</Link>
+              <Link href={"/" + lang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation quotation" : "Minta penawaran jasa pasang paving block"}</Link>
             </div>
             <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations for examples, not proof of work in a specific city." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan sebagai referensi, bukan klaim proyek di kota tertentu."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
           </div>
         </section>
-      )}
 
       {/* Factual Factory Origin & Logistics Transparency Banner */}
       <section className="bg-surface border-b border-stone-200/40 py-12 sm:py-16">
@@ -559,7 +566,7 @@ export default function RegionalPageTemplate({
               href={"/" + lang + "/harga-paving-block"}
               className="mt-4 inline-flex items-center text-sm font-bold text-accent hover:text-white transition-colors"
             >
-              <span>{isEn ? "View Price per m² & Unit Guide" : "Lihat Harga per m², Satuan & Biaya Pasang"}</span>
+              <span>{isEn ? "View Material Price per m²" : "Lihat Harga Material per m²"}</span>
               <ArrowRight className="w-4 h-4 ml-1.5" aria-hidden="true" />
             </Link>
           </ScrollReveal>

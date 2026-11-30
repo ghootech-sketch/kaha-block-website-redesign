@@ -65,11 +65,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/jasa-pemasangan-paving-block": "2026-11-30T00:00:00.000Z",
     "/harga-paving-block": "2026-11-30T00:00:00.000Z",
     "/paving-block-warna": "2026-11-27T00:00:00.000Z",
-    "/area-layanan/jakarta": "2026-10-31T00:00:00.000Z",
-    "/area-layanan/tangerang": "2026-11-23T00:00:00.000Z",
-    "/area-layanan/bekasi": "2026-11-23T00:00:00.000Z",
-    "/area-layanan/depok": "2026-11-23T00:00:00.000Z",
-    "/area-layanan/bogor": "2026-11-23T00:00:00.000Z",
+    "/area-layanan/jakarta": "2026-11-30T00:00:00.000Z",
+    "/area-layanan/tangerang": "2026-11-30T00:00:00.000Z",
+    "/area-layanan/bekasi": "2026-11-30T00:00:00.000Z",
+    "/area-layanan/depok": "2026-11-30T00:00:00.000Z",
+    "/area-layanan/bogor": "2026-11-30T00:00:00.000Z",
   };
 
   // Shared product page template timestamp (commit 838afe61 - shared product detail page evidence update)
