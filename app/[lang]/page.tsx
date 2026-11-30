@@ -194,14 +194,17 @@ export default async function Home({
                 className="text-4xl sm:text-5xl lg:text-[58px] xl:text-[68px] 2xl:text-[76px] font-black tracking-tight font-heading leading-[1.12] sm:leading-[0.92] lg:leading-[0.94] uppercase mb-4 lg:mb-5 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               >
                 <span className="block whitespace-normal sm:whitespace-nowrap">
-                  <span className="text-accent">PAVING</span>{" "}
-                  <span className="text-white">BLOCK</span>
+                  {currentLang === "id" ? (
+                    <span className="text-accent">SUPPLIER</span>
+                  ) : (
+                    <><span className="text-accent">PAVING</span>{" "}<span className="text-white">BLOCK</span></>
+                  )}
                 </span>
                 <span className="block text-white whitespace-normal sm:whitespace-nowrap">
-                  {currentLang === "id" ? "BERKUALITAS" : "PREMIUM QUALITY"}
+                  {currentLang === "id" ? "PAVING BLOCK" : "SUPPLIER"}
                 </span>
                 <span className="block text-white whitespace-normal sm:whitespace-nowrap">
-                  {currentLang === "id" ? "UNTUK INDONESIA" : "FOR INDONESIA"}
+                  {currentLang === "id" ? "JABODETABEK" : "GREATER JAKARTA"}
                 </span>
               </h1>
 
@@ -450,7 +453,7 @@ export default async function Home({
               <span>
                 {currentLang === "en"
                   ? "View More Production Videos"
-                  : "Lihat Video Produksi Lainnya"}
+                  : "Lihat Pabrik & Video Produksi Paving Block"}
               </span>
               <ArrowRight className="w-4 h-4 text-accent" aria-hidden="true" />
             </Link>
@@ -665,8 +668,8 @@ export default async function Home({
                 >
                   <span>
                     {currentLang === "id"
-                      ? "Lihat Panduan Harga per m², Satuan & Jasa Pasang"
-                      : "View Price per m², Unit & Installation Guide"}
+                      ? "Harga Paving Block per Meter & Satuan"
+                      : "Paving Block Price per m² & Unit"}
                   </span>
                   <ArrowRight className="w-4 h-4 ml-1.5" aria-hidden="true" />
                 </Link>
@@ -903,7 +906,7 @@ export default async function Home({
                         href={`/${currentLang}/jasa-pemasangan-paving-block`}
                         className="inline-flex items-center text-accent hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
                       >
-                        <span>{currentLang === "id" ? "Jasa Pemasangan Paving Block" : "Paving Installation Services"}</span>
+                        <span>{currentLang === "id" ? "Jasa Pasang Paving Block" : "Paving Installation Services"}</span>
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                       </Link>
                       <span className="text-white/20 hidden sm:inline" aria-hidden="true">|</span>

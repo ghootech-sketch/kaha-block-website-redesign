@@ -37,12 +37,12 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   home: {
     path: "",
     id: {
-      title: "Pabrik, Supplier & Vendor Paving Block Jabodetabek | KAHA BLOCK",
+      title: "Supplier Paving Block Jabodetabek | KAHA BLOCK",
       description:
-        "PT Kaha Sukses Mandiri (Kaha Block), pabrik, produsen, supplier dan vendor paving block/conblock di Cisauk Tangerang. Melayani pengadaan material proyek dan jasa pasang Jabodetabek.",
+        "Supplier paving block dan conblock langsung dari pabrik Cisauk. Material mulai Rp90.000/m², gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
     },
     en: {
-      title: "KAHA BLOCK - Paving Block Factory & Installation Greater Jakarta",
+      title: "Paving Block Supplier Greater Jakarta | KAHA BLOCK",
       description:
         "Hydraulic paving block manufacturer in Cisauk, Tangerang Regency. Supplying precision concrete blocks and installation services across Greater Jakarta (Jabodetabek).",
     },
@@ -68,7 +68,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
         "Katalog paving block, conblock dan kanstein langsung pabrik Kaha Block Cisauk. Supplier/vendor proyek untuk pengadaan material, spesifikasi, stok dan kebutuhan Jabodetabek.",
     },
     en: {
-      title: "Paving Block Prices & Direct Factory Supplier | KAHA BLOCK",
+      title: "Buy Paving Blocks Direct from Factory | KAHA BLOCK",
       description:
         "Paving block material prices start from Rp90,000/m²*. Direct factory supply from Cisauk with K-250, K-300, K-400 grades and free delivery only within Greater Jakarta.",
     },
