@@ -71,7 +71,7 @@ export default async function HargaPavingBlockPage({
     <>
       <JsonLd page="hargaPaving" lang={currentLang} />
 
-      <PageHero variant="sales" compactMobile eyebrow={data.eyebrow} title={data.h1} description={isEn ? "Direct factory pricing for paving blocks, 6/8/10 cm options and K-250/K-300/K-400 grades. Request a quote for your project." : "Harga langsung pabrik untuk paving block 6/8/10 cm, mutu K-250/K-300/K-400. Cek harga sesuai kebutuhan proyek Anda."}>
+      <PageHero variant="sales" compactMobile eyebrow={data.eyebrow} title={data.h1} description={data.heroDesc}>
         <SalesHeroActions lang={currentLang} topic="pricing" />
       </PageHero>
       <main className="bg-surface">

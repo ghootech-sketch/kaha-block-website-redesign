@@ -264,10 +264,10 @@ export function generateStructuredDataGraph({
       break;
     case "hargaPaving":
       pageType = "WebPage";
-      pageName = isEn ? "Paving Block Price per m², Unit & Installation | Kaha Block" : "Harga Paving Block per m², Satuan & Jasa Pasang | Kaha Block";
+      pageName = isEn ? "Paving Block Material Price per m² | Kaha Block" : "Harga Paving Block per Meter Persegi | Kaha Block";
       pageDescription = isEn
-        ? "Commercial paving block pricing guide covering price per m², unit pricing, concrete grades, thickness options and installation estimates across Greater Jakarta."
-        : "Panduan harga paving block per m²/meter persegi, per biji/satuan, mutu K-250/K-300/K-400, ketebalan 6/8/10 cm dan estimasi jasa pasang Jabodetabek.";
+        ? "Factory-direct paving block material price per m² and material cost calculator. Installation is quoted separately across Greater Jakarta."
+        : "Harga material paving block per m² langsung pabrik dan kalkulator kebutuhan material. Jasa pasang diberikan melalui penawaran terpisah di Jabodetabek.";
       break;
     case "jasaPemasangan":
       pageType = "ItemPage";

@@ -81,14 +81,14 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   hargaPaving: {
     path: "/harga-paving-block",
     id: {
-      title: "Harga Paving Block per Meter (m²) 2026 | Mulai Rp90.000 | KAHA BLOCK",
+      title: "Harga Paving Block per Meter Mulai Rp90.000 | Kaha Block",
       description:
-        "Harga material paving block mulai Rp90.000/m². Cek contoh hitungan kebutuhan, tipe conblock, tebal dan mutu beton. Jasa pasang dihitung terpisah.",
+        "Harga material paving block mulai Rp90.000/m² langsung pabrik Cisauk. Hitung kebutuhan material, gratis kirim dan penurunan Jabodetabek. Jasa pasang ditawarkan terpisah.",
     },
     en: {
-      title: "Paving Block Price per m², Unit & Installation 2026 | KAHA BLOCK",
+      title: "Paving Block Price per m² | Kaha Block",
       description:
-        "Review paving block pricing per m²/unit, K-250/K-300/K-400 grades, 6/8/10 cm thickness options and installation estimates across Greater Jakarta.",
+        "Factory-direct paving block material starts from Rp90,000/m². Estimate material costs, with free delivery and offloading in Greater Jakarta. Installation quoted separately.",
     },
   },
   projects: {

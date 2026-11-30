@@ -30,11 +30,11 @@ export interface PricePageContent {
 export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
   id: {
     eyebrow: "HARGA LANGSUNG PABRIK • JABODETABEK",
-    h1: "Harga Paving Block per m², Satuan & Jasa Pasang",
+    h1: "Harga Paving Block per Meter Persegi",
     heroDesc:
       "Material paving block mulai " +
       BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id +
-      "*. Panduan harga per m² / meter persegi, per biji/satuan, mutu K-250/K-300/K-400, ketebalan 6/8/10 cm, serta biaya jasa pasang untuk proyek Jabodetabek.",
+      "*. Gratis pengiriman dan penurunan barang di Jabodetabek. Harga material sesuai spesifikasi dan volume; biaya jasa pasang diberikan melalui penawaran terpisah.",
     unitTitle: "Cara Membaca Harga Paving Block",
     unitIntro:
       "Saat meminta harga konblok per meter, pastikan satuannya meter persegi (m²), bukan meter panjang. Bandingkan model, ketebalan, mutu, volume, serta cakupan material dan pemasangan yang sama.",
@@ -49,7 +49,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       {
         title: "Harga per biji / satuan",
         desc:
-          "Tidak ada satu harga per biji yang berlaku untuk semua model. Ukuran, daya tutup per m², ketebalan, dan tipe paving menentukan jumlah unit serta harga satuannya.",
+          "Kaha Block mempublikasikan harga material per m², bukan daftar harga per biji. Jumlah unit per m² bergantung pada daya tutup tiap model. Cek spesifikasi produk untuk menghitung kebutuhan material.",
       },
       {
         title: "Harga K-250, K-300 & K-400",
@@ -97,7 +97,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       {
         q: "Apakah harga paving block per biji atau satuan tersedia?",
         a:
-          "Harga satuan bergantung pada model dan daya tutup produk. Karena jumlah unit per m² berbeda antar model, konfirmasikan tipe produk dan jumlah kebutuhan agar perhitungannya tepat.",
+          "Harga yang dipublikasikan Kaha Block adalah harga material per m². Daftar harga per biji tidak tersedia. Jumlah unit per m² berbeda menurut model, sehingga kebutuhan material perlu dikonfirmasi sesuai spesifikasi.",
       },
       {
         q: "Berapa harga paving block K-300, K-250, atau K-400?",
@@ -107,7 +107,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       {
         q: "Berapa biaya jasa pasang paving block per m²?",
         a:
-          "Biaya pemasangan dihitung terpisah berdasarkan kondisi lahan, luas area, kebutuhan perataan dan pemadatan, pola pemasangan, kanstein, akses lokasi, serta ruang lingkup pekerjaan.",
+          "Tarif jasa pasang tidak dipublikasikan sebagai harga tetap. Biaya pemasangan diberikan melalui penawaran terpisah berdasarkan kondisi lahan, luas, perataan dan pemadatan, pola, kanstein, akses, serta lingkup pekerjaan.",
       },
       {
         q: "Apakah Kaha Block melayani harga material sekaligus borongan pemasangan?",
@@ -135,11 +135,11 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
   },
   en: {
     eyebrow: "DIRECT FACTORY PRICING • GREATER JAKARTA",
-    h1: "Paving Block Price per m², Unit & Installation",
+    h1: "Paving Block Material Price per m²",
     heroDesc:
       "Paving block material starts from " +
       BUSINESS_FACTS.pricing.materialStartingPriceDisplay.en +
-      "*. Review square-meter pricing, unit pricing, K-250/K-300/K-400 grades, 6/8/10 cm thickness options, and installation estimates for Greater Jakarta projects.",
+      "*. Free delivery and offloading within Greater Jakarta. Material pricing depends on specifications and volume; installation is quoted separately.",
     unitTitle: "How to Read Paving Block Pricing",
     unitIntro:
       "Buyers may ask for pricing per square meter, per unit, material only, or a complete installation package. Compare quotations using the same unit and scope.",
@@ -154,7 +154,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       {
         title: "Price per unit",
         desc:
-          "There is no single unit price for every paver model. Dimensions, coverage per m², thickness, and profile determine unit quantities and pricing.",
+          "Kaha Block publishes material pricing per m², not a per-piece price list. Unit quantities depend on the coverage of the selected model.",
       },
       {
         title: "K-250, K-300 & K-400 pricing",
@@ -200,7 +200,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       {
         q: "Is paving block pricing available per unit?",
         a:
-          "Unit pricing depends on the selected model and its coverage per square meter. Confirm the product type and required quantity for an accurate calculation.",
+          "Kaha Block publishes material prices per m². A per-piece price list is not available. Confirm the model and coverage to estimate material quantities.",
       },
       {
         q: "How much are K-250, K-300, or K-400 paving blocks?",
@@ -210,7 +210,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       {
         q: "How much does paving block installation cost per m²?",
         a:
-          "Installation is quoted separately according to ground condition, area size, leveling and compaction requirements, laying pattern, curbs, access, and total work scope.",
+          "No fixed installation rate is published. Installation is quoted separately according to ground condition, area, leveling and compaction, pattern, curbs, access and scope.",
       },
       {
         q: "Can Kaha Block quote both materials and installation?",
