@@ -31,6 +31,17 @@ export default function InstallationQuote({ lang }: { lang: Locale }) {
         <label className="grid gap-1 text-sm font-medium">{en ? "Scope *" : "Kebutuhan *"}<select className={field} value={scope} onChange={e => setScope(e.target.value)} required><option value="">{en ? "Select scope" : "Pilih kebutuhan"}</option><option>{en ? "Installation only" : "Jasa pasang saja"}</option><option>{en ? "Materials + installation" : "Material + pemasangan"}</option></select></label>
         <label className="grid gap-1 text-sm font-medium">{en ? "Planned timing (optional)" : "Rencana pengerjaan (opsional)"}<select className={field} value={timing} onChange={e => setTiming(e.target.value)}><option value="">{en ? "To be discussed" : "Bisa didiskusikan"}</option><option>{en ? "Within 1–2 weeks" : "Dalam 1–2 minggu"}</option><option>{en ? "Within 1 month" : "Dalam 1 bulan"}</option><option>{en ? "More than 1 month" : "Lebih dari 1 bulan"}</option></select></label>
       </div>
+      <div className="mt-4 rounded-xl bg-surface border border-slate-200 p-4 text-sm text-slate-700">
+        <h3 className="font-bold text-slate-900">{en ? "What to compare in an installation quotation" : "Rincian penawaran borongan pasang paving block"}</h3>
+        <ul className="mt-2 list-disc pl-5 space-y-1">
+          <li>{en ? "Installation labor per m² and the agreed laying pattern." : "Tenaga pasang per m² dan pola pemasangan yang disepakati."}</li>
+          <li>{en ? "Base preparation, compaction and bedding material if required." : "Persiapan tanah dasar, pemadatan dan material alas jika diperlukan."}</li>
+          <li>{en ? "Pavers and edge restraints if included in the order." : "Paving block dan kanstin apabila termasuk dalam pesanan."}</li>
+        </ul>
+        {scope === (en ? "Materials + installation" : "Material + pemasangan") && Number.isFinite(Number(area)) && Number(area) > 0 && Number.isFinite(Number(area) * BUSINESS_FACTS.pricing.materialStartingPricePerM2) && (
+          <p className="mt-3 border-t border-slate-200 pt-3"><strong>{en ? "Material illustration: " : "Ilustrasi material: "}Rp{new Intl.NumberFormat(en ? "en-US" : "id-ID", { maximumFractionDigits: 0 }).format(Number(area) * BUSINESS_FACTS.pricing.materialStartingPricePerM2)}</strong>. {en ? "Based on the published material starting price only; installation and other work are quoted separately." : "Berdasarkan harga mulai material saja; biaya pemasangan dan pekerjaan lain ditawarkan terpisah."}</p>
+        )}
+      </div>
       <div className="mt-5 flex flex-wrap items-center gap-4">
         {valid ? <a id="installation-project-quote-whatsapp" href={url} target="_blank" rel="noopener noreferrer" className={cta + " bg-[#166534] hover:bg-[#14532d] focus-visible:ring-2 focus-visible:ring-primary"}><MessageSquare className="h-5 w-5" aria-hidden="true"/>{en ? "Request a quote via WhatsApp" : "Minta Penawaran via WhatsApp"}</a> : <button type="button" disabled className={cta + " bg-slate-500 cursor-not-allowed"}>{en ? "Complete required details" : "Lengkapi data proyek"}</button>}
         <a id="installation-consult-whatsapp" href={getWhatsAppUrl("primary", "installation", lang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-semibold text-primary underline">{en ? "Consult without an estimate" : "Konsultasi jika luas belum diketahui"}</a>

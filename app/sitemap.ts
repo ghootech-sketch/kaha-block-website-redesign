@@ -61,9 +61,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about": "2026-11-22T00:00:00.000Z",
     "/projects": "2026-11-22T00:00:00.000Z",
     "/products": "2026-11-27T00:00:00.000Z",
-    "/projects/production": "2026-11-27T00:00:00.000Z",
-    "/jasa-pemasangan-paving-block": "2026-11-27T00:00:00.000Z",
-    "/harga-paving-block": "2026-11-27T00:00:00.000Z",
+    "/projects/production": "2026-11-30T00:00:00.000Z",
+    "/jasa-pemasangan-paving-block": "2026-11-30T00:00:00.000Z",
+    "/harga-paving-block": "2026-11-30T00:00:00.000Z",
     "/paving-block-warna": "2026-11-27T00:00:00.000Z",
     "/area-layanan/jakarta": "2026-10-31T00:00:00.000Z",
     "/area-layanan/tangerang": "2026-11-23T00:00:00.000Z",
@@ -132,8 +132,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  // Significant article-template links added in the 2026-11-27 commercial SEO update.
-  const COMMERCIAL_LINK_UPDATE = new Date("2026-11-27T00:00:00.000Z");
+  // Commercial article links updated on 2026-11-30 to point to the material calculator.
+  const COMMERCIAL_LINK_UPDATE = new Date("2026-11-30T00:00:00.000Z");
   const COMMERCIAL_LINK_ARTICLES = new Set([
     "mutu-beton-k250-k300-k400-paving-block",
     "topi-uskup-pengunci-paving-block-jalan-lingkungan",
@@ -142,7 +142,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]);
   const articleLastModified = (article: { slug: string; updatedAt: string }) => {
     const date = new Date(article.updatedAt + "T00:00:00.000Z");
-    return COMMERCIAL_LINK_ARTICLES.has(article.slug) && date < COMMERCIAL_LINK_UPDATE
+    return (COMMERCIAL_LINK_ARTICLES.has(article.slug) || article.slug.startsWith("harga-paving-block-conblock-") || ["jasa-pasang-paving-block-biaya-borongan-checklist-proyek", "persiapan-sebelum-pemasangan-paving-block"].includes(article.slug)) && date < COMMERCIAL_LINK_UPDATE
       ? COMMERCIAL_LINK_UPDATE
       : date;
   };

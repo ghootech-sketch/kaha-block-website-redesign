@@ -1,4 +1,5 @@
 import { getWhatsAppUrl } from "@/lib/whatsapp";
+import { BUSINESS_FACTS } from "@/lib/business-facts";
 import { dictionaries, isValidLocale, Locale } from "@/lib/dictionary";
 import { constructPageMetadata } from "@/lib/metadata";
 import { notFound } from "next/navigation";
@@ -95,6 +96,13 @@ export default async function ProductionGalleryPage({
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{currentLang === "en" ? "Order paving blocks directly from our Cisauk factory" : "Cari pabrik conblock terdekat? Pesan langsung dari pabrik Cisauk"}</h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">{currentLang === "en" ? "Our factory is at Jl. Cibadak No.7, Suradita, Cisauk, Tangerang Regency. Send your delivery location, required model and area or quantity to confirm production availability and logistics before ordering." : "Pabrik Kaha Block berada di Jl. Cibadak No.7, Suradita, Cisauk, Kabupaten Tangerang. Untuk pembelian langsung dari pabrik, kirim alamat proyek, model paving dan luas atau volume kebutuhan. Tim kami dapat mengonfirmasi ketersediaan produksi, akses pengiriman dan penawaran sebelum pemesanan."}</p>
+          <div className="mt-4 grid gap-2 text-sm text-slate-700 sm:grid-cols-2">
+            <p className="rounded-lg border border-slate-200 p-3">{BUSINESS_FACTS.purchaseTerms.testedQuality[currentLang]}</p>
+            <p className="rounded-lg border border-slate-200 p-3">{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[currentLang]}</p>
+            <p className="rounded-lg border border-slate-200 p-3">{BUSINESS_FACTS.purchaseTerms.minimumOrder[currentLang]}</p>
+            <p className="rounded-lg border border-slate-200 p-3">{BUSINESS_FACTS.purchaseTerms.deliveryTiming[currentLang]}</p>
+          </div>
+          <a id="factory-order-whatsapp" href={getWhatsAppUrl("primary", "quick-quote", currentLang)} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#166534] px-5 py-3 font-bold text-white hover:bg-[#14532d]"><MessageSquare className="h-4 w-4" aria-hidden="true"/>{currentLang === "en" ? "Request factory price and stock" : "Cek Harga & Stok Langsung Pabrik"}</a>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
             <a href="https://maps.google.com/maps?cid=18157894041875342625" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{currentLang === "en" ? "Factory on Google Maps" : "Lokasi pabrik Kaha Block di Google Maps"}</a>
             <Link href={"/" + currentLang + "/harga-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Material pricing" : "Harga paving block langsung pabrik"}</Link>

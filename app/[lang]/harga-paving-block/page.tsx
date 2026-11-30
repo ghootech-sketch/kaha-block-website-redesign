@@ -1,3 +1,4 @@
+import MaterialEstimate from "@/components/MaterialEstimate";
 import ColorLandingLink from "@/components/ColorLandingLink";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -76,19 +77,10 @@ export default async function HargaPavingBlockPage({
       <main className="bg-surface">
         <section className="bg-white border-b border-stone-200/50 py-5 sm:py-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-surface border border-slate-200 rounded-2xl p-4 sm:p-7">
-              <h2 className="text-xl font-bold font-heading text-slate-900">{isEn ? "Example material cost for 50 m²" : "Contoh hitung harga paving block per meter persegi (50 m²)"}</h2>
-              <p className="mt-3 text-slate-600 leading-relaxed">
-                {isEn ? "Illustration: 50 m² × " : "Ilustrasi material: 50 m² × "}
-                {BUSINESS_FACTS.pricing.materialStartingPriceDisplay[currentLang]} = Rp{new Intl.NumberFormat(isEn ? "en-US" : "id-ID").format(50 * BUSINESS_FACTS.pricing.materialStartingPricePerM2)}.
-                {" "}{isEn ? "This is an illustrative starting estimate, not a binding quote or the price of every model. Installation, base preparation and additional material are not included." : "Ini hanya ilustrasi berdasarkan harga mulai, bukan penawaran pasti untuk semua model. Jasa pasang, persiapan lahan dan kebutuhan material tambahan belum termasuk."}
-              </p>
-              <p className="mt-3 text-sm text-slate-600">{isEn ? "Compare installation scope before ordering." : "Untuk biaya borongan, pisahkan harga material, pekerjaan dasar, pemasangan dan kanstein dalam penawaran."}{" "}<Link href={"/" + currentLang + "/jasa-pemasangan-paving-block"} className="text-primary font-semibold hover:underline">{isEn ? "View installation services" : "Lihat jasa pasang dan estimasi pekerjaan"}</Link>.</p>
-              <a id="price-estimate-whatsapp" href={getWhatsAppUrl("primary", "price-page", currentLang)} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#166534] px-5 py-3 text-sm font-bold text-white hover:bg-[#14532d] focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
-                <MessageSquare className="w-4 h-4 shrink-0" aria-hidden="true" />
-                {isEn ? "Request My Project Estimate" : "Minta Estimasi Harga Proyek"}
-              </a>
-              <a href="#harga-spesifikasi" className="mt-2 sm:mt-0 sm:ml-4 inline-flex min-h-11 items-center text-sm font-semibold text-primary underline">{isEn ? "See models and thicknesses" : "Lihat model & ketebalan"}</a>
+            <MaterialEstimate lang={currentLang} />
+            <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+              <Link href={"/" + currentLang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Estimate installation scope" : "Estimasi biaya jasa pasang paving block"}</Link>
+              <a href="#harga-spesifikasi" className="text-primary underline">{isEn ? "See models and thicknesses" : "Lihat model & ketebalan"}</a>
             </div>
           </div>
         </section>
