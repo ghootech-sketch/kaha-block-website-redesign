@@ -8,6 +8,8 @@ import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
+import RegionalCatalog from "@/components/RegionalCatalog";
+import { REGIONAL_SUBAREA_IDS } from "@/lib/regional-navigation";
 import {
   MapPin,
   Truck,
@@ -42,7 +44,7 @@ export default function RegionalPageTemplate({
   ).filter((s) => s !== slug);
 
   const regionName = slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1);
-  const priorityCity = slug === "jakarta" || slug === "depok" || slug === "tangerang";
+  const priorityCity = true;
   const purchaseContext = slug === "tangerang"
     ? (isEn ? "Our physical factory is in Cisauk, Tangerang Regency. Confirm pickup or delivery arrangements before ordering." : "Pabrik fisik berada di Cisauk, Kabupaten Tangerang. Konfirmasi jadwal pengambilan atau pengiriman sebelum memesan.")
     : slug === "jakarta"
@@ -55,8 +57,8 @@ export default function RegionalPageTemplate({
 
   const customFaqsId = [
     {
-      q: `Berapa estimasi harga paving block per meter di ${regionName} 2026?`,
-      a: `Harga paving block per meter di ${regionName} pada 2026 bersifat kustom dan tidak memiliki tarif tunggal. Biaya ditentukan oleh beberapa variabel fisik seperti model paving conblock, ketebalan (6 cm, 8 cm, atau 10 cm), mutu beton (K-250, K-300, atau K-400), volume pemesanan, dan lokasi pengiriman. Pengiriman material dikirim langsung dari pabrik utama kami di Cisauk, Kabupaten Tangerang.`,
+      q: `Berapa harga material paving block per m² di ${regionName}?`,
+      a: `Harga material paving block mulai ${BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id}. Harga akhir mengikuti model, ketebalan, mutu beton, volume dan lokasi. Harga jasa pemasangan dihitung terpisah sesuai kondisi proyek. Material berasal dari pabrik Cisauk, Kabupaten Tangerang.`,
     },
     {
       q: `Berapa biaya pasang paving block per meter di ${regionName}?`,
@@ -70,8 +72,8 @@ export default function RegionalPageTemplate({
 
   const customFaqsEn = [
     {
-      q: `What is the estimated paving block price per meter in ${regionName} for 2026?`,
-      a: `The paving block price per square meter in ${regionName} for 2026 is highly customized without a single fixed rate. Pricing is determined by physical variables including the paving model, thickness (6 cm / 8 cm / 10 cm), concrete grade (K-250, K-300, or K-400), order volume, and delivery site. All materials are dispatched directly from our primary manufacturing plant in Cisauk, Tangerang Regency.`,
+      q: `What is the material price per m² in ${regionName}?`,
+      a: `Material starts from ${BUSINESS_FACTS.pricing.materialStartingPriceDisplay.en}. Final pricing depends on model, thickness, grade, volume and site. Installation is quoted separately. Material is supplied from our Cisauk factory in Tangerang Regency.`,
     },
     {
       q: `How much does paving block installation cost per meter in ${regionName}?`,
@@ -142,7 +144,7 @@ export default function RegionalPageTemplate({
         compactMobile={priorityCity}
         eyebrow={data.eyebrow}
         title={data.h1}
-        description={priorityCity ? (isEn ? "Factory-direct paving blocks from Cisauk, with delivery and optional installation for your project." : "Paving block langsung dari pabrik Cisauk. Gratis kirim & penurunan Jabodetabek, tersedia jasa pasang sesuai kebutuhan.") : data.heroDesc}
+        description={isEn ? `Factory-direct paving blocks for ${regionName}, supplied from Cisauk with free delivery and offloading in Jabodetabek. Installation is available by quotation.` : `Jual paving block untuk ${regionName}, langsung dari produsen di Cisauk. Gratis kirim dan penurunan barang di Jabodetabek; tersedia jasa pasang sesuai penawaran.`}
       >
         {priorityCity && (
           <div className="space-y-3 text-white">
@@ -160,6 +162,11 @@ export default function RegionalPageTemplate({
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <h2 id="regional-buying-guide" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{isEn ? `Ordering paving blocks for ${regionName}` : `Cara membeli paving block untuk ${regionName}`}</h2>
             <p className="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed">{purchaseContext}</p>
+            <nav aria-label={isEn ? "Project area" : "Wilayah proyek"} className="mt-4 flex flex-wrap gap-2">
+              {data.subregions.map((sub, idx) => (
+                <a key={sub.name} href={`#${REGIONAL_SUBAREA_IDS[slug][idx]}`} className="rounded-full border border-slate-200 bg-surface px-3 py-2 text-xs sm:text-sm font-semibold text-primary hover:underline">{sub.name}</a>
+              ))}
+            </nav>
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
               <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
               <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : "Hitung harga material paving block per m²"}</Link>
@@ -173,6 +180,8 @@ export default function RegionalPageTemplate({
             <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations for examples, not proof of work in a specific city." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan sebagai referensi, bukan klaim proyek di kota tertentu."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
           </div>
         </section>
+
+      <RegionalCatalog lang={lang} regionName={regionName} />
 
       {/* Factual Factory Origin & Logistics Transparency Banner */}
       <section className="bg-surface border-b border-stone-200/40 py-12 sm:py-16">
@@ -265,7 +274,7 @@ export default function RegionalPageTemplate({
                 href={"/" + lang + "/harga-paving-block"}
                 className="inline-flex items-center rounded-lg border border-slate-200 bg-surface px-4 py-2.5 text-sm font-bold text-slate-800 hover:border-primary hover:text-primary transition-colors"
               >
-                {isEn ? "Price per m² & Unit" : "Harga per m² & Satuan"}
+                {isEn ? "Material Price per m²" : "Harga Material per m²"}
                 <ArrowRight className="w-4 h-4 ml-1.5" aria-hidden="true" />
               </Link>
               <Link
@@ -348,8 +357,9 @@ export default function RegionalPageTemplate({
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
             {data.subregions.map((sub, idx) => (
               <div
-                key={idx}
-                className="bg-white border border-slate-200 rounded-xl p-5 hover:border-primary transition-colors shadow-xs"
+                key={sub.name}
+                id={REGIONAL_SUBAREA_IDS[slug][idx]}
+                className="scroll-mt-28 bg-white border border-slate-200 rounded-xl p-5 hover:border-primary transition-colors shadow-xs"
               >
                 <div className="flex items-center gap-2 mb-2">
                   <MapPin className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
@@ -360,6 +370,11 @@ export default function RegionalPageTemplate({
                 <p className="text-xs text-slate-600 font-sans leading-relaxed">
                   {sub.useCase}
                 </p>
+                <div className="mt-3 flex flex-wrap gap-x-3 gap-y-2 text-xs font-semibold">
+                  <a href="#pilihan-produk" className="text-primary underline">{isEn ? "Choose products" : "Pilih produk"}</a>
+                  <Link prefetch={false} href={`/${lang}/harga-paving-block`} className="text-primary underline">{isEn ? "Material cost" : "Harga material"}</Link>
+                  <Link prefetch={false} href={`/${lang}/jasa-pemasangan-paving-block#estimasi-pemasangan`} className="text-primary underline">{isEn ? "Installation quote" : "Estimasi jasa pasang"}</Link>
+                </div>
               </div>
             ))}
           </div>

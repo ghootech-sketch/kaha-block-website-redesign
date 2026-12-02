@@ -1,3 +1,5 @@
+import { REGIONAL_SUBAREA_IDS } from "@/lib/regional-navigation";
+import { REGIONAL_PAGES_DATA } from "@/lib/local-service-data";
 import { isValidLocale, Locale } from "@/lib/dictionary";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { constructPageMetadata } from "@/lib/metadata";
@@ -149,6 +151,11 @@ export default async function AreaLayananHubPage({
                     <p className="text-slate-600 text-sm font-sans leading-relaxed mb-6">
                       {card.description}
                     </p>
+                    <nav aria-label={card.name} className="mb-5 flex flex-wrap gap-2">
+                      {REGIONAL_PAGES_DATA[card.slug][currentLang].subregions.map((sub, subIndex) => (
+                        <Link key={sub.name} prefetch={false} href={`/${currentLang}/area-layanan/${card.slug}#${REGIONAL_SUBAREA_IDS[card.slug][subIndex]}`} className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-primary hover:underline">{sub.name}</Link>
+                      ))}
+                    </nav>
                   </div>
 
                   <Link
