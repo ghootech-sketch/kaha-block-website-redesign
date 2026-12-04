@@ -58,7 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
    */
   const CORE_ROUTE_LAST_MODIFIED: Record<string, string> = {
     "": "2026-12-04T00:00:00.000Z",
-    "/about": "2026-11-22T00:00:00.000Z",
+    "/about": "2026-12-04T00:00:00.000Z",
     "/projects": "2026-11-22T00:00:00.000Z",
     "/products": "2026-11-30T00:00:00.000Z",
     "/projects/production": "2026-11-30T00:00:00.000Z",

@@ -157,6 +157,11 @@ export default async function About({
                 <p>{dict.overview.p2}</p>
                 <p>{dict.overview.p3}</p>
                 <p className="font-medium text-slate-900">{dict.overview.p4}</p>
+                <div className="rounded-lg border border-stone-200 bg-surface p-4 text-sm">
+                  <h3 className="font-semibold text-slate-900">{isEn ? "Other business division" : "Bidang usaha lainnya"}</h3>
+                  <p className="mt-2">{isEn ? "For architectural aluminium and glass fabrication and installation, visit the PT Kaha Sukses Mandiri aluminium and glass website. Paving block enquiries remain with Kaha Block." : "Untuk kebutuhan fabrikasi dan pemasangan aluminium serta kaca, kunjungi website PT Kaha Sukses Mandiri bidang aluminium dan kaca. Pemesanan paving block tetap ditangani oleh Kaha Block."}</p>
+                  <a href="https://kahasuksesmandiri.com/tentang-kami" className="mt-3 inline-block font-semibold text-primary underline underline-offset-2">PT Kaha Sukses Mandiri — Aluminium &amp; Kaca</a>
+                </div>
               </ScrollReveal>
 
               {/* Highlight Sidebar Card (5 cols) */}
