@@ -917,7 +917,7 @@ export default async function Home({
                         <span>{currentLang === "id" ? "Lihat Area Layanan" : "View Service Areas"}</span>
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                       </Link>
-                      {[{ slug: "tangerang", name: "Tangerang" }, { slug: "depok", name: "Depok" }, { slug: "jakarta", name: "Jakarta" }].map((area) => (
+                      {[{ slug: "tangerang", name: "Tangerang" }, { slug: "depok", name: "Depok" }, { slug: "jakarta", name: "Jakarta" }, { slug: "bekasi", name: "Bekasi" }, { slug: "bogor", name: "Bogor" }].map((area) => (
                         <Link key={area.slug} href={`/${currentLang}/area-layanan/${area.slug}`} className="inline-flex items-center min-h-[36px] text-slate-300 hover:text-white underline underline-offset-4">
                           {currentLang === "id" ? `Paving Block ${area.name}` : `Paving blocks for ${area.name}`}
                         </Link>

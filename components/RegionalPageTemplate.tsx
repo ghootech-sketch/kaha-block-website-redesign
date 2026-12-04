@@ -177,7 +177,7 @@ export default function RegionalPageTemplate({
               <Link href={"/" + lang + "/blog/harga-paving-block-conblock-" + slug + "-2026"} className="text-primary hover:underline">{isEn ? "Pricing guide for " + regionName : "Panduan harga paving block " + regionName}</Link>
               <Link href={"/" + lang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation quotation" : "Minta penawaran jasa pasang paving block"}</Link>
             </div>
-            <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations for examples, not proof of work in a specific city." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan sebagai referensi, bukan klaim proyek di kota tertentu."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
+            <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations to compare models and completed applications." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan untuk membandingkan model dan hasil aplikasi."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
           </div>
         </section>
 
@@ -489,43 +489,40 @@ export default function RegionalPageTemplate({
         </div>
       </section>
 
-      {/* =========================================================================
-          7B. REGIONAL AIO OPERATIONS BLOCK (Answer-First Section)
-         ========================================================================= */}
-      <section className="bg-white py-16 sm:py-20 border-b border-stone-200/40">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ScrollReveal className="flex flex-col gap-6">
-            <h2 className="text-2xl sm:text-3xl font-bold font-heading text-slate-900 tracking-tight">
-              {isEn ? (
-                slug === "tangerang" ? (
-                  "Paving Block Factory Operations & Installation Services in Tangerang"
-                ) : (
-                  `Paving Block Delivery Operations & Installation Services in ${slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1)}`
-                )
-              ) : (
-                slug === "tangerang" ? (
-                  "Operasi Pabrik & Jasa Pemasangan Paving Block Tangerang"
-                ) : (
-                  `Operasi Pengiriman & Jasa Pemasangan Paving Block ${slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1)}`
-                )
-              )}
-            </h2>
-            <p className="text-base sm:text-lg text-slate-600 font-sans leading-relaxed">
-              {isEn ? (
-                slug === "tangerang" ? (
-                  "Kaha Block provides direct manufacturer supply and professional installation services in Tangerang Regency, Tangerang City, and South Tangerang directly from our plant in Cisauk, Tangerang Regency. Operating since 2015, we manufacture K-250, K-300, and K-400 concrete grade paving blocks using fully automatic hydraulic press machinery. We guarantee direct plant shipments and expert contractor support from ground preparation to final compacting."
-                ) : (
-                  `To serve your paving needs in ${slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1)}, all shipments are dispatched directly from our primary manufacturing plant in Cisauk, Tangerang Regency. Kaha Block offers free shipping across the Jabodetabek region with material offloading included, along with turnkey paving block installation services led by our highly experienced team. We ensure consistent high-quality concrete pavers and professional laying standards across all districts in ${slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1)}.`
-                )
-              ) : (
-                slug === "tangerang" ? (
-                  "Kaha Block melayani pengadaan conblock dan jasa pemasangan paving block di Tangerang Raya secara langsung dari fasilitas pabrik kami di Cisauk, Kabupaten Tangerang. Proses produksi menggunakan mesin otomatis hidrolik untuk mutu beton K-250, K-300, dan K-400. Kami melayani pengiriman langsung ke lokasi proyek dengan fasilitas gratis ongkos kirim serta tim kontraktor berpengalaman yang siap menggarap persiapan lahan hingga finishing perkerasan jalan."
-                ) : (
-                  `Untuk melayani kebutuhan di wilayah ${slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1)}, kami melakukan pengiriman langsung dari pabrik utama kami di Cisauk, Kabupaten Tangerang. Pengiriman material ke wilayah Jabodetabek gratis dan sudah termasuk penurunan barang. Kami juga menyediakan layanan kontraktor pemasangan paving block terpadu oleh tim berpengalaman untuk memastikan pasokan conblock berkualitas tinggi dan pengerjaan yang presisi di seluruh kecamatan di ${slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1)}.`
-                )
-              )}
-            </p>
-          </ScrollReveal>
+      <section aria-labelledby="verify-supplier" className="bg-white border-b border-stone-200 py-10 sm:py-14">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 id="verify-supplier" className="text-xl sm:text-3xl font-bold font-heading text-slate-900">{isEn ? `Verify your paving block supplier for ${regionName}` : `Cek pemasok paving block untuk ${regionName}`}</h2>
+          <p className="mt-3 max-w-3xl text-sm sm:text-base text-slate-700">
+            {isEn ? "Kaha Block is the paving block brand of PT Kaha Sukses Mandiri. Manufacturing takes place at our Cisauk factory; the other regions listed are delivery and installation service areas." : "Kaha Block adalah merek paving block PT Kaha Sukses Mandiri. Produksi dilakukan di pabrik Cisauk; wilayah lain merupakan area pengiriman dan pemasangan, bukan lokasi cabang pabrik."}
+          </p>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            <div className="rounded-xl border border-slate-200 bg-surface p-5">
+              <h3 className="font-bold text-slate-900">{isEn ? "Factory identity and product quality" : "Identitas pabrik dan mutu produk"}</h3>
+              <dl className="mt-3 space-y-3 text-sm text-slate-700">
+                <div><dt className="font-semibold">{isEn ? "Factory address" : "Alamat pabrik"}</dt><dd>{isEn ? BUSINESS_FACTS.address.formattedEn : BUSINESS_FACTS.address.formatted}</dd></div>
+                <div><dt className="font-semibold">{isEn ? "Production" : "Produksi"}</dt><dd>{BUSINESS_FACTS.foundingYear} · {BUSINESS_FACTS.operations.facilityAreaDisplay} · {BUSINESS_FACTS.operations.machineryType[lang]}</dd></div>
+                <div><dt className="font-semibold">{isEn ? "Quality evidence" : "Bukti mutu"}</dt><dd>{BUSINESS_FACTS.purchaseTerms.testedQuality[lang]} {isEn ? "Request test results for the product specification being quoted." : "Minta hasil uji untuk spesifikasi produk yang ditawarkan."}</dd></div>
+              </dl>
+              <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
+                <a href={BUSINESS_FACTS.maps.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="text-primary underline">{isEn ? "Check Google Maps and customer reviews" : "Cek lokasi dan ulasan di Google Maps"}</a>
+                <Link prefetch={false} href={`/${lang}/projects/production`} className="text-primary underline">{isEn ? "Factory documentation" : "Dokumentasi pabrik"}</Link>
+                <Link prefetch={false} href={`/${lang}/about`} className="text-primary underline">{isEn ? "Company profile" : "Profil perusahaan"}</Link>
+              </div>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-surface p-5">
+              <h3 className="font-bold text-slate-900">{isEn ? "What to confirm before paying" : "Yang perlu dikonfirmasi sebelum membayar"}</h3>
+              <ul className="mt-3 space-y-3 text-sm text-slate-700">
+                <li>{BUSINESS_FACTS.purchaseTerms.minimumOrder[lang]}</li>
+                <li>{BUSINESS_FACTS.purchaseTerms.deliveryTiming[lang]}</li>
+                <li>{BUSINESS_FACTS.purchaseTerms.payment[lang]}</li>
+                <li>{isEn ? "Confirm product model, grade, thickness, quantity, delivery address and included installation work in the quotation." : "Pastikan model, mutu, ketebalan, volume, alamat kirim dan lingkup pemasangan tercantum dalam penawaran."}</li>
+              </ul>
+              <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
+                <Link prefetch={false} href={`/${lang}/jasa-pemasangan-paving-block#estimasi-pemasangan`} className="text-primary underline">{isEn ? "Installation scope and estimate" : "Estimasi jasa pasang paving block"}</Link>
+                <Link prefetch={false} href={`/${lang}/projects`} className="text-primary underline">{isEn ? "Field documentation" : "Dokumentasi lapangan"}</Link>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
