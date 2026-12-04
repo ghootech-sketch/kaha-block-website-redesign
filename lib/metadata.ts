@@ -146,9 +146,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   jasaPemasangan: {
     path: "/jasa-pemasangan-paving-block",
     id: {
-      title: "Jasa Pasang Paving Block Jabodetabek | KAHA BLOCK",
+      title: "Jasa Pasang & Kontraktor Paving Block Jabodetabek | Kaha Block",
       description:
-        "Jasa pasang paving block dan konblok di Jabodetabek. Pilih tenaga pasang atau borongan material + pemasangan. Lihat dokumentasi dan minta estimasi proyek.",
+        "Jasa pasang paving block dan konblok untuk halaman, parkiran, jalan dan proyek Jabodetabek. Tenaga pasang atau borongan material. Minta estimasi sesuai kondisi lahan.",
     },
     en: {
       title: "Paving Block Installation Contractor Jabodetabek | KAHA BLOCK",
