@@ -59,16 +59,17 @@ export default async function JasaPemasanganPage({
 
       <PageHero
         variant="sales"
+        compactMobile
         eyebrow={isEn ? "FACTORY-DIRECT INSTALLATION CONTRACTOR" : "KONTRAKTOR LANGSUNG PABRIK"}
         title={isEn ? data.h1 : "Jasa Pasang Paving Block Profesional di Jabodetabek"}
         description={isEn ? "Installation-only or material and installation for homes, driveways, parking areas, neighbourhood roads and industrial projects. Request a site-specific quotation." : "Jasa pasang paving block untuk halaman, carport, jalan lingkungan, parkiran dan proyek industri. Pilih tenaga pasang saja atau material sekaligus pemasangan langsung dari Kaha Block."}
       >
         <div className="flex flex-wrap gap-3">
-          <a href="#estimasi-pemasangan" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#166534] hover:bg-[#14532d] px-6 py-3 font-bold text-white focus-visible:ring-2 focus-visible:ring-white">
-            {isEn ? "Request an installation estimate" : "Minta Estimasi Biaya Pemasangan"}
+          <a id="installation-hero-whatsapp" href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center rounded-xl bg-[#166534] hover:bg-[#14532d] px-5 py-3 font-bold text-white focus-visible:ring-2 focus-visible:ring-white">
+            {isEn ? "Ask installation cost on WhatsApp" : "Tanya Harga Borongan via WhatsApp"}
           </a>
-          <a href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-white px-6 py-3 font-bold text-[#166534] hover:bg-slate-100 focus-visible:ring-2 focus-visible:ring-white">
-            {isEn ? "Discuss your installation on WhatsApp" : "Konsultasi Borongan via WhatsApp"}
+          <a href="#estimasi-pemasangan" className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center rounded-xl bg-white px-5 py-3 font-bold text-[#166534] hover:bg-slate-100 focus-visible:ring-2 focus-visible:ring-white">
+            {isEn ? "Estimate installation scope" : "Hitung Kebutuhan Pemasangan"}
           </a>
           <a href="#bukti-pemasangan" className="inline-flex min-h-[52px] items-center justify-center rounded-xl border border-white/60 px-6 py-3 font-semibold text-white hover:bg-white/10">
             {isEn ? "View installation documentation" : "Lihat Dokumentasi Pemasangan"}
@@ -76,6 +77,19 @@ export default async function JasaPemasanganPage({
         </div>
         <p className="mt-3 text-sm text-slate-200">{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[currentLang]}</p>
       </PageHero>
+      <section className="bg-white border-b border-stone-200 py-5 sm:py-8">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-xl font-bold text-slate-900">{isEn ? "Installation price per m²" : "Harga jasa pasang & borongan per m²"}</h2>
+          <p className="mt-2 text-sm text-slate-700">{isEn ? "Choose installation-only or supply and installation. Labour, preparation, compaction and other materials depend on site conditions. Published material starting price is separate." : "Pilih jasa pasang saja atau paket material dan pemasangan. Biaya tenaga, persiapan tanah, pemadatan dan material tambahan mengikuti kondisi lokasi. Harga mulai Rp90.000/m² hanya untuk material paving."}</p>
+          <div className="mt-3 grid grid-cols-2 gap-3">
+            {[
+              {image:"/images/projects/kaha-block-dokumentasi-24.webp", label:isEn?"Site preparation":"Persiapan lahan"},
+              {image:"/images/projects/kaha-block-dokumentasi-03.webp", label:isEn?"Paving application":"Hasil pemasangan"}
+            ].map(item => <figure key={item.image}><div className="relative aspect-[4/3] overflow-hidden rounded-lg"><Image src={item.image} alt={item.label} fill sizes="(max-width: 640px) 46vw, 50vw" className="object-cover" /></div><figcaption className="mt-1 text-xs font-semibold text-slate-700">{item.label}</figcaption></figure>)}
+          </div>
+          <a id="installation-quick-quote-wa" href={getWhatsAppUrl("primary","installation",currentLang)} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-12 items-center rounded-lg bg-[#166534] px-4 py-3 text-sm font-bold text-white">{isEn ? "Send site photo for quotation" : "Kirim Foto Lahan, Minta Penawaran WA"}</a>
+        </div>
+      </section>
 
       <section className="bg-white border-b border-stone-200/40 py-8 sm:py-10">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -1,3 +1,4 @@
+import QuickPavingChoices from "@/components/QuickPavingChoices";
 import ColorLandingLink from "@/components/ColorLandingLink";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { dictionaries, isValidLocale, Locale } from "@/lib/dictionary";
@@ -66,6 +67,7 @@ export default async function Products({
       >
         <SalesHeroActions lang={currentLang} topic="products" />
       </PageHero>
+      <QuickPavingChoices lang={currentLang} catalog />
       <section className="bg-dark text-white border-b border-stone-800 py-5 sm:py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">

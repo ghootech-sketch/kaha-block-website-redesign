@@ -1,3 +1,4 @@
+import QuickPavingChoices from "@/components/QuickPavingChoices";
 import MaterialEstimate from "@/components/MaterialEstimate";
 import ColorLandingLink from "@/components/ColorLandingLink";
 import type { Metadata } from "next";
@@ -75,8 +76,14 @@ export default async function HargaPavingBlockPage({
         <SalesHeroActions lang={currentLang} topic="pricing" />
       </PageHero>
       <main className="bg-surface">
+        <QuickPavingChoices lang={currentLang} />
         <section className="bg-white border-b border-stone-200/50 py-5 sm:py-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-4 rounded-xl border border-stone-200 bg-surface p-4">
+              <h2 className="font-bold text-slate-900">{isEn ? "Material price or installed price?" : "Harga material atau harga borongan?"}</h2>
+              <p className="mt-1 text-sm text-slate-700">{isEn ? "Material budget starts from area × published starting price. For an installed quote, add agreed labor, site preparation and other materials." : "Anggaran awal material = luas × Rp90.000/m². Harga borongan menambahkan tenaga pasang, persiapan lahan dan material pendukung sesuai kebutuhan."}</p>
+              <a id="price-quick-borongan-wa" href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary underline">{isEn ? "Ask installed price directly" : "Tanya harga borongan langsung via WA"}</a>
+            </div>
             <MaterialEstimate lang={currentLang} />
             <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
               <Link href={"/" + currentLang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Estimate installation scope" : "Estimasi biaya jasa pasang paving block"}</Link>
