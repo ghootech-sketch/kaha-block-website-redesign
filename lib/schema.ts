@@ -79,8 +79,8 @@ export function generateStructuredDataGraph({
   const organizationEntity = {
     "@type": ["Organization", "LocalBusiness"],
     "@id": `${baseUrl}/#organization`,
-    name: "PT Kaha Sukses Mandiri",
-    alternateName: "Kaha Block",
+    name: BUSINESS_FACTS.brandName,
+    alternateName: BUSINESS_FACTS.legalName,
     legalName: BUSINESS_FACTS.legalName,
     url: baseUrl,
     logo: {
@@ -107,6 +107,17 @@ export function generateStructuredDataGraph({
       longitude: BUSINESS_FACTS.geo.longitude,
     },
     hasMap: BUSINESS_FACTS.maps.googleMapsUrl,
+    identifier: {
+      "@type": "PropertyValue",
+      propertyID: "Google Maps CID",
+      value: "18157894041875342625",
+    },
+    parentOrganization: {
+      "@type": "Organization",
+      "@id": "https://kahasuksesmandiri.com/#localbusiness",
+      name: BUSINESS_FACTS.legalName,
+      url: "https://kahasuksesmandiri.com",
+    },
     areaServed: [
       { "@type": "AdministrativeArea", name: isEn ? "Greater Jakarta (Jabodetabek)" : "Jabodetabek" },
       { "@type": "AdministrativeArea", name: "DKI Jakarta" },

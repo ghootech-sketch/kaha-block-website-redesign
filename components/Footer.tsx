@@ -85,6 +85,12 @@ export default function Footer({ lang }: { lang: Locale }) {
                 <MapPin className="w-5 h-5 text-accent mr-3 mt-0.5 flex-shrink-0" aria-hidden="true" />
                 <span className="text-gray-300 min-w-0 flex-1 break-words">
                   {lang === "en" ? BUSINESS_FACTS.address.formattedEn : BUSINESS_FACTS.address.formatted}
+                  <a href={BUSINESS_FACTS.maps.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="block mt-1 text-gray-300 underline underline-offset-2 hover:text-white py-2">
+                    {lang === "en" ? "View Kaha Block on Google Maps" : "Lihat lokasi Kaha Block di Google Maps"}
+                  </a>
+                  <a href="https://search.google.com/local/writereview?placeid=ChIJtWieWG7kaS4RIWUpK23M_fs" target="_blank" rel="noopener noreferrer" className="block text-gray-300 underline underline-offset-2 hover:text-white py-2">
+                    {lang === "en" ? "Used our services? Leave a review" : "Sudah menggunakan layanan kami? Berikan ulasan"}
+                  </a>
                 </span>
               </li>
               <li className="flex items-center">
@@ -173,6 +179,10 @@ export default function Footer({ lang }: { lang: Locale }) {
         <div className="border-t border-gray-700 mt-10 sm:mt-12 pt-6 sm:pt-8 flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left text-xs sm:text-sm text-gray-400 font-sans">
           <div className="text-center md:text-left">
             <p>&copy; {currentYear} {dict.footer.rights}</p>
+            <p className="mt-2 text-xs text-gray-300">
+              {lang === "en" ? "Kaha Block is a brand of " : "Kaha Block merupakan brand dari "}
+              <a href="https://kahasuksesmandiri.com/" className="underline underline-offset-2 hover:text-white">PT Kaha Sukses Mandiri</a>.
+            </p>
             <p className="mt-1 text-xs font-normal normal-case tracking-normal text-gray-400">{lang === "en" ? "Website managed by" : "Website dikelola oleh"}{" "}<a href="https://www.ghotech.web.id/id" rel="nofollow" className="inline-flex min-h-6 items-center rounded underline underline-offset-2 hover:text-white focus-visible:outline focus-visible:outline-2">GHO TECH</a></p>
           </div>
           {dict.footer.serviceArea && (
