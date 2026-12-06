@@ -198,9 +198,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaBekasi: {
     path: "/area-layanan/bekasi",
     id: {
-      title: "Supplier & Vendor Paving Block Bekasi + Jasa Pasang | KAHA BLOCK",
+      title: "Jasa Pasang & Supplier Paving Block Bekasi | Kaha Block",
       description:
-        "Supplier dan vendor paving block/conblock untuk Bekasi termasuk Cikarang. Pengadaan proyek langsung pabrik Cisauk, jasa pasang dan pengiriman Jabodetabek.",
+        "Jasa pasang dan borongan paving block Bekasi, Cikarang dan Tambun. Material langsung pabrik Cisauk; estimasi pemasangan berdasarkan luas dan kondisi lahan.",
     },
     en: {
       title: "Paving Block Supplier Bekasi & Installation | KAHA BLOCK",
