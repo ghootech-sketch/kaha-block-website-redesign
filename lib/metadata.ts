@@ -81,7 +81,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   hargaPaving: {
     path: "/harga-paving-block",
     id: {
-      title: "Harga Paving Block per Meter Mulai Rp90.000 | Kaha Block",
+      title: "Harga Paving Block per m² Mulai Rp90.000 | Kaha Block",
       description:
         "Harga material paving block mulai Rp90.000/m² langsung pabrik Cisauk. Hitung kebutuhan material, gratis kirim dan penurunan Jabodetabek. Jasa pasang ditawarkan terpisah.",
     },
@@ -146,7 +146,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   jasaPemasangan: {
     path: "/jasa-pemasangan-paving-block",
     id: {
-      title: "Jasa Pasang & Kontraktor Paving Block Jabodetabek | Kaha Block",
+      title: "Jasa Pasang Paving Block & Borongan Jabodetabek | Kaha Block",
       description:
         "Jasa pasang paving block dan konblok untuk halaman, parkiran, jalan dan proyek Jabodetabek. Tenaga pasang atau borongan material. Minta estimasi sesuai kondisi lahan.",
     },

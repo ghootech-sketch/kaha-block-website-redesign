@@ -67,6 +67,9 @@ export default async function JasaPemasanganPage({
           <a href="#estimasi-pemasangan" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#166534] hover:bg-[#14532d] px-6 py-3 font-bold text-white focus-visible:ring-2 focus-visible:ring-white">
             {isEn ? "Request an installation estimate" : "Minta Estimasi Biaya Pemasangan"}
           </a>
+          <a href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center rounded-xl bg-white px-6 py-3 font-bold text-[#166534] hover:bg-slate-100 focus-visible:ring-2 focus-visible:ring-white">
+            {isEn ? "Discuss your installation on WhatsApp" : "Konsultasi Borongan via WhatsApp"}
+          </a>
           <a href="#bukti-pemasangan" className="inline-flex min-h-[52px] items-center justify-center rounded-xl border border-white/60 px-6 py-3 font-semibold text-white hover:bg-white/10">
             {isEn ? "View installation documentation" : "Lihat Dokumentasi Pemasangan"}
           </a>
