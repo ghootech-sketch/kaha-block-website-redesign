@@ -80,7 +80,7 @@ export default async function JasaPemasanganPage({
       <section className="bg-white border-b border-stone-200 py-5 sm:py-8">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl font-bold text-slate-900">{isEn ? "Installation price per m²" : "Harga jasa pasang & borongan per m²"}</h2>
-          <p className="mt-2 text-sm text-slate-700">{isEn ? "Choose installation-only or supply and installation. Labour, preparation, compaction and other materials depend on site conditions. Published material starting price is separate." : "Pilih jasa pasang saja atau paket material dan pemasangan. Biaya tenaga, persiapan tanah, pemadatan dan material tambahan mengikuti kondisi lokasi. Harga mulai Rp90.000/m² hanya untuk material paving."}</p>
+          <p className="mt-2 text-sm text-slate-700">{isEn ? "Choose installation-only or supply and installation. Labour, preparation, compaction and other materials depend on site conditions. Published material starting price is separate." : "Biaya jasa pasang paving block per m² dihitung dari luas, akses, kondisi tanah, kebutuhan pemadatan, pasir alas, kanstin dan tenaga kerja. Pilih tenaga pasang saja atau borongan material dan pemasangan. Harga mulai Rp90.000/m² hanya untuk material paving, bukan tarif jasa pasang. Kirim foto lahan dan lokasi untuk rincian penawaran."}</p>
           <div className="mt-3 grid grid-cols-2 gap-3">
             {[
               {image:"/images/projects/kaha-block-dokumentasi-24.webp", label:isEn?"Site preparation":"Persiapan lahan"},

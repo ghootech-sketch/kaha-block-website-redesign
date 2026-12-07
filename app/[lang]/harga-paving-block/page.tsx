@@ -81,7 +81,7 @@ export default async function HargaPavingBlockPage({
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-4 rounded-xl border border-stone-200 bg-surface p-4">
               <h2 className="font-bold text-slate-900">{isEn ? "Material price or installed price?" : "Harga material atau harga borongan?"}</h2>
-              <p className="mt-1 text-sm text-slate-700">{isEn ? "Material budget starts from area × published starting price. For an installed quote, add agreed labor, site preparation and other materials." : "Anggaran awal material = luas × Rp90.000/m². Harga borongan menambahkan tenaga pasang, persiapan lahan dan material pendukung sesuai kebutuhan."}</p>
+              <p className="mt-1 text-sm text-slate-700">{isEn ? "Material budget starts from area × published starting price. For an installed quote, add agreed labor, site preparation and other materials." : "Harga paving block per meter persegi mulai Rp90.000 untuk material. Contoh kebutuhan 50 m²: anggaran awal material Rp4.500.000. Harga akhir mengikuti model, mutu, tebal dan warna; biaya borongan juga mencakup tenaga pasang, persiapan lahan serta material pendukung sesuai kebutuhan."}</p>
               <a id="price-quick-borongan-wa" href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary underline">{isEn ? "Ask installed price directly" : "Tanya harga borongan langsung via WA"}</a>
             </div>
             <MaterialEstimate lang={currentLang} />
