@@ -81,7 +81,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   hargaPaving: {
     path: "/harga-paving-block",
     id: {
-      title: "Harga Paving Block per m² Mulai Rp90.000 | Pabrik Kaha",
+      title: "Harga Paving Block Mulai Rp90.000/m² | Kaha Block",
       description:
         "Cek harga paving block per m² mulai Rp90.000 untuk material. Pilih model, tebal dan mutu beton; hitung kebutuhan. Gratis kirim dan penurunan Jabodetabek. Biaya pasang terpisah.",
     },
