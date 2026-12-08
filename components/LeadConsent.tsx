@@ -34,11 +34,24 @@ export default function LeadConsent({brand,lang='id'}:{brand:Brand;lang?:string}
  const en=lang==='en';
  if(!enabled)return null;
  const change=(v:'yes'|'no')=>{setPreference(v,source.current);setChoice(getPreference());};
- return <aside aria-label={en?'Optional measurement':'Pengukuran opsional'} style={{fontSize:12,lineHeight:1.5,padding:'8px 12px',background:'#f8fafc',color:'#334155',borderBottom:'1px solid #e2e8f0'}}>
- {choice===null?<div style={{display:'flex',alignItems:'center',justifyContent:'center',flexWrap:'wrap',gap:8}}>
- <span>{en?'Optional: allow GHOTECH to record click time, page, traffic category and a WhatsApp reference for service measurement. No chat content or phone number is stored. You can contact us without agreeing.':'Opsional: izinkan GHOTECH mencatat waktu klik, halaman, kategori sumber trafik dan referensi WhatsApp untuk evaluasi layanan. Isi chat dan nomor telepon tidak disimpan. Anda tetap dapat menghubungi kami tanpa menyetujui.'}</span>
- <button type="button" style={{padding:'4px 10px',background:'#163b5c',color:'white',borderRadius:4}} onClick={()=>change('yes')}>{en?'Allow':'Izinkan'}</button>
- <button type="button" style={{padding:'4px 10px',border:'1px solid #64748b',borderRadius:4}} onClick={()=>change('no')}>{en?'Decline':'Tolak'}</button>
- </div>:<div style={{textAlign:'center'}}><button type="button" style={{textDecoration:'underline'}} onClick={()=>change(choice==='yes'?'no':'yes')}>{en?(choice==='yes'?'Optional measurement on — disable':'Optional measurement off — enable'):(choice==='yes'?'Pengukuran opsional aktif — nonaktifkan':'Pengukuran opsional nonaktif — aktifkan')}</button></div>}
+ return <aside aria-label={en?'Optional measurement':'Pengukuran opsional'} className="gho-lead-preferences">
+ <style>{`
+ .gho-lead-preferences{position:fixed;z-index:70;left:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 24px);font:inherit;font-size:13px;line-height:1.5;color:#334155;pointer-events:auto}
+ .gho-lead-panel{width:352px;max-width:100%;max-height:calc(100dvh - 180px);overflow:auto;box-sizing:border-box;background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:14px;box-shadow:0 4px 18px rgba(15,23,42,.13)}
+ .gho-lead-panel p{margin:6px 0 12px}
+ .gho-lead-actions{display:flex;gap:8px}
+ .gho-lead-actions button{flex:1;min-height:44px;cursor:pointer;border:1px solid #64748b;border-radius:6px;background:#fff;color:#163b5c;font:inherit;font-weight:600}
+ .gho-lead-actions button:focus-visible,.gho-lead-toggle:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+ .gho-lead-toggle{min-height:44px;cursor:pointer;background:#fff;color:#334155;border:1px solid #cbd5e1;border-radius:6px;padding:6px 10px;font:inherit;font-size:11px;box-shadow:0 2px 8px rgba(15,23,42,.1)}
+ @media(min-width:768px){.gho-lead-preferences{left:20px;bottom:24px}}
+ @media(max-height:420px){.gho-lead-preferences{bottom:calc(72px + env(safe-area-inset-bottom,0px))}.gho-lead-panel{max-height:calc(100dvh - 120px)}}
+ `}</style>
+ {choice===null?<div className="gho-lead-panel">
+ <strong>{en?'Optional measurement':'Pengukuran opsional'}</strong>
+ <p>{en?'Allow GHOTECH to record click time, page, traffic category and a WhatsApp reference to evaluate services. Chat content and phone numbers are not stored by this feature. WhatsApp works without permission.':'Izinkan GHOTECH mencatat waktu klik, halaman, kategori sumber trafik dan referensi WhatsApp untuk evaluasi layanan. Fitur ini tidak menyimpan isi chat atau nomor telepon. WhatsApp tetap bisa digunakan tanpa izin.'}</p>
+ <div className="gho-lead-actions">
+ <button type="button" onClick={()=>change('yes')}>{en?'Allow':'Izinkan'}</button>
+ <button type="button" onClick={()=>change('no')}>{en?'Decline':'Tolak'}</button>
+ </div></div>:<button className="gho-lead-toggle" type="button" onClick={()=>change(choice==='yes'?'no':'yes')}>{en?(choice==='yes'?'Measurement on — disable':'Measurement off — enable'):(choice==='yes'?'Pengukuran aktif — nonaktifkan':'Pengukuran nonaktif — aktifkan')}</button>}
  </aside>;
 }
