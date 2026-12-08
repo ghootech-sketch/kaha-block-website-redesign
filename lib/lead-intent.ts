@@ -1,4 +1,5 @@
 export type Brand = 'KSM' | 'KB';
+export type TrackingMode = 'opt_in' | 'automatic';
 export type Source = 'google_ads' | 'organic' | 'gbp' | 'referral' | 'direct' | 'unknown';
 type Attribution = {source: Source; campaign: string | null};
 const preference = 'gho_lead_consent_v1';
@@ -21,7 +22,7 @@ export function classify(href:string,referrer:string):Attribution{
 export function safePath(path:string){return /^\/(?:[a-zA-Z0-9/_-]{0,299})$/.test(path)?path:'/unknown';}
 export function safeCta(value:string){return /^[a-zA-Z0-9_-]{1,80}$/.test(value)?value:'unlabeled_whatsapp';}
 export function getPreference(){try{return sessionStorage.getItem(preference);}catch{return null;}}
-export function setPreference(value:'yes'|'no',source:Attribution){try{sessionStorage.setItem(preference,value);if(value==='yes')sessionStorage.setItem(attribution,JSON.stringify(source));else sessionStorage.removeItem(attribution);}catch{/* no storage, no tracking */}}
+export function setPreference(value:'yes'|'no',source:Attribution,mode:TrackingMode='opt_in'){try{sessionStorage.setItem(preference,value);if(value==='yes'&&mode==='opt_in')sessionStorage.setItem(attribution,JSON.stringify(source));else sessionStorage.removeItem(attribution);}catch{/* preference unavailable */}}
 export function rememberSource(source:Attribution){
  try{if(getPreference()!=='yes')return;const old=sessionStorage.getItem(attribution);if(!old||source.source==='google_ads'||source.source==='gbp')sessionStorage.setItem(attribution,JSON.stringify(source));}catch{}
 }
@@ -36,20 +37,24 @@ export function addReference(brand:Brand,href:string,ref:string):string{
   return u.toString();
  }catch{return href;}
 }
-export function trackWhatsAppIntent(brand:Brand,href:string,cta:string,enabled:boolean):string{
- if(!enabled||typeof window==='undefined'||!allowedHost(brand,location.hostname)||getPreference()!=='yes')return href;
+export function permitsMeasurement(mode:TrackingMode,choice:string|null,privacySignal=false){return !privacySignal&&(mode==='automatic'?choice!=='no':choice==='yes');}
+export function hasPrivacySignal(){return navigator.doNotTrack==='1'||(navigator as Navigator & {globalPrivacyControl?:boolean}).globalPrivacyControl===true;}
+export function trackWhatsAppIntent(brand:Brand,href:string,cta:string,enabled:boolean,mode:TrackingMode='opt_in'):string{
+ if(!enabled||typeof window==='undefined'||!allowedHost(brand,location.hostname)||!permitsMeasurement(mode,getPreference(),hasPrivacySignal()))return href;
  try{
   const reference=brand+'-'+crypto.randomUUID(),next=addReference(brand,href,reference);
   if(next===href)return href;
-  const stored=JSON.parse(sessionStorage.getItem(attribution)||'null') as Attribution|null;
-  const source=stored||classify(location.href,document.referrer);
+  const current=classify(location.href,document.referrer);
+  const stored=mode==='opt_in'?JSON.parse(sessionStorage.getItem(attribution)||'null') as Attribution|null:null;
+  const source=stored||current;
   const payload={reference,page_path:safePath(location.pathname),cta:safeCta(cta),source:source.source,campaign:source.campaign};
-  // No message text, phone, raw URL, click identifiers, or personal data is submitted.
+  // Do not submit chat text, phone, raw URLs or advertising click identifiers. Reference may be linkable to a later message.
   void fetch('/api/lead-intent',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true,credentials:'same-origin',cache:'no-store'}).catch(()=>{});
   return next;
  }catch{return href;}
 }
 
 let activeBrand:Brand|null=null;
-export function setLeadTrackingActive(brand:Brand|null){activeBrand=brand;}
-export function trackFormWhatsApp(brand:Brand,href:string){return trackWhatsAppIntent(brand,href,'contact_form',activeBrand===brand);}
+let activeMode:TrackingMode='opt_in';
+export function setLeadTrackingActive(brand:Brand|null,mode:TrackingMode='opt_in'){activeBrand=brand;activeMode=mode;}
+export function trackFormWhatsApp(brand:Brand,href:string){return trackWhatsAppIntent(brand,href,'contact_form',activeBrand===brand,activeMode);}

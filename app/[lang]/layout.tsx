@@ -72,12 +72,12 @@ export default async function LangLayout({
         >
           {currentLang === "en" ? "Skip to content" : "Lewati ke konten"}
         </a>
-        <LeadConsent brand="KB" lang={currentLang} />
         <Navbar lang={currentLang} nav={navDictionary} />
         <main id="main-content" className="flex-grow">
           {children}
         </main>
         <Footer lang={currentLang} />
+        <LeadConsent brand="KB" lang={currentLang} />
         <FloatingWhatsApp lang={currentLang} />
         <Analytics />
         <Script id="kaha-measurement-bootstrap" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: googleMeasurementBootstrap }} />

@@ -4,7 +4,7 @@ const DESTINATION = 'https://ghotech-lead-intelligence.vercel.app/api/collect';
 const allowedSources=['google_ads','organic','gbp','referral','direct','unknown'];
 function enabled(req:Request){return ORIGINS.includes(new URL(req.url).origin)&&process.env.LEAD_TRACKING_ENABLED==='true'&&(process.env.INGEST_KEY_KB?.length||0)>=32;}
 function result(data:object,status=200){return Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});}
-export function GET(req:Request){return result({enabled:enabled(req)});}
+export function GET(req:Request){return result({enabled:enabled(req),mode:process.env.LEAD_TRACKING_MODE==='automatic'?'automatic':'opt_in'});}
 export async function POST(req:Request){
  if(!enabled(req))return result({error:'Not enabled'},503);
  if(!ORIGINS.includes(req.headers.get('origin')||'')||req.headers.get('sec-fetch-site')==='cross-site')return result({error:'Forbidden'},403);
