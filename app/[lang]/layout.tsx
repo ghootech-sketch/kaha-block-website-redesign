@@ -1,3 +1,4 @@
+import LeadConsent from '@/components/LeadConsent';
 import "../globals.css";
 import type { Metadata } from "next";
 import { Poppins, Montserrat } from "next/font/google";
@@ -71,6 +72,7 @@ export default async function LangLayout({
         >
           {currentLang === "en" ? "Skip to content" : "Lewati ke konten"}
         </a>
+        <LeadConsent brand="KB" lang={currentLang} />
         <Navbar lang={currentLang} nav={navDictionary} />
         <main id="main-content" className="flex-grow">
           {children}
