@@ -129,7 +129,7 @@ export default async function JasaPemasanganPage({
             ))}
           </div>
           <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
-            <Link href={"/" + currentLang + "/projects"} className="inline-flex min-h-11 items-center gap-2 text-primary hover:underline">{isEn ? "See more project documentation" : "Lihat dokumentasi proyek lainnya"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            <Link href={"/" + currentLang + "/projects#case-studies-heading"} className="inline-flex min-h-11 items-center gap-2 text-primary hover:underline">{isEn ? "See more project documentation" : "Lihat dokumentasi proyek lainnya"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
             <Link href={"/" + currentLang + "/blog/jasa-pasang-paving-block-biaya-borongan-checklist-proyek"} className="inline-flex min-h-11 items-center gap-2 text-primary hover:underline">{isEn ? "Installation quotation and project checklist" : "Panduan borongan pasang paving block & checklist proyek"} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
           </div>
         </div>

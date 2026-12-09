@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { PROJECT_PHOTO_CAPTIONS } from "@/lib/project-photo-captions";
 import Image from "next/image";
 import Lightbox from "./Lightbox";
 import { ZoomIn, CheckCircle2 } from "lucide-react";
@@ -52,6 +53,8 @@ export default function Gallery({
   const isEn = dict.imageAlt.toLowerCase().includes("project") || dict.imageAlt.toLowerCase().includes("documentation");
 
   const getPhotoTitle = (index: number) => {
+    const caption = galleryType === "projects" ? PROJECT_PHOTO_CAPTIONS[index] : undefined;
+    if (caption) return isEn ? caption.en : caption.id;
     const numStr = String(index + 1).padStart(2, "0");
     const isProd = galleryType === "production";
 
@@ -59,7 +62,6 @@ export default function Gallery({
       if (isProd) {
         return `Paving Block Production Documentation #${numStr}`;
       }
-      if (index === 24) return "Kaha Block Truepave / Brick Paving Product";
       if (index === 23) return "Paving Block Installation Site Preparation";
       if (index === 2) return "Paving Block Completed Field Results";
       return `Paving Block Installation Documentation #${numStr}`;
@@ -67,7 +69,6 @@ export default function Gallery({
       if (isProd) {
         return `Dokumentasi Produksi Paving Block #${numStr}`;
       }
-      if (index === 24) return "Produk Paving Block Truepave / Bata Kaha Block";
       if (index === 23) return "Persiapan Lahan Pemasangan Paving Block";
       if (index === 2) return "Hasil Jadi Pemasangan Paving Block";
       return `Dokumentasi Pemasangan Paving Block #${numStr}`;
@@ -75,6 +76,8 @@ export default function Gallery({
   };
 
   const getPhotoAlt = (index: number) => {
+    const caption = galleryType === "projects" ? PROJECT_PHOTO_CAPTIONS[index] : undefined;
+    if (caption) return `${isEn ? caption.en : caption.id} — Kaha Block`;
     const numStr = String(index + 1).padStart(2, "0");
     const isProd = galleryType === "production";
 
@@ -87,7 +90,6 @@ export default function Gallery({
       }
       if (index === 2) return "Paving Block Completed Field Results - Kaha Block project photo 03";
       if (index === 23) return "Paving Block Installation Site Preparation - Kaha Block project photo 24";
-      if (index === 24) return "Kaha Block Truepave / Brick Paving Product - project photo 25";
       return `Kaha Block paving block installation services - project photo ${numStr}`;
     } else {
       if (isProd) {
@@ -98,7 +100,6 @@ export default function Gallery({
       }
       if (index === 2) return "Hasil Jadi Pemasangan Paving Block - foto proyek 03";
       if (index === 23) return "Persiapan Lahan Pemasangan Paving Block - foto proyek 24";
-      if (index === 24) return "Produk Paving Block Truepave / Bata Kaha Block - foto proyek 25";
       return `Dokumentasi jasa pemasangan paving block Kaha Block - foto proyek ${numStr}`;
     }
   };
@@ -249,7 +250,7 @@ export default function Gallery({
                 </div>
               </div>
               <div className="p-4 bg-white border-t border-slate-100 flex-grow">
-                <p className="text-sm font-semibold text-slate-800 line-clamp-1">
+                <p className="text-sm font-semibold text-slate-800 line-clamp-2">
                   {getPhotoTitle(index)}
                 </p>
               </div>

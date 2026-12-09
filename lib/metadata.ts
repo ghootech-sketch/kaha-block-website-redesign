@@ -94,12 +94,12 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   projects: {
     path: "/projects",
     id: {
-      title: "Galeri Dokumentasi Proyek | KAHA BLOCK",
+      title: "Dokumentasi Proyek & Pemasangan Paving Block | Kaha Block",
       description:
-        "Dokumentasi pengadaan material dan jasa pemasangan paving block PT Kaha Sukses Mandiri untuk berbagai proyek infrastruktur di wilayah Jabodetabek.",
+        "Lihat 33 foto dokumentasi Kaha Block: distribusi material, aktivitas pekerjaan dan hasil paving block terpasang. Konsultasi pengadaan dan jasa pasang Jabodetabek.",
     },
     en: {
-      title: "Project Documentation Gallery | KAHA BLOCK",
+      title: "Paving Block Project & Installation Documentation | Kaha Block",
       description:
         "Visual documentation of paving block material supply and installation projects across Greater Jakarta (Jabodetabek) by PT Kaha Sukses Mandiri.",
     },
