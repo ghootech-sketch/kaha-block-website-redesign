@@ -10,8 +10,8 @@ const studies = [
   },
   {
     image: "/images/projects/kaha-block-dokumentasi-25.webp",
-    id: { title: "Pemilihan produk Truepave / bata", evidence: "Dokumentasi bentuk produk paving block Truepave / bata Kaha Block.", focus: "Pemilihan bentuk perlu dibaca bersama ukuran, ketebalan, mutu, pola susun, dan kebutuhan pengunci tepi.", check: "Cocokkan spesifikasi pada penawaran dengan kebutuhan proyek. Foto produk membantu mengenali bentuk, tetapi tidak membuktikan kuat tekan atau hasil uji laboratorium." },
-    en: { title: "Selecting Truepave / rectangular pavers", evidence: "Documentation of Kaha Block Truepave / rectangular paving products.", focus: "Product shape should be considered alongside dimensions, thickness, grade, laying pattern, and edge restraint.", check: "Match the quotation specifications to the project requirements. Product photos illustrate shape but do not establish compressive strength or laboratory results." },
+    id: { title: "Koordinasi pengiriman material", evidence: "Kendaraan angkut dan aktivitas pekerja di lokasi pekerjaan.", focus: "Rencanakan akses kendaraan, tempat penurunan barang, volume material dan jadwal pekerjaan sebelum pengiriman.", check: "Konfirmasi jenis material, volume dan jadwal pada penawaran. Foto tidak menunjukkan ukuran pesanan atau tanggal proyek." },
+    en: { title: "Coordinating material delivery", evidence: "Transport vehicles and workers at a work site.", focus: "Plan vehicle access, offloading space, material volume and the work schedule before delivery.", check: "Confirm material type, volume and timing in the quotation. The photo does not establish order size or project date." },
   },
   {
     image: "/images/projects/kaha-block-dokumentasi-03.webp",
@@ -25,7 +25,7 @@ export default function ProjectCaseStudies({ lang }: { lang: Locale }) {
   return (
     <section aria-labelledby="case-studies-heading" className="bg-surface py-16 border-b border-stone-200/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="case-studies-heading" className="text-3xl font-heading text-slate-900 mb-4">{en ? "Case studies from field documentation" : "Studi Kasus dari Dokumentasi Lapangan"}</h2>
+        <h2 id="case-studies-heading" className="text-3xl font-heading text-slate-900 mb-4">{en ? "Field documentation and project planning" : "Dokumentasi Pekerjaan dan Panduan Proyek"}</h2>
         <p className="text-slate-600 max-w-3xl mb-8">{en ? "Three documented stages provide context for planning your own project. Each entry discusses its own photo and is not presented as one continuous project." : "Tiga dokumentasi berikut memberi konteks untuk merencanakan kebutuhan proyek Anda. Setiap pembahasan mengacu pada fotonya masing-masing, bukan rangkaian satu proyek yang sama."}</p>
         <div className="grid md:grid-cols-3 gap-6">
           {studies.map((study) => {
@@ -44,6 +44,8 @@ export default function ProjectCaseStudies({ lang }: { lang: Locale }) {
         <div className="mt-8 flex flex-wrap gap-5 text-sm font-semibold underline">
           <Link href={`/${lang}/projects/production`}>{en ? "Factory production documentation" : "Dokumentasi produksi pabrik"}</Link>
           <Link href={`/${lang}/jasa-pemasangan-paving-block`}>{en ? "Installation scope" : "Lingkup jasa pemasangan"}</Link>
+          <Link href={`/${lang}/products`}>{en ? "Product catalogue" : "Katalog dan spesifikasi paving block"}</Link>
+          <Link href={`/${lang}/harga-paving-block`}>{en ? "Material starting price" : "Harga material dan penawaran"}</Link>
           <Link href={`/${lang}/contact`}>{en ? "Discuss your project" : "Diskusikan kebutuhan proyek"}</Link>
         </div>
       </div>

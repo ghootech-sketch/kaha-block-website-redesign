@@ -1107,7 +1107,7 @@ export default async function Home({
                 >
                   <div className="w-full aspect-[3/2] relative overflow-hidden bg-stone-200 mb-6 flex items-center justify-center">
                     <Image
-                      src="/images/projects/kaha-block-dokumentasi-25.webp"
+                      src="/images/products/kaha-block-truepave.webp"
                       alt={homeDict.gallery.caption1}
                       fill
                       loading="lazy"

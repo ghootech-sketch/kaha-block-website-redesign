@@ -691,11 +691,11 @@ export const dictionaries = {
       featured: {
         eyebrow: "Dokumentasi Unggulan",
         title: "Sorotan Pekerjaan & Penerapan Lapangan",
-        subtitle: "Tinjauan visual dari pemilihan material, pelaksanaan di lapangan, hingga hasil akhir terpasang.",
+        subtitle: "Tinjauan visual aktivitas distribusi, pekerjaan lapangan dan hasil paving terpasang.",
         item1: {
-          label: "Dokumentasi Produk",
-          caption: "Pilihan bentuk dan tampilan paving block Kaha Block.",
-          badge: "Katalog Produk",
+          label: "Distribusi dan Aktivitas Lapangan",
+          caption: "Kendaraan angkut dan aktivitas pekerja di lokasi pekerjaan.",
+          badge: "Distribusi Material",
           image: "/images/projects/kaha-block-dokumentasi-25.webp",
         },
         item2: {
@@ -741,7 +741,7 @@ export const dictionaries = {
       },
       editorialIntro: {
         eyebrow: "Dokumentasi Lapangan",
-        title: "Galeri Dokumentasi & Pekerjaan",
+        title: "Dokumentasi Proyek & Pemasangan Paving Block",
         description: "Dokumentasi visual komprehensif Kaha Block yang mencakup pengadaan produk, area pemasangan, proses pekerjaan di lapangan, hingga hasil aplikasi akhir untuk berbagai proyek di wilayah Jabodetabek.",
         scopeItems: [
           "Dokumentasi Produk",
@@ -1667,11 +1667,11 @@ export const dictionaries = {
       featured: {
         eyebrow: "Featured Documentation",
         title: "Field Work & Application Highlights",
-        subtitle: "Visual overview from material selection and field installation through to completed application.",
+        subtitle: "Visual overview of distribution, field work and completed paving applications.",
         item1: {
-          label: "Product Documentation",
-          caption: "Selection of shapes and visual appearance of Kaha Block paving.",
-          badge: "Product Catalog",
+          label: "Distribution and Site Activity",
+          caption: "Transport vehicles and workers at a work site.",
+          badge: "Material Distribution",
           image: "/images/projects/kaha-block-dokumentasi-25.webp",
         },
         item2: {
@@ -1717,7 +1717,7 @@ export const dictionaries = {
       },
       editorialIntro: {
         eyebrow: "Field Documentation",
-        title: "Documentation & Project Gallery",
+        title: "Paving Block Project & Installation Documentation",
         description: "Comprehensive visual documentation from Kaha Block covering product manufacturing, installation sites, on-site execution, and completed field results across Greater Jakarta.",
         scopeItems: [
           "Product Documentation",
