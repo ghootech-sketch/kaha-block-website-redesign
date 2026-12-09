@@ -1,4 +1,5 @@
 import QuickPavingChoices from "@/components/QuickPavingChoices";
+import PavingSpecificationTable from "@/components/PavingSpecificationTable";
 import MaterialEstimate from "@/components/MaterialEstimate";
 import ColorLandingLink from "@/components/ColorLandingLink";
 import type { Metadata } from "next";
@@ -81,7 +82,7 @@ export default async function HargaPavingBlockPage({
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-4 rounded-xl border border-stone-200 bg-surface p-4">
               <h2 className="font-bold text-slate-900">{isEn ? "Material price or installed price?" : "Harga material atau harga borongan?"}</h2>
-              <p className="mt-1 text-sm text-slate-700">{isEn ? "Material budget starts from area × published starting price. For an installed quote, add agreed labor, site preparation and other materials." : "Harga paving block per meter persegi mulai Rp90.000 untuk material. Contoh kebutuhan 50 m²: anggaran awal material Rp4.500.000. Harga akhir mengikuti model, mutu, tebal dan warna; biaya borongan juga mencakup tenaga pasang, persiapan lahan serta material pendukung sesuai kebutuhan."}</p>
+              <p className="mt-1 text-sm text-slate-700">{isEn ? "Material budget starts from area × published starting price. For an installed quote, add agreed labor, site preparation and other materials." : "Harga paving block per meter persegi mulai Rp90.000 untuk material. Contoh anggaran awal material: 50 m² × Rp90.000 = Rp4.500.000; 100 m² = Rp9.000.000; 500 m² = Rp45.000.000. Ini simulasi batas awal, bukan penawaran tetap. Harga akhir mengikuti model, mutu, tebal dan warna; biaya borongan juga mencakup tenaga pasang, persiapan lahan serta material pendukung sesuai kebutuhan."}</p>
               <a id="price-quick-borongan-wa" href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary underline">{isEn ? "Ask installed price directly" : "Tanya harga borongan langsung via WA"}</a>
             </div>
             <MaterialEstimate lang={currentLang} />
@@ -189,8 +190,8 @@ export default async function HargaPavingBlockPage({
               <Package className="w-7 h-7 text-accent mb-4" aria-hidden="true" />
               <h2 className="text-2xl font-bold font-heading text-slate-900">{data.specTitle}</h2>
               <p className="mt-3 text-slate-600 leading-relaxed">{data.specDesc}</p>
+              <PavingSpecificationTable lang={currentLang} />
               <div className="mt-4 rounded-xl bg-surface p-4 text-sm text-slate-700 space-y-2">
-                <p><strong>{isEn ? "6 cm and 8 cm:" : "Paving 6 cm dan 8 cm:"}</strong> {isEn ? "Truepave and Half/Tahu offer both thicknesses; Hexa and Ubin are 8 cm. Truepave also has a 10 cm option." : "Truepave dan Half/Tahu memiliki pilihan kedua ketebalan; Hexa dan Ubin 8 cm. Truepave juga memiliki pilihan 10 cm."}</p>
                 <p><strong>{isEn ? "K-300 quotation:" : "Harga paving block K300 per m²:"}</strong> {isEn ? "Confirm model, thickness, color, required area and delivery location; grade availability depends on product." : "Kirim model, tebal, warna, luas dan lokasi. Ketersediaan mutu sesuai model perlu dikonfirmasi; tidak ada satu tarif pasti K300 untuk semua produk."}</p>
                 <a id="price-spec-quote-whatsapp" href={getWhatsAppUrl("primary","pricing",currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 text-primary font-bold hover:underline">{isEn ? "Ask for a specification-based quote" : "Cek harga sesuai spesifikasi via WhatsApp"} →</a>
               </div>
