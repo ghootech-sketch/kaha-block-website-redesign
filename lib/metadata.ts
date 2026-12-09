@@ -63,9 +63,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   products: {
     path: "/products",
     id: {
-      title: "Jual Paving Block & Conblock Langsung Pabrik | KAHA BLOCK",
+      title: "Jual Paving Block & Conblock | Pabrik Kaha Block",
       description:
-        "Katalog paving block, conblock dan kanstein langsung pabrik Kaha Block Cisauk. Supplier/vendor proyek untuk pengadaan material, spesifikasi, stok dan kebutuhan Jabodetabek.",
+        "Pilih paving bata, hexagonal, tahu dan kanstin langsung pabrik Cisauk. Cek stok, mutu dan harga material mulai Rp90.000/m². Gratis kirim Jabodetabek.",
     },
     en: {
       title: "Buy Paving Blocks Direct from Factory | KAHA BLOCK",
@@ -81,9 +81,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   hargaPaving: {
     path: "/harga-paving-block",
     id: {
-      title: "Harga Paving Block Mulai Rp90.000/m² | Kaha Block",
+      title: "Harga Paving Block per m² Mulai Rp90.000 | Kaha Block",
       description:
-        "Cek harga paving block per m² mulai Rp90.000 untuk material. Pilih model, tebal dan mutu beton; hitung kebutuhan. Gratis kirim dan penurunan Jabodetabek. Biaya pasang terpisah.",
+        "Harga material paving block mulai Rp90.000/m². Bandingkan model, tebal 6/8/10 cm dan mutu, hitung kebutuhan. Gratis kirim Jabodetabek; jasa pasang terpisah.",
     },
     en: {
       title: "Paving Block Price per m² | Kaha Block",
@@ -146,9 +146,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   jasaPemasangan: {
     path: "/jasa-pemasangan-paving-block",
     id: {
-      title: "Jasa Pasang Paving Block Jabodetabek | Borongan Kaha Block",
+      title: "Jasa Pasang Paving Block & Borongan per m² | Kaha Block",
       description:
-        "Cek biaya jasa pasang paving block per m² atau borongan material dan tenaga. Kontraktor langsung pabrik untuk parkiran, carport dan jalan di Jabodetabek.",
+        "Minta estimasi biaya pasang paving block per m²: tenaga saja atau borongan material dan pasang. Lihat dokumentasi proyek Kaha Block di Jabodetabek.",
     },
     en: {
       title: "Paving Block Installation Contractor Jabodetabek | KAHA BLOCK",
