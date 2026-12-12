@@ -93,7 +93,7 @@ export default function FactoryVideoCard({
           {/* Crawlable Watch Page Link for Search Engines */}
           {watchUrl && (
             <div className="absolute top-3 right-3 z-20">
-              <Link
+              <Link prefetch={false}
                 href={watchUrl}
                 className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold text-white bg-slate-900/80 hover:bg-slate-900 backdrop-blur-md border border-white/20 shadow-md transition-all font-heading"
                 title={title ? `${watchLabel}: ${title}` : watchLabel}
@@ -118,7 +118,7 @@ export default function FactoryVideoCard({
           />
           {watchUrl && (
             <div className="absolute top-3 right-3 z-20">
-              <Link
+              <Link prefetch={false}
                 href={watchUrl}
                 className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold text-white bg-slate-900/80 hover:bg-slate-900 backdrop-blur-md border border-white/20 shadow-md transition-all font-heading"
                 title={title ? `${watchLabel}: ${title}` : watchLabel}

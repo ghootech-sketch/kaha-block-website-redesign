@@ -19,7 +19,7 @@ export default function Footer({ lang }: { lang: Locale }) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12">
           {/* Brand & Brief */}
           <div className="space-y-4 sm:space-y-6">
-            <Link
+            <Link prefetch={false}
               href={`/${lang}`}
               aria-label={lang === "en" ? "KAHA BLOCK - Home" : "KAHA BLOCK - Beranda"}
               className="inline-block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"

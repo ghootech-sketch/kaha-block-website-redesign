@@ -87,7 +87,7 @@ export default async function BlogIndexPage({
           aria-label="Breadcrumb"
           className="flex items-center gap-2 text-xs font-medium text-white/70 mt-6"
         >
-          <Link
+          <Link prefetch={false}
             href={`/${currentLang}`}
             className="hover:text-white transition-colors flex items-center gap-1.5"
           >
@@ -146,7 +146,7 @@ export default async function BlogIndexPage({
 
                     {/* Title */}
                     <h3 className="text-3xl md:text-4xl font-light text-slate-900 mb-6 group-hover:text-accent transition-colors leading-tight font-heading tracking-tight">
-                      <Link href={`/${currentLang}/blog/${featuredPost.slug}`}>
+                      <Link prefetch={false} href={`/${currentLang}/blog/${featuredPost.slug}`}>
                         {featuredPost.title}
                       </Link>
                     </h3>
@@ -157,7 +157,7 @@ export default async function BlogIndexPage({
                     </p>
 
                     {/* CTA Button */}
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/blog/${featuredPost.slug}`}
                       className="inline-flex items-center justify-center bg-primary hover:bg-primary-hover text-white px-8 py-3.5 rounded-xl font-bold text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading tracking-wide uppercase"
                     >
@@ -310,7 +310,7 @@ export default async function BlogIndexPage({
                 <Phone className="w-4 h-4 mr-2.5" aria-hidden="true" />
                 {isEn ? "Check Price & Stock" : "Cek Harga & Stok"}
               </a>
-              <Link
+              <Link prefetch={false}
                 href={`/${currentLang}/products`}
                 className="w-full sm:w-auto inline-flex items-center justify-center bg-transparent hover:bg-white/5 text-white px-8 sm:px-10 py-3.5 sm:py-4 rounded-xl font-bold text-sm sm:text-base border border-white/20 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white font-heading tracking-wide uppercase"
               >

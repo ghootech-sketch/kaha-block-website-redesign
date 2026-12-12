@@ -168,16 +168,16 @@ export default function RegionalPageTemplate({
               ))}
             </nav>
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
-              <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
-              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : "Hitung harga material paving block per m²"}</Link>
-              <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See actual factory documentation" : "Lihat dokumentasi pabrik asli"}</Link>
+              <Link prefetch={false} href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
+              <Link prefetch={false} href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : "Hitung harga material paving block per m²"}</Link>
+              <Link prefetch={false} href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See actual factory documentation" : "Lihat dokumentasi pabrik asli"}</Link>
             </div>
             <p className="mt-4 text-sm text-slate-700"><strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong>{" — "}{BUSINESS_FACTS.pricing.scope[lang]}{" "}{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[lang]}</p>
             <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-              <Link href={"/" + lang + "/blog/harga-paving-block-conblock-" + slug + "-2026"} className="text-primary hover:underline">{isEn ? "Pricing guide for " + regionName : "Panduan harga paving block " + regionName}</Link>
-              <Link href={"/" + lang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation quotation" : "Minta penawaran jasa pasang paving block"}</Link>
+              <Link prefetch={false} href={"/" + lang + "/blog/harga-paving-block-conblock-" + slug + "-2026"} className="text-primary hover:underline">{isEn ? "Pricing guide for " + regionName : "Panduan harga paving block " + regionName}</Link>
+              <Link prefetch={false} href={"/" + lang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation quotation" : "Minta penawaran jasa pasang paving block"}</Link>
             </div>
-            <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations to compare models and completed applications." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan untuk membandingkan model dan hasil aplikasi."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
+            <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations to compare models and completed applications." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan untuk membandingkan model dan hasil aplikasi."}{" "}<Link prefetch={false} href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
           </div>
         </section>
 
@@ -231,7 +231,7 @@ export default function RegionalPageTemplate({
                     {isEn ? "Check Price for My Location & Area" : "Cek Harga Sesuai Lokasi & Luas"}
                   </span>
                 </a>
-                <Link
+                <Link prefetch={false}
                   href={`/${lang}/jasa-pemasangan-paving-block`}
                   className="bg-surface hover:bg-stone-200/60 text-slate-900 font-semibold px-6 py-3.5 rounded-xl inline-flex items-center justify-center gap-2 text-sm border border-slate-300 transition-colors min-h-[44px]"
                 >
@@ -263,21 +263,21 @@ export default function RegionalPageTemplate({
               ))}
             </div>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link
+              <Link prefetch={false}
                 href={"/" + lang + "/products"}
                 className="inline-flex items-center rounded-lg border border-slate-200 bg-surface px-4 py-2.5 text-sm font-bold text-slate-800 hover:border-primary hover:text-primary transition-colors"
               >
                 {isEn ? "View Paving Products" : "Lihat Produk Paving Block"}
                 <ArrowRight className="w-4 h-4 ml-1.5" aria-hidden="true" />
               </Link>
-              <Link
+              <Link prefetch={false}
                 href={"/" + lang + "/harga-paving-block"}
                 className="inline-flex items-center rounded-lg border border-slate-200 bg-surface px-4 py-2.5 text-sm font-bold text-slate-800 hover:border-primary hover:text-primary transition-colors"
               >
                 {isEn ? "Material Price per m²" : "Harga Material per m²"}
                 <ArrowRight className="w-4 h-4 ml-1.5" aria-hidden="true" />
               </Link>
-              <Link
+              <Link prefetch={false}
                 href={"/" + lang + "/jasa-pemasangan-paving-block"}
                 className="inline-flex items-center rounded-lg border border-slate-200 bg-surface px-4 py-2.5 text-sm font-bold text-slate-800 hover:border-primary hover:text-primary transition-colors"
               >
@@ -574,7 +574,7 @@ export default function RegionalPageTemplate({
                 ? "*Final pricing may vary based on specifications, order volume, project location, and service requirements."
                 : "*Harga dapat menyesuaikan spesifikasi, jumlah pemesanan, lokasi proyek, dan kebutuhan layanan."}
             </p>
-            <Link
+            <Link prefetch={false}
               href={"/" + lang + "/harga-paving-block"}
               className="mt-4 inline-flex items-center text-sm font-bold text-accent hover:text-white transition-colors"
             >
@@ -659,7 +659,7 @@ export default function RegionalPageTemplate({
             {otherRegions.map((otherSlug) => {
               const otherReg = REGIONAL_PAGES_DATA[otherSlug][lang];
               return (
-                <Link
+                <Link prefetch={false}
                   key={otherSlug}
                   href={`/${lang}/area-layanan/${otherSlug}`}
                   className="bg-surface border border-slate-200 hover:border-primary rounded-xl p-4 text-center block transition-all group min-h-[44px]"
@@ -697,7 +697,7 @@ export default function RegionalPageTemplate({
                 {isEn ? "WhatsApp Fast Quote" : "Konsultasi Fast-Response"}
               </span>
             </a>
-            <Link
+            <Link prefetch={false}
               href={`/${lang}/contact`}
               className="bg-white/10 hover:bg-white/20 text-white font-semibold px-7 py-3.5 rounded-xl inline-flex items-center gap-2 transition-colors text-sm sm:text-base border border-white/20 min-h-[44px]"
             >

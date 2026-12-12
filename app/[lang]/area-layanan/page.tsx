@@ -158,7 +158,7 @@ export default async function AreaLayananHubPage({
                     </nav>
                   </div>
 
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/area-layanan/${card.slug}`}
                     className="bg-primary group-hover:bg-primary-hover text-white font-bold py-3 px-5 rounded-xl flex items-center justify-between text-sm transition-colors min-h-[44px]"
                   >
@@ -274,7 +274,7 @@ export default async function AreaLayananHubPage({
                 {isEn ? "WhatsApp Consultation" : "Konsultasi WhatsApp"}
               </span>
             </a>
-            <Link
+            <Link prefetch={false}
               href={`/${currentLang}/contact`}
               className="bg-white/10 hover:bg-white/20 text-white font-semibold px-7 py-3.5 rounded-xl inline-flex items-center gap-2 transition-colors text-sm sm:text-base border border-white/20 min-h-[44px]"
             >

@@ -134,7 +134,7 @@ export default function Navbar({
         <div className="flex items-center justify-between h-20 xl:h-[104px]">
           {/* Brand Identity */}
           <div className="flex items-center min-w-0 pr-1 sm:pr-2">
-            <Link
+            <Link prefetch={false}
               href={`/${lang}`}
               aria-label={lang === "en" ? "KAHA BLOCK - Home" : "KAHA BLOCK - Beranda"}
               className="flex-shrink-0 flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded py-2 min-h-[44px]"
@@ -214,7 +214,7 @@ export default function Navbar({
                           {link.subLinks.map((subLink) => {
                             const isSubActive = pathname === subLink.href;
                             return (
-                              <Link
+                              <Link prefetch={false}
                                 key={subLink.href}
                                 href={subLink.href}
                                 role="menuitem"
@@ -238,7 +238,7 @@ export default function Navbar({
                 }
 
                 return (
-                  <Link
+                  <Link prefetch={false}
                     key={link.href}
                     href={link.href}
                     aria-current={isActive ? "page" : undefined}
@@ -350,7 +350,7 @@ export default function Navbar({
                         {link.subLinks.map((subLink) => {
                           const isSubActive = pathname === subLink.href;
                           return (
-                            <Link
+                            <Link prefetch={false}
                               key={subLink.href}
                               href={subLink.href}
                               onClick={() => setIsOpen(false)}
@@ -372,7 +372,7 @@ export default function Navbar({
               }
 
               return (
-                <Link
+                <Link prefetch={false}
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsOpen(false)}

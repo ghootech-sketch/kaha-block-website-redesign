@@ -111,10 +111,10 @@ export default async function ProductionGalleryPage({
           <a id="factory-order-whatsapp" href={getWhatsAppUrl("primary", "quick-quote", currentLang)} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#166534] px-5 py-3 font-bold text-white hover:bg-[#14532d]"><MessageSquare className="h-4 w-4" aria-hidden="true"/>{currentLang === "en" ? "Request factory price and stock" : "Cek Harga & Stok Langsung Pabrik"}</a>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
             <a href="https://maps.google.com/maps?cid=18157894041875342625" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{currentLang === "en" ? "Factory on Google Maps" : "Lokasi pabrik Kaha Block di Google Maps"}</a>
-            <Link href={"/" + currentLang + "/products"} className="text-primary hover:underline">{currentLang === "en" ? "Compare product specifications" : "Katalog model & spesifikasi paving block"}</Link>
-            <Link href={"/" + currentLang + "/harga-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Material pricing" : "Harga paving block langsung pabrik"}</Link>
-            <Link href={`/${currentLang}/area-layanan/tangerang`} className="text-primary hover:underline">{currentLang === "en" ? "Paving block supply across Tangerang" : "Jual paving block Tangerang dari pabrik Cisauk"}</Link>
-            <Link href={"/" + currentLang + "/jasa-pemasangan-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Installation services" : "Jasa pasang paving block"}</Link>
+            <Link prefetch={false} href={"/" + currentLang + "/products"} className="text-primary hover:underline">{currentLang === "en" ? "Compare product specifications" : "Katalog model & spesifikasi paving block"}</Link>
+            <Link prefetch={false} href={"/" + currentLang + "/harga-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Material pricing" : "Harga paving block langsung pabrik"}</Link>
+            <Link prefetch={false} href={`/${currentLang}/area-layanan/tangerang`} className="text-primary hover:underline">{currentLang === "en" ? "Paving block supply across Tangerang" : "Jual paving block Tangerang dari pabrik Cisauk"}</Link>
+            <Link prefetch={false} href={"/" + currentLang + "/jasa-pemasangan-paving-block"} className="text-primary hover:underline">{currentLang === "en" ? "Installation services" : "Jasa pasang paving block"}</Link>
           </div>
         </div>
       </section>
@@ -157,7 +157,7 @@ export default async function ProductionGalleryPage({
             </div>
 
             <div className="mt-8 pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-bold font-heading">
-              <Link
+              <Link prefetch={false}
                 href={`/${currentLang}/about`}
                 className="inline-flex items-center text-slate-800 hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
               >
@@ -169,7 +169,7 @@ export default async function ProductionGalleryPage({
                 <ArrowRight className="w-4 h-4 ml-1.5 text-accent" aria-hidden="true" />
               </Link>
 
-              <Link
+              <Link prefetch={false}
                 href={`/${currentLang}/products`}
                 className="inline-flex items-center text-primary hover:text-primary-hover transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
               >
@@ -181,7 +181,7 @@ export default async function ProductionGalleryPage({
                 <ArrowRight className="w-4 h-4 ml-1.5 text-accent" aria-hidden="true" />
               </Link>
 
-              <Link
+              <Link prefetch={false}
                 href={`/${currentLang}/area-layanan/tangerang`}
                 className="inline-flex items-center text-slate-600 hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
               >
@@ -364,7 +364,7 @@ export default async function ProductionGalleryPage({
                 <MessageSquare className="w-4 h-4 mr-2.5" aria-hidden="true" />
                 {dict.ctaButton}
               </a>
-              <Link
+              <Link prefetch={false}
                 href={`/${currentLang}/contact`}
                 className="w-full sm:w-auto inline-flex items-center justify-center bg-transparent hover:bg-white/5 text-white px-8 sm:px-10 py-3.5 sm:py-4 rounded-xl font-bold text-sm sm:text-base border border-white/20 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white font-heading tracking-wide uppercase"
               >

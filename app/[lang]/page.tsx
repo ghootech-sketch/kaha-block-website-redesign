@@ -231,7 +231,7 @@ export default async function Home({
                   <ArrowRight className="w-4 h-4 ml-2.5 text-dark group-hover:translate-x-1 transition-transform flex-shrink-0" aria-hidden="true" />
                 </a>
 
-                <Link
+                <Link prefetch={false}
                   id="hero-secondary-cta"
                   href={`/${currentLang}/products`}
                   className="inline-flex items-center justify-center bg-black/30 hover:bg-white/10 text-white border border-accent hover:border-accent-hover px-5 sm:px-6 h-[56px] lg:h-[60px] font-bold text-xs sm:text-sm tracking-widest uppercase transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xs group font-heading"
@@ -272,7 +272,7 @@ export default async function Home({
                     <div className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-slate-400 font-heading">
                       {currentLang === "id" ? "AREA PABRIK" : "FACILITY SIZE"}
                     </div>
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/projects/production`}
                       className="text-xs sm:text-sm font-bold text-white font-heading whitespace-nowrap hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                     >
@@ -288,7 +288,7 @@ export default async function Home({
                     <div className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-slate-400 font-heading">
                       {currentLang === "id" ? "MUTU BETON" : "CONCRETE GRADE"}
                     </div>
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/blog/mutu-beton-k250-k300-k400-paving-block`}
                       className="text-xs sm:text-sm font-bold text-white font-heading whitespace-nowrap hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                     >
@@ -304,7 +304,7 @@ export default async function Home({
                     <div className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-slate-400 font-heading">
                       {currentLang === "id" ? "LAYANAN" : "SERVICE AREA"}
                     </div>
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/area-layanan`}
                       className="text-xs sm:text-sm font-bold text-white font-heading hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                     >
@@ -329,7 +329,7 @@ export default async function Home({
                     },
                   ].map((cat, idx, arr) => (
                     <span key={cat.label} className="inline-flex items-center">
-                      <Link
+                      <Link prefetch={false}
                         href={cat.href}
                         className="hover:text-accent text-slate-300/90 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent py-0.5"
                       >
@@ -446,7 +446,7 @@ export default async function Home({
         {/* View More Production Videos CTA */}
         <div className="bg-dark pb-12 sm:pb-16 -mt-4 sm:-mt-6 text-center">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <Link
+            <Link prefetch={false}
               href={`/${currentLang}/projects/production#production-videos`}
               className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3 rounded-xl font-bold text-sm sm:text-base transition-all duration-200 cursor-pointer min-h-[44px] bg-stone-800 hover:bg-stone-700 text-white border border-stone-700 hover:border-accent/60 font-heading shadow-xs hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
@@ -496,7 +496,7 @@ export default async function Home({
                 </div>
                 
                 <Reveal delay={0.24} className="hidden md:block">
-                  <Link
+                  <Link prefetch={false}
                     id="view-all-products-btn"
                     href={`/${currentLang}/products`}
                     className="inline-flex items-center justify-center bg-dark hover:bg-slate-800 text-white px-6 py-3 font-bold text-xs uppercase tracking-widest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -528,7 +528,7 @@ export default async function Home({
                       className={`${colSpanClass} group flex flex-col h-full`}
                     >
                       {/* Visual Image */}
-                      <Link
+                      <Link prefetch={false}
                         href={productDetailUrl}
                         className="relative aspect-[4/3] w-full overflow-hidden bg-stone-100 mb-5 flex items-center justify-center block focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                       >
@@ -552,7 +552,7 @@ export default async function Home({
                         <div className="flex items-center space-x-2 mb-3">
                           <span className="w-4 h-px bg-accent" aria-hidden="true" />
                           <h3 className="text-xl font-medium font-heading text-slate-900">
-                            <Link
+                            <Link prefetch={false}
                               href={productDetailUrl}
                               className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                             >
@@ -569,7 +569,7 @@ export default async function Home({
 
                       {/* Card Action Link */}
                       <div className="mt-auto pl-6 ml-2">
-                        <Link
+                        <Link prefetch={false}
                           href={productDetailUrl}
                           className="inline-flex items-center text-[10px] uppercase tracking-widest font-bold text-slate-900 hover:text-primary transition-colors group/link focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                         >
@@ -584,7 +584,7 @@ export default async function Home({
 
               {/* Mobile CTA */}
               <Reveal delay={0.64} className="mt-12 text-center md:hidden">
-                <Link
+                <Link prefetch={false}
                   href={`/${currentLang}/products`}
                   className="inline-flex items-center justify-center bg-dark hover:bg-slate-800 text-white w-full py-4 font-bold text-xs uppercase tracking-widest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
@@ -662,7 +662,7 @@ export default async function Home({
                 <p className="text-xs text-slate-400 font-sans italic max-w-xl mx-auto">
                   {homeDict.pricingConversion.disclaimer}
                 </p>
-                <Link
+                <Link prefetch={false}
                   href={"/" + currentLang + "/harga-paving-block"}
                   className="mt-4 inline-flex items-center text-sm font-bold text-accent hover:text-white transition-colors"
                 >
@@ -739,7 +739,7 @@ export default async function Home({
                         {item.desc}
                       </p>
 
-                      <Link
+                      <Link prefetch={false}
                         href={item.id === "industrial" ? `/${currentLang}/blog/paving-block-parkir-pergudangan-kawasan-industri` : item.href}
                         className="inline-flex items-center text-[11px] uppercase tracking-widest font-bold text-slate-900 hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent mt-auto"
                       >
@@ -902,7 +902,7 @@ export default async function Home({
 
                   <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold font-heading uppercase tracking-wider">
-                      <Link
+                      <Link prefetch={false}
                         href={`/${currentLang}/jasa-pemasangan-paving-block`}
                         className="inline-flex items-center text-accent hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
                       >
@@ -910,7 +910,7 @@ export default async function Home({
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                       </Link>
                       <span className="text-white/20 hidden sm:inline" aria-hidden="true">|</span>
-                      <Link
+                      <Link prefetch={false}
                         href={`/${currentLang}/area-layanan`}
                         className="inline-flex items-center text-slate-300 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
                       >
@@ -918,7 +918,7 @@ export default async function Home({
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                       </Link>
                       {[{ slug: "tangerang", name: "Tangerang" }, { slug: "depok", name: "Depok" }, { slug: "jakarta", name: "Jakarta" }, { slug: "bekasi", name: "Bekasi" }, { slug: "bogor", name: "Bogor" }].map((area) => (
-                        <Link key={area.slug} href={`/${currentLang}/area-layanan/${area.slug}`} className="inline-flex items-center min-h-[36px] text-slate-300 hover:text-white underline underline-offset-4">
+                        <Link prefetch={false} key={area.slug} href={`/${currentLang}/area-layanan/${area.slug}`} className="inline-flex items-center min-h-[36px] text-slate-300 hover:text-white underline underline-offset-4">
                           {currentLang === "id" ? `Paving Block ${area.name}` : `Paving blocks for ${area.name}`}
                         </Link>
                       ))}
@@ -1086,7 +1086,7 @@ export default async function Home({
                 </div>
                 
                 <Reveal delay={0.24} className="hidden md:block">
-                  <Link
+                  <Link prefetch={false}
                     id="view-gallery-btn"
                     href={`/${currentLang}/projects`}
                     className="inline-flex items-center justify-center bg-dark hover:bg-slate-800 text-white px-6 py-3 font-bold text-xs uppercase tracking-widest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -1192,7 +1192,7 @@ export default async function Home({
 
               {/* Mobile CTA */}
               <Reveal delay={0.48} className="mt-12 text-center md:hidden">
-                <Link
+                <Link prefetch={false}
                   href={`/${currentLang}/projects`}
                   className="inline-flex items-center justify-center bg-dark hover:bg-slate-800 text-white w-full py-4 font-bold text-xs uppercase tracking-widest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
@@ -1422,7 +1422,7 @@ export default async function Home({
                     {homeDict.finalCta.ctaPrimary}
                   </a>
 
-                  <Link
+                  <Link prefetch={false}
                     id="final-products-btn"
                     href={`/${currentLang}/products`}
                     className="inline-flex items-center justify-center bg-transparent hover:bg-white/5 text-white border border-white/20 px-10 py-4 font-bold text-xs uppercase tracking-widest transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"

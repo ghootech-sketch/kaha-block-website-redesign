@@ -89,7 +89,7 @@ export default async function Products({
             <div className="flex flex-col gap-3 shrink-0">
               <a id="catalog-price-whatsapp" href={getWhatsAppUrl("primary", "products", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#166534] px-6 py-3 font-bold text-white hover:bg-[#14532d] focus-visible:ring-2 focus-visible:ring-white">{currentLang === "id" ? "Tanyakan Harga & Stok Produk" : "Ask About Product Price & Stock"}</a>
               <a href="#catalog-models" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-white/30 px-4 text-sm font-semibold text-white hover:bg-white/10">{currentLang === "id" ? "Lihat Model & Spesifikasi" : "Browse Models & Specifications"}</a>
-              <Link href={`/${currentLang}/harga-paving-block`} className="text-sm text-white underline text-center">{currentLang === "id" ? "Baca panduan harga" : "Read the pricing guide"}</Link>
+              <Link prefetch={false} href={`/${currentLang}/harga-paving-block`} className="text-sm text-white underline text-center">{currentLang === "id" ? "Baca panduan harga" : "Read the pricing guide"}</Link>
             </div>
           </div>
         </div>
@@ -426,7 +426,7 @@ export default async function Products({
                   {dict.deliveryService.installNote}
                 </p>
                 <div className="flex flex-wrap items-center gap-3 sm:gap-4 pt-2 text-xs font-bold font-heading uppercase tracking-wider">
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/jasa-pemasangan-paving-block`}
                     className="inline-flex items-center text-primary hover:text-primary-hover transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
                   >
@@ -434,7 +434,7 @@ export default async function Products({
                     <ArrowRight className="w-3.5 h-3.5 ml-1" aria-hidden="true" />
                   </Link>
                   <span className="text-slate-300 hidden sm:inline" aria-hidden="true">|</span>
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/area-layanan`}
                     className="inline-flex items-center text-slate-700 hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent min-h-[36px]"
                   >
