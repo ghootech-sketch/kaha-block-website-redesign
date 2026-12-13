@@ -89,7 +89,7 @@ export default async function Products({
             <div className="flex flex-col gap-3 shrink-0">
               <a id="catalog-price-whatsapp" href={getWhatsAppUrl("primary", "products", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#166534] px-6 py-3 font-bold text-white hover:bg-[#14532d] focus-visible:ring-2 focus-visible:ring-white">{currentLang === "id" ? "Tanyakan Harga & Stok Produk" : "Ask About Product Price & Stock"}</a>
               <a href="#catalog-models" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-white/30 px-4 text-sm font-semibold text-white hover:bg-white/10">{currentLang === "id" ? "Lihat Model & Spesifikasi" : "Browse Models & Specifications"}</a>
-              <Link href={`/${currentLang}/harga-paving-block`} className="text-sm text-white underline text-center">{currentLang === "id" ? "Baca panduan harga" : "Read the pricing guide"}</Link>
+              <Link href={`/${currentLang}/harga-paving-block`} className="text-sm text-white underline text-center">{currentLang === "id" ? "Harga paving block per m² & simulasi material" : "Paving block prices & material estimates"}</Link>
             </div>
           </div>
         </div>

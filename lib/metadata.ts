@@ -37,7 +37,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   home: {
     path: "",
     id: {
-      title: "Supplier Paving Block Jabodetabek | KAHA BLOCK",
+      title: "Pabrik & Supplier Paving Block Jabodetabek | Kaha Block",
       description:
         "Supplier paving block dan conblock langsung dari pabrik Cisauk. Material mulai Rp90.000/m², gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
     },
@@ -63,7 +63,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   products: {
     path: "/products",
     id: {
-      title: "Jual Paving Block & Conblock | Pabrik Kaha Block",
+      title: "Jual Paving Block & Conblock Langsung Pabrik | Kaha Block",
       description:
         "Pilih paving bata, hexagonal, tahu dan kanstin langsung pabrik Cisauk. Cek stok, mutu dan harga material mulai Rp90.000/m². Gratis kirim Jabodetabek.",
     },
@@ -81,9 +81,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   hargaPaving: {
     path: "/harga-paving-block",
     id: {
-      title: "Harga Paving Block per m² Mulai Rp90.000 | Kaha Block",
+      title: "Harga Paving Block per Meter (m²) Mulai Rp90.000 | Kaha Block",
       description:
-        "Harga material paving block mulai Rp90.000/m². Bandingkan model, tebal 6/8/10 cm dan mutu, hitung kebutuhan. Gratis kirim Jabodetabek; jasa pasang terpisah.",
+        "Cek harga paving block per meter persegi mulai Rp90.000/m² untuk material. Hitung biaya sesuai luas, model dan mutu. Gratis kirim Jabodetabek; pasang terpisah.",
     },
     en: {
       title: "Paving Block Price per m² | Kaha Block",
@@ -198,7 +198,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaBekasi: {
     path: "/area-layanan/bekasi",
     id: {
-      title: "Jasa Pasang & Supplier Paving Block Bekasi | Kaha Block",
+      title: "Jual Paving Block Bekasi & Jasa Pasang | Kaha Block",
       description:
         "Jasa pasang dan borongan paving block Bekasi, Cikarang dan Tambun. Material langsung pabrik Cisauk; estimasi pemasangan berdasarkan luas dan kondisi lahan.",
     },
