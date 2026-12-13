@@ -77,6 +77,27 @@ export default async function HargaPavingBlockPage({
         <SalesHeroActions lang={currentLang} topic="pricing" />
       </PageHero>
       <main className="bg-surface">
+        { !isEn && (
+          <section aria-labelledby="simulasi-material" className="border-b border-stone-200 bg-white py-5 sm:py-8">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <h2 id="simulasi-material" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">Simulasi harga paving block per meter untuk kebutuhan material</h2>
+              <p className="mt-2 text-sm text-slate-700">Harga mulai {BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id} untuk material. Berikut contoh perhitungan luas × harga mulai; bukan daftar harga per model atau penawaran tetap.</p>
+              <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200">
+                <table className="w-full text-left text-sm text-slate-800">
+                  <thead className="bg-slate-100"><tr><th scope="col" className="p-3">Luas kebutuhan</th><th scope="col" className="p-3">Simulasi material mulai</th></tr></thead>
+                  <tbody>{[10, 50, 100, 200].map((area) => (
+                    <tr key={area} className="border-t border-slate-200"><th scope="row" className="p-3 font-medium">{area} m²</th><td className="p-3 font-semibold">Rp{(area * BUSINESS_FACTS.pricing.materialStartingPricePerM2).toLocaleString("id-ID")}</td></tr>
+                  ))}</tbody>
+                </table>
+              </div>
+              <p className="mt-3 text-xs text-slate-600">Harga akhir mengikuti model, ketebalan, mutu, warna dan volume. Belum termasuk tenaga pasang, persiapan lahan atau material pendukung. Gratis pengiriman dan penurunan barang khusus Jabodetabek.</p>
+              <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+                <a href="#harga-spesifikasi" className="text-primary underline">Bandingkan model &amp; tebal paving</a>
+                <Link prefetch={false} href="/id/jasa-pemasangan-paving-block" className="text-primary underline">Estimasi harga borongan material dan pasang</Link>
+              </div>
+            </div>
+          </section>
+        )}
         <QuickPavingChoices lang={currentLang} />
         <section className="bg-white border-b border-stone-200/50 py-5 sm:py-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

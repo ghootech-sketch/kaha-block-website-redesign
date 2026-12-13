@@ -169,13 +169,13 @@ export default function RegionalPageTemplate({
             </nav>
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
               <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
-              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : "Hitung harga material paving block per m²"}</Link>
+              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : `Cek harga paving block per m² untuk ${regionName}`}</Link>
               <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See actual factory documentation" : "Lihat dokumentasi pabrik asli"}</Link>
             </div>
             <p className="mt-4 text-sm text-slate-700"><strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong>{" — "}{BUSINESS_FACTS.pricing.scope[lang]}{" "}{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[lang]}</p>
             <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
               <Link href={"/" + lang + "/blog/harga-paving-block-conblock-" + slug + "-2026"} className="text-primary hover:underline">{isEn ? "Pricing guide for " + regionName : "Panduan harga paving block " + regionName}</Link>
-              <Link href={"/" + lang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation quotation" : "Minta penawaran jasa pasang paving block"}</Link>
+              <Link href={"/" + lang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation quotation" : `Estimasi jasa pasang paving block di ${regionName}`}</Link>
             </div>
             <p className="mt-4 text-sm text-slate-600">{isEn ? "For a quote, send the model, approximate area and delivery address. See our documented installations to compare models and completed applications." : "Untuk penawaran, kirim model, perkiraan luas dan alamat pengiriman. Lihat dokumentasi pekerjaan untuk membandingkan model dan hasil aplikasi."}{" "}<Link href={`/${lang}/projects`} className="text-primary font-semibold underline">{isEn ? "Project gallery" : "Galeri proyek"}</Link>.</p>
           </div>

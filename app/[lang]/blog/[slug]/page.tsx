@@ -266,7 +266,7 @@ export default async function BlogPostPage({
           </div>
         </aside>
 
-        {(post.slug.startsWith("harga-paving-block-conblock-") || ["mutu-beton-k250-k300-k400-paving-block", "topi-uskup-pengunci-paving-block-jalan-lingkungan", "jasa-pasang-paving-block-biaya-borongan-checklist-proyek", "persiapan-sebelum-pemasangan-paving-block", "perbedaan-ketebalan-paving-block-6cm-8cm-10cm"].includes(post.slug)) && (
+        {(post.slug.startsWith("harga-paving-block-conblock-") || ["mutu-beton-k250-k300-k400-paving-block", "topi-uskup-pengunci-paving-block-jalan-lingkungan", "jasa-pasang-paving-block-biaya-borongan-checklist-proyek", "persiapan-sebelum-pemasangan-paving-block", "perbedaan-ketebalan-paving-block-6cm-8cm-10cm", "paving-block-ramah-lingkungan-resapan-air", "paving-block-parkir-pergudangan-kawasan-industri", "cara-merencanakan-kebutuhan-paving-block"].includes(post.slug)) && (
           <aside className="mb-8 rounded-xl border border-slate-200 bg-white p-5">
             <p className="font-semibold text-slate-900">{isEn ? "Planning to buy or install paving blocks?" : "Butuh material atau pemasangan paving block?"}</p>
             <p className="mt-2 text-sm text-slate-600">{isEn ? "Compare material pricing, installation scope and factory supply." : "Setelah memilih mutu beton dan model, hitung kebutuhan material per m² atau minta estimasi borongan sesuai kondisi lahan. Harga awal material bukan harga paket pemasangan."}</p>

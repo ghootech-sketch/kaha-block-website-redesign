@@ -250,6 +250,11 @@ export default async function Home({
                   : "For a faster check, simply prepare your project location + estimated area."}
               </p>
 
+              <nav aria-label={currentLang === "id" ? "Harga dan jasa pemasangan" : "Pricing and installation"} className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-semibold text-white">
+                <Link prefetch={false} href={`/${currentLang}/harga-paving-block`} className="underline underline-offset-4 hover:text-accent">{currentLang === "id" ? "Harga paving block per m²" : "Paving block price per m²"}</Link>
+                <Link prefetch={false} href={`/${currentLang}/jasa-pemasangan-paving-block`} className="underline underline-offset-4 hover:text-accent">{currentLang === "id" ? "Jasa pasang & borongan" : "Installation services"}</Link>
+              </nav>
+
               {/* 5. Trust / Fact Rail - Architectural Specification Strip Directly Below CTAs */}
               <div className="pt-3.5 lg:pt-4 pb-2.5 sm:pb-3 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-4 lg:gap-0 lg:flex lg:items-center lg:divide-x lg:divide-white/15">
                 {/* Fact 1: Sejak 2015 */}

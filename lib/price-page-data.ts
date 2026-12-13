@@ -30,7 +30,7 @@ export interface PricePageContent {
 export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
   id: {
     eyebrow: "HARGA LANGSUNG PABRIK • JABODETABEK",
-    h1: "Harga Paving Block per Meter Persegi",
+    h1: "Harga Paving Block per Meter Persegi (m²)",
     heroDesc:
       "Material paving block mulai " +
       BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id +
