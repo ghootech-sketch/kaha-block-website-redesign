@@ -61,7 +61,7 @@ export default async function JasaPemasanganPage({
         variant="sales"
         compactMobile
         eyebrow={isEn ? "FACTORY-DIRECT INSTALLATION CONTRACTOR" : "KONTRAKTOR LANGSUNG PABRIK"}
-        title={isEn ? data.h1 : "Jasa Pasang Paving Block & Borongan di Jabodetabek"}
+        title={isEn ? data.h1 : "Jasa Pasang Paving Block di Jabodetabek"}
         description={isEn ? "Installation-only or material and installation for homes, driveways, parking areas, neighbourhood roads and industrial projects. Request a site-specific quotation." : "Jasa pasang paving block untuk halaman, carport, jalan lingkungan, parkiran dan proyek industri. Pilih tenaga pasang saja atau material sekaligus pemasangan langsung dari Kaha Block."}
       >
         <div className="flex flex-wrap gap-3">
@@ -79,10 +79,10 @@ export default async function JasaPemasanganPage({
       </PageHero>
       <section className="bg-white border-b border-stone-200 py-5 sm:py-8">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold text-slate-900">{isEn ? "Installation price per m²" : "Harga jasa pasang & borongan per m²"}</h2>
+          <h2 className="text-xl font-bold text-slate-900">{isEn ? "Installation price per m²" : "Harga jasa pasang paving block & borongan per m²"}</h2>
           <p className="mt-2 text-sm text-slate-700">{isEn ? "Choose installation-only or supply and installation. Labour, preparation, compaction and other materials depend on site conditions. Published material starting price is separate." : "Biaya jasa pasang paving block per m² dihitung dari luas, akses, kondisi tanah, kebutuhan pemadatan, pasir alas, kanstin dan tenaga kerja. Pilih tenaga pasang saja atau borongan material dan pemasangan. Harga mulai Rp90.000/m² hanya untuk material paving, bukan tarif jasa pasang. Kirim foto lahan dan lokasi untuk rincian penawaran."}</p>
           <div className="mt-3 grid gap-3 sm:grid-cols-2">
-            <div className="rounded-lg border border-stone-200 p-3"><h3 className="font-semibold text-slate-900">{isEn ? "Labor only" : "Jasa pasang saja"}</h3><p className="mt-1 text-sm text-slate-700">{isEn ? "Already have paving blocks? Ask for a quotation separating labor, site preparation and supporting materials." : "Sudah punya paving block? Minta rincian tenaga pasang, persiapan lahan dan bahan pendukung yang diperlukan."}</p></div>
+            <div className="rounded-lg border border-stone-200 p-3"><h3 className="font-semibold text-slate-900">{isEn ? "Labor only" : "Jasa pasang saja"}</h3><p className="mt-1 text-sm text-slate-700">{isEn ? "Already have paving blocks? Ask for a quotation separating labor, site preparation and supporting materials." : "Sudah punya paving block? Minta rincian upah tenaga pasang per m², persiapan lahan dan bahan pendukung. Konfirmasi apakah pemadatan dan finishing termasuk."}</p></div>
             <div className="rounded-lg border border-stone-200 p-3"><h3 className="font-semibold text-slate-900">{isEn ? "Material + installation" : "Borongan material + pasang"}</h3><p className="mt-1 text-sm text-slate-700">{isEn ? "Compare the material subtotal, installation scope and additional work before agreeing to the quote." : "Bandingkan subtotal material, jasa pemasangan dan pekerjaan tambahan sebelum menyetujui penawaran."}</p></div>
           </div>
           <div className="mt-3 grid grid-cols-2 gap-3">

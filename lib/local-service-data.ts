@@ -798,8 +798,8 @@ export const REGIONAL_PAGES_DATA: Record<
   tangerang: {
     id: {
       slug: "tangerang",
-      eyebrow: "PABRIK UTAMA & SUPPLIER DIRECT",
-      h1: "Pabrik & Jual Paving Block Tangerang",
+      eyebrow: "SUPPLIER TANGERANG RAYA",
+      h1: "Jual Paving Block Tangerang & Jasa Pasang",
       heroDesc:
         "PT Kaha Sukses Mandiri (Kaha Block) mengoperasikan fasilitas produksi seluas 9.080 m² di Cisauk, Kabupaten Tangerang. Kami melayani pabrik/supplier, jual dan pengadaan paving block/conblock, konsultasi harga sesuai spesifikasi dan volume, pengiriman, serta jasa pasang untuk Kabupaten Tangerang, Kota Tangerang, Tangerang Selatan, dan Cisauk.",
       factoryContextNotice:

@@ -81,9 +81,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   hargaPaving: {
     path: "/harga-paving-block",
     id: {
-      title: "Harga Paving Block per Meter (m²) Mulai Rp90.000 | Kaha Block",
+      title: "Harga Paving Block per Meter: Mulai Rp90.000/m² | Kaha Block",
       description:
-        "Cek harga paving block per meter persegi mulai Rp90.000/m² untuk material. Hitung biaya sesuai luas, model dan mutu. Gratis kirim Jabodetabek; pasang terpisah.",
+        "Harga material paving block mulai Rp90.000/m². Simulasi biaya per meter, cek model 6–10 cm dan mutu. Gratis kirim Jabodetabek; jasa pasang terpisah.",
     },
     en: {
       title: "Paving Block Price per m² | Kaha Block",
@@ -146,9 +146,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   jasaPemasangan: {
     path: "/jasa-pemasangan-paving-block",
     id: {
-      title: "Jasa Pasang Paving Block & Borongan per m² | Kaha Block",
+      title: "Jasa Pasang Paving Block Jabodetabek | Kaha Block",
       description:
-        "Minta estimasi biaya pasang paving block per m²: tenaga saja atau borongan material dan pasang. Lihat dokumentasi proyek Kaha Block di Jabodetabek.",
+        "Kontraktor paving block Jabodetabek. Minta estimasi upah pasang per m² atau borongan material dan pasang sesuai luas, kondisi lahan dan lokasi proyek.",
     },
     en: {
       title: "Paving Block Installation Contractor Jabodetabek | KAHA BLOCK",
@@ -185,9 +185,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaTangerang: {
     path: "/area-layanan/tangerang",
     id: {
-      title: "Pabrik & Jual Paving Block Tangerang | Kaha Block",
+      title: "Jual Paving Block Tangerang & Jasa Pasang | Kaha Block",
       description:
-        "Pabrik dan jual paving block Tangerang di Cisauk. Material mulai Rp90.000/m², pilihan K-250/K-300/K-400 sesuai produk, gratis kirim Jabodetabek.",
+        "Jual paving block Tangerang dari pabrik Cisauk. Cek harga mulai Rp90.000/m² untuk material, stok dan jasa pasang. Gratis kirim dan penurunan Jabodetabek.",
     },
     en: {
       title: "Paving Block Factory Tangerang & Installation | KAHA BLOCK",
@@ -200,7 +200,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Jual Paving Block Bekasi & Jasa Pasang | Kaha Block",
       description:
-        "Jasa pasang dan borongan paving block Bekasi, Cikarang dan Tambun. Material langsung pabrik Cisauk; estimasi pemasangan berdasarkan luas dan kondisi lahan.",
+        "Jual paving block Bekasi, Cikarang dan Tambun langsung dari pabrik Cisauk. Cek stok, harga material dan estimasi jasa pasang. Gratis kirim Jabodetabek.",
     },
     en: {
       title: "Paving Block Supplier Bekasi & Installation | KAHA BLOCK",
@@ -224,9 +224,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaBogor: {
     path: "/area-layanan/bogor",
     id: {
-      title: "Supplier & Vendor Paving Block Bogor + Jasa Pasang | KAHA BLOCK",
+      title: "Jual Paving Block Bogor & Jasa Pasang | Kaha Block",
       description:
-        "Supplier dan vendor paving block/conblock untuk proyek Kota/Kabupaten Bogor, lengkap dengan jasa pasang serta pengiriman langsung dari pabrik Cisauk.",
+        "Supplier paving block Kota dan Kabupaten Bogor. Material mulai Rp90.000/m², dikirim dari pabrik Cisauk; jasa pasang tersedia sesuai penawaran.",
     },
     en: {
       title: "Paving Block Supplier Bogor & Installation | KAHA BLOCK",

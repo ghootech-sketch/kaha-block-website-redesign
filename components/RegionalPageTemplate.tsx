@@ -170,7 +170,7 @@ export default function RegionalPageTemplate({
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
               <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
               <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : `Cek harga paving block per m² untuk ${regionName}`}</Link>
-              <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See actual factory documentation" : "Lihat dokumentasi pabrik asli"}</Link>
+              <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See the Cisauk factory" : "Lihat pabrik paving block di Cisauk"}</Link>
             </div>
             <p className="mt-4 text-sm text-slate-700"><strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong>{" — "}{BUSINESS_FACTS.pricing.scope[lang]}{" "}{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[lang]}</p>
             <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
