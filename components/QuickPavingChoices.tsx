@@ -7,13 +7,13 @@ import type { Locale } from "@/lib/dictionary";
 
 export default function QuickPavingChoices({ lang, catalog = false }: { lang: Locale; catalog?: boolean }) {
   const en = lang === "en";
-  const products = getAllProducts(lang).filter(p => ["truepave", "half-tahu", "paving-hexagonal", "ubin", "topi-uskup"].includes(p.slug));
+  const products = getAllProducts(lang).filter(p => ["truepave", "half-tahu", "topi-uskup"].includes(p.slug));
   return (
     <section aria-labelledby="quick-paving-title" className="border-b border-stone-200 bg-white py-5 sm:py-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 id="quick-paving-title" className="text-xl font-bold font-heading text-slate-900">{en ? "Choose your model and request a quote" : "Pilih model paving & cek harga sesuai spesifikasi"}</h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-700">{en ? "Starting material price: " : "Harga mulai material: "}<strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}</strong>. {en ? "Ask for your chosen thickness, grade, colour and area. Installation is quoted separately." : "Tanyakan harga model, tebal, mutu K-250/K-300/K-400 sesuai ketersediaan, warna dan luas. Jasa pasang dihitung terpisah."}</p>
-        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-3">
           {products.map(p => (
             <article key={p.slug} className="min-w-0 overflow-hidden rounded-xl border border-stone-200 bg-surface">
               <Link href={catalog ? "#" + p.anchorId : "/" + lang + "/products/" + p.slug} className="relative block aspect-[4/3] bg-white">

@@ -3,7 +3,7 @@ import { getProductData } from "@/lib/products-data";
 import type { Locale } from "@/lib/dictionary";
 import { BUSINESS_FACTS } from "@/lib/business-facts";
 
-const models = ["truepave", "half-tahu", "paving-hexagonal", "ubin", "topi-uskup"] as const;
+const models = ["truepave", "half-tahu", "topi-uskup"] as const;
 
 export default function PavingSpecificationTable({ lang }: { lang: Locale }) {
   const en = lang === "en";

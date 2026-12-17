@@ -226,7 +226,7 @@ async function run() {
 
   // Quote-only detail pages retain page, breadcrumb and image data, not invalid Product snippets.
   console.log("\n[F2] Testing quote-only product detail schema");
-  for (const path of ["/id/products/paving-hexagonal", "/en/products/truepave"]) {
+  for (const path of ["/id/products/half-tahu", "/en/products/truepave"]) {
     try {
       const { res, text } = await fetchText(path);
       const blocks = extractJsonLdScripts(text).join(" ");

@@ -53,8 +53,6 @@ export default async function HargaPavingBlockPage({
   const productLinks = [
     { href: "/" + currentLang + "/products/truepave", label: isEn ? "Rectangular / Truepave" : "Paving Bata / Truepave" },
     { href: "/" + currentLang + "/products/half-tahu", label: isEn ? "Half Block" : "Paving Half / Tahu 10,5 × 10,5 cm" },
-    { href: "/" + currentLang + "/products/paving-hexagonal", label: isEn ? "Hexagonal Paver" : "Paving Hexagonal / Segi Enam" },
-    { href: "/" + currentLang + "/products/ubin", label: isEn ? "Tile Paver" : "Paving Ubin 8 cm" },
     { href: "/" + currentLang + "/products/topi-uskup", label: isEn ? "Bishop Hat Edge Paver" : "Topi Uskup" },
     { href: "/" + currentLang + "/products/kanstein-jepit", label: isEn ? "Edge Curb" : "Kanstein / Kanstin Jepit" },
   ];

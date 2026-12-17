@@ -8,7 +8,7 @@ export const article2Id: BlogPost = {
   category: "Spesifikasi & Mutu",
   categorySlug: "spec",
   publishedAt: "2026-08-31",
-  updatedAt: "2026-09-27",
+  updatedAt: "2026-12-17",
   readingTime: "8 menit baca",
   image: "/images/products/kaha-block-truepave.webp",
   imageAlt: "Produk paving block Truepave Kaha Block dengan pilihan ketebalan 6 cm, 8 cm, dan 10 cm",
@@ -34,7 +34,7 @@ export const article2Id: BlogPost = {
       heading: "2. Paving Block Ketebalan 6 cm: Karakteristik dan Aplikasi",
       paragraphs: [
         "Paving block dengan ketebalan 6 cm merupakan standar paling populer untuk proyek skala hunian pribadi, perumahan kelompok, dan area pedestrian.",
-        "Dengan bobot yang relatif lebih ringan dibanding varian yang lebih tebal, varian 6 cm seperti [Paving Truepave 6 cm](/id/products/truepave) atau [Paving Hexagonal 6 cm](/id/products/paving-hexagonal) sangat efisien dalam proses transportasi logistik dan mempermudah tukang saat proses pemasangan manual di halaman rumah.",
+        "Dengan bobot yang relatif lebih ringan dibanding varian yang lebih tebal, varian 6 cm seperti [Paving Truepave 6 cm](/id/products/truepave) sangat efisien dalam proses transportasi logistik dan mempermudah tukang saat proses pemasangan manual di halaman rumah.",
       ],
       subsections: [
         {
@@ -58,7 +58,7 @@ export const article2Id: BlogPost = {
       heading: "3. Paving Block Ketebalan 8 cm: Standar Proyek dan Komersial",
       paragraphs: [
         "Paving block 8 cm adalah standar emas (gold standard) untuk jalan lingkungan, perumahan skala menengah ke atas, kawasan ruko komersial, dan area publik yang sering dilalui kendaraan bertonase sedang.",
-        "Ketebalan 8 cm pada model [Truepave 8 cm](/id/products/truepave) maupun [Hexagonal 8 cm](/id/products/paving-hexagonal) memberikan keseimbangan optimal antara kekuatan geser tinggi, stabilitas interlocking lateral, dan efisiensi biaya material.",
+        "Ketebalan 8 cm pada model [Truepave 8 cm](/id/products/truepave) memberikan keseimbangan optimal antara kekuatan geser tinggi, stabilitas interlocking lateral, dan efisiensi biaya material.",
       ],
       subsections: [
         {
@@ -114,7 +114,7 @@ export const article2Id: BlogPost = {
           ["Target Kendaraan", "Motor, Sedan, MPV, SUV Keluarga", "Truk Engkel, Truk Sampah, Bus, Mobil Box", "Truk Tronton, Kontainer, Trailer, Forklift Berat"],
           ["Aplikasi Utama", "Carport rumah, taman, pedestrian", "Jalan utama cluster, ruko, mall, SPBU", "Kawasan industri, logistik, container yard"],
           ["Kebutuhan Pondasi Base", "10 - 15 cm agregat padat", "15 - 25 cm agregat padat", "25 - 35 cm agregat kelas A + subbase khusus"],
-          ["Pola Susunan Rekomendasi", "Susun bata / Anyam / Hexa", "Tulang Ikan (Herringbone) 45° / 90°", "Tulang Ikan (Herringbone) 90° Wajib"],
+          ["Pola Susunan Rekomendasi", "Susun bata / Anyam", "Tulang Ikan (Herringbone) 45° / 90°", "Tulang Ikan (Herringbone) 90° Wajib"],
         ],
       },
       callout: {
@@ -212,7 +212,7 @@ export const article2En: BlogPost = {
   category: "Specifications & Grades",
   categorySlug: "spec",
   publishedAt: "2026-08-31",
-  updatedAt: "2026-09-27",
+  updatedAt: "2026-12-17",
   readingTime: "8 min read",
   image: "/images/products/kaha-block-truepave.webp",
   imageAlt: "Kaha Block Truepave paving block available in 6 cm, 8 cm, and 10 cm thickness options",
@@ -238,7 +238,7 @@ export const article2En: BlogPost = {
       heading: "2. 6 cm Concrete Pavers: Applications and Properties",
       paragraphs: [
         "The 6 cm paver is the standard choice for private residential applications, garden landscaping, and municipal pedestrian sidewalks.",
-        "Being lighter than thicker models, variants like the [6 cm Truepave Paver](/en/products/truepave) or [6 cm Hexagonal Paver](/en/products/paving-hexagonal) reduce transportation freight costs and enable fast manual handling for installers.",
+        "Being lighter than thicker models, variants like the [6 cm Truepave Paver](/en/products/truepave) reduce transportation freight costs and enable fast manual handling for installers.",
       ],
       subsections: [
         {
@@ -262,7 +262,7 @@ export const article2En: BlogPost = {
       heading: "3. 8 cm Concrete Pavers: The Commercial and Infrastructure Standard",
       paragraphs: [
         "The 8 cm paver represents the industry gold standard for neighborhood collector roads, commercial complexes, and public parking lots accommodating medium-to-heavy traffic.",
-        "An 8 cm thickness—such as our [8 cm Truepave](/en/products/truepave) or [8 cm Hexagonal Pavers](/en/products/paving-hexagonal)—delivers the optimal balance between high shear capacity, lateral interlock stability, and cost-effective material efficiency.",
+        "An 8 cm thickness—such as our [8 cm Truepave](/en/products/truepave)—delivers the optimal balance between high shear capacity, lateral interlock stability, and cost-effective material efficiency.",
       ],
       subsections: [
         {
@@ -318,7 +318,7 @@ export const article2En: BlogPost = {
           ["Target Vehicles", "Motorcycles, Cars, Family SUVs", "Delivery Trucks, Refuse Trucks, Buses", "Container Trucks, Trailers, Forklifts"],
           ["Primary Application", "Driveways, gardens, pedestrian", "Subdivision roads, plazas, commercial lots", "Industrial zones, logistics parks, ports"],
           ["Base Course Thickness", "10 - 15 cm compacted stone base", "15 - 25 cm compacted aggregate", "25 - 35 cm heavy class A aggregate base"],
-          ["Recommended Pattern", "Stretcher / Herringbone / Hexa", "45° / 90° Herringbone Layout", "90° Herringbone Required"],
+          ["Recommended Pattern", "Stretcher / Herringbone", "45° / 90° Herringbone Layout", "90° Herringbone Required"],
         ],
       },
     },

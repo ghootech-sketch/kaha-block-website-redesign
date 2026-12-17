@@ -14,9 +14,6 @@ const pages = {
     "jual paving block terdekat",
     "paving block terdekat"
   ],
-  "/id/products/paving-hexagonal": [
-    "harga paving block segi 6"
-  ],
   "/id/jasa-pemasangan-paving-block": [
     "jasa pasang paving block",
     "jasa pasang paving block terdekat",
@@ -49,4 +46,23 @@ for (const [path, terms] of Object.entries(pages)) {
   for (const term of terms) assert.ok(text.includes(term), `${path}: visible ${term}`);
   assert.ok(/href="https:\/\/wa\.me\/628558893030/.test(html), `${path}: primary WhatsApp link`);
   console.log(`[INTENT-CHECK] PASS ${path}: ${terms.length} contextual terms, one H1, primary WhatsApp`);
+}
+
+// Held product routes remain accessible, but must not generate product-specific sales leads.
+for (const lang of ["id", "en"]) {
+  for (const slug of ["paving-hexagonal", "ubin"]) {
+    const path = `/${lang}/products/${slug}`;
+    const response = await fetch(base + path);
+    assert.equal(response.status, 200, `${path}: temporary hold HTTP 200`);
+    const html = await response.text();
+    assert.ok(html.includes(lang === "id" ? "Produk sementara tidak tersedia" : "Product temporarily unavailable"), `${path}: visible hold notice`);
+    assert.ok(!/href="https:\/\/wa\.me[^"\n]*(?:Hexagonal|Hexagon|Hexa|Ubin|Tile%20Paver)/i.test(html), `${path}: no product-specific WhatsApp order link`);
+    assert.ok(html.includes(`href="/${lang}/products"`), `${path}: current catalogue link`);
+  }
+  for (const route of ["", "/products", "/harga-paving-block", "/jasa-pemasangan-paving-block", "/paving-block-warna", ...["tangerang", "jakarta", "bekasi", "depok", "bogor"].map(region => `/area-layanan/${region}`)]) {
+    const path = `/${lang}${route}`;
+    const response = await fetch(base + path);
+    const html = await response.text();
+    for (const slug of ["paving-hexagonal", "ubin"]) assert.ok(!html.includes(`href="/${lang}/products/${slug}"`), `${path}: no held product catalogue link`);
+  }
 }
