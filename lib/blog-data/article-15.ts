@@ -8,7 +8,7 @@ export const article15Id: BlogPost = {
   category: "Update Harga",
   categorySlug: "pricing",
   publishedAt: "2026-10-02",
-  updatedAt: "2026-10-03",
+  updatedAt: "2026-12-17",
   readingTime: "7 menit baca",
   image: "/images/projects/kaha-block-dokumentasi-14.webp",
   imageAlt: "Dokumentasi perkerasan paving block jalan perumahan dan halaman hunian di Kota Depok",
@@ -31,7 +31,7 @@ export const article15Id: BlogPost = {
       callout: {
         type: "info",
         title: "Panduan Pemilihan Produk",
-        text: "Kesesuaian motif Truepave, Hexagonal, atau Ubin untuk lanskap rumah dapat dipelajari pada [panduan memilih paving block hunian dan proyek](/id/blog/panduan-memilih-paving-block-hunian-proyek).",
+        text: "Kesesuaian motif Truepave, Half/Tahu, atau Topi Uskup untuk lanskap rumah dapat dipelajari pada [panduan memilih paving block hunian dan proyek](/id/blog/panduan-memilih-paving-block-hunian-proyek).",
       },
     },
     {
@@ -128,7 +128,7 @@ export const article15En: BlogPost = {
   category: "Price Update",
   categorySlug: "pricing",
   publishedAt: "2026-10-02",
-  updatedAt: "2026-10-03",
+  updatedAt: "2026-12-17",
   readingTime: "7 min read",
   image: "/images/projects/kaha-block-dokumentasi-14.webp",
   imageAlt: "Documentation of residential paving block driveway and cluster roads in Depok City",
@@ -151,7 +151,7 @@ export const article15En: BlogPost = {
       callout: {
         type: "info",
         title: "Product Profiles for Landscaping",
-        text: "Compare Truepave, Hexagonal, and Tile models for residential landscaping in our [guide to selecting paving blocks for homes and projects](/en/blog/panduan-memilih-paving-block-hunian-proyek).",
+        text: "Compare Truepave, Half, and Bishop Hat models for residential landscaping in our [guide to selecting paving blocks for homes and projects](/en/blog/panduan-memilih-paving-block-hunian-proyek).",
       },
     },
     {

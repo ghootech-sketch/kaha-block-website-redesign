@@ -8,7 +8,7 @@ export const article16Id: BlogPost = {
   category: "Update Harga",
   categorySlug: "pricing",
   publishedAt: "2026-10-02",
-  updatedAt: "2026-10-03",
+  updatedAt: "2026-12-17",
   readingTime: "7 menit baca",
   image: "/images/projects/kaha-block-dokumentasi-09.webp",
   imageAlt: "Dokumentasi perkerasan conblock proyek komersial dan hunian di Kota Bogor oleh Kaha Block",
@@ -31,7 +31,7 @@ export const article16Id: BlogPost = {
       callout: {
         type: "info",
         title: "Katalog Produk",
-        text: "Pilihan bentuk balok persegi, hexagonal, maupun ubin dekoratif dapat ditinjau melalui [katalog produk Kaha Block](/id/products).",
+        text: "Pilihan paving bata, tahu, dan topi uskup dapat ditinjau melalui [katalog produk Kaha Block](/id/products).",
       },
     },
     {
@@ -43,7 +43,7 @@ export const article16Id: BlogPost = {
       list: {
         title: "Penerapan Profil Paving:",
         items: [
-          "**Pelataran Kafe dan Ruang Terbuka Komersial**: Sering menggunakan kombinasi profil Ubin atau Hexagonal dengan aksen warna alami untuk menghadirkan kesan rapi dan bersih bagi pengunjung.",
+          "**Pelataran Kafe dan Ruang Terbuka Komersial**: Sering menggunakan kombinasi paving bata atau tahu dengan aksen warna alami untuk menghadirkan kesan rapi dan bersih bagi pengunjung.",
           "**Jalan Lingkungan dan Parkir Ruko**: Model Truepave bata tebal 8 cm dengan mutu beton K-300 sering dipertimbangkan karena memiliki daya kancing interlocking yang stabil untuk kendaraan harian.",
         ],
       },
@@ -85,7 +85,7 @@ export const article16Id: BlogPost = {
     title: "Pokok Anggaran Paving Kota Bogor",
     points: [
       "Harga awal Rp90.000/m²* berfungsi sebagai acuan dasar material pracetak sebelum penyesuaian volume dan spesifikasi.",
-      "Profil Truepave bata ideal untuk jalan lingkungan, sedangkan Hexagonal dan Ubin populer untuk pelataran komersial.",
+      "Profil Truepave bata ideal untuk jalan lingkungan, sementara paving bata dan tahu dapat dipertimbangkan untuk pelataran komersial sesuai kebutuhan proyek.",
       "Informasi lebar jalan masuk membantu penentuan jenis armada pengangkut material yang tepat.",
       "Penawaran resmi memerlukan kejelasan luas area, titik proyek Kota Bogor, dan pilihan skema pengerjaan.",
     ],
@@ -99,7 +99,7 @@ export const article16Id: BlogPost = {
       },
       {
         question: "Model paving block apa yang banyak dipilih untuk pelataran usaha di Kota Bogor?",
-        answer: "Untuk pelataran kafe dan ruang terbuka komersial, model Ubin dan Hexagonal sering dipilih karena memberikan tampilan estetis, sedangkan model Truepave bata tebal 8 cm menjadi pilihan utama untuk area parkir.",
+        answer: "Untuk pelataran kafe dan ruang terbuka komersial, model bata dan tahu dapat dipertimbangkan sesuai pola dan kebutuhan estetika, sedangkan model Truepave bata tebal 8 cm menjadi pilihan utama untuk area parkir.",
       },
       {
         question: "Mengapa kondisi jalan akses proyek perlu disampaikan sebelum pengiriman ke Bogor?",
@@ -126,7 +126,7 @@ export const article16En: BlogPost = {
   category: "Price Update",
   categorySlug: "pricing",
   publishedAt: "2026-10-02",
-  updatedAt: "2026-10-03",
+  updatedAt: "2026-12-17",
   readingTime: "7 min read",
   image: "/images/projects/kaha-block-dokumentasi-09.webp",
   imageAlt: "Documentation of commercial and residential paving block projects in Bogor City by Kaha Block",
@@ -149,7 +149,7 @@ export const article16En: BlogPost = {
       callout: {
         type: "info",
         title: "Product Profiles",
-        text: "Compare rectangular, hexagonal, and tile unit geometries in our [product catalog](/en/products).",
+        text: "Compare rectangular, half, and Bishop Hat unit geometries in our [product catalog](/en/products).",
       },
     },
     {
@@ -161,7 +161,7 @@ export const article16En: BlogPost = {
       list: {
         title: "Profile Application Categories:",
         items: [
-          "**Outdoor Hospitality Courtyards**: Frequently specify Tile or Hexagonal blocks with subtle color accents to establish an organized, attractive surface for visitors.",
+          "**Outdoor Hospitality Courtyards**: Consider rectangular or half blocks with subtle color accents to establish an organized, attractive surface for visitors.",
           "**Residential Streets and Shop-House Parking**: 8 cm Truepave rectangular blocks with concrete grade K-300 are commonly evaluated, providing interlocking resistance for vehicle turning movements.",
         ],
       },
@@ -203,7 +203,7 @@ export const article16En: BlogPost = {
     title: "Bogor City Paving Key Points",
     points: [
       "The starting price of Rp90,000/m²* serves as a factory-gate baseline prior to volume and specification tailoring.",
-      "Truepave rectangular units are suited for neighborhood streets, while Hexagonal and Tile profiles enhance commercial courtyards.",
+      "Truepave rectangular units are suited for neighborhood streets, while rectangular and half blocks may also suit commercial courtyards.",
       "Providing street access dimensions helps determine appropriate delivery vehicle sizing.",
       "Formal proposals require clear square meter estimates, project location in Bogor City, and scope definition.",
     ],
@@ -217,7 +217,7 @@ export const article16En: BlogPost = {
       },
       {
         question: "Which block profiles are popular for commercial outdoor spaces in Bogor?",
-        answer: "Tile and Hexagonal models are popular for dining courtyards due to their clean visual geometry, while 8 cm Truepave rectangular units remain the standard for commercial parking bays.",
+        answer: "Rectangular and half blocks can be considered for dining courtyards according to the desired layout, while 8 cm Truepave rectangular units remain the standard for commercial parking bays.",
       },
       {
         question: "Why should access street conditions be communicated before delivery to Bogor?",

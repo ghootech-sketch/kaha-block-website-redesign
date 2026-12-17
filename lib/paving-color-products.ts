@@ -4,7 +4,7 @@ import type { Locale } from "./dictionary";
 
 // Read the existing catalog instead of inventing extra color availability.
 export function getColorProducts(lang: Locale): ColorProduct[] {
-  const ids = ["truepave", "half-tahu", "paving-hexagonal", "ubin", "topi-uskup"];
+  const ids = ["truepave", "half-tahu", "topi-uskup"];
   return getAllProducts(lang).filter((p) => ids.includes(p.slug)).map((p) => {
     const colorSpec = p.specs.find((s) => s.label === (lang === "id" ? "Pilihan Warna" : "Color Options"));
     const allowed = colorSpec?.value.split(",").map((v) => v.trim().toLowerCase()) || [];

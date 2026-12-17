@@ -8,7 +8,7 @@ export const article1Id: BlogPost = {
   category: "Panduan & Perencanaan",
   categorySlug: "guide",
   publishedAt: "2026-08-31",
-  updatedAt: "2026-09-12",
+  updatedAt: "2026-12-17",
   readingTime: "7 menit baca",
   image: "/images/projects/kaha-block-dokumentasi-03.webp",
   imageAlt: "Hasil jadi pemasangan paving block Kaha Block untuk dokumentasi proyek",
@@ -88,14 +88,14 @@ export const article1Id: BlogPost = {
           id: "bentuk-segi-enam-hexa",
           heading: "Bentuk Segi Enam (Hexagonal / Hexa)",
           paragraphs: [
-            "Bentuk [Paving Hexagonal (Segi Enam)](/id/products/paving-hexagonal) memiliki enam sisi pengunci yang memberikan distribusi beban simetris ke segala arah. Model ini sangat cocok untuk jalan lingkungan perumahan dan pelataran luas karena menghasilkan tampilan estetis geometris yang rapi sekaligus kokoh.",
+            "Bentuk Paving Hexagonal (Segi Enam) memiliki enam sisi pengunci yang memberikan distribusi beban simetris ke segala arah. Model ini sangat cocok untuk jalan lingkungan perumahan dan pelataran luas karena menghasilkan tampilan estetis geometris yang rapi sekaligus kokoh. Model ini sementara tidak ditawarkan oleh Kaha Block.",
           ],
         },
         {
           id: "bentuk-ubin-persegi",
           heading: "Bentuk Ubin (Square / Kotak)",
           paragraphs: [
-            "Paving model [Ubin Persegi](/id/products/ubin) menghasilkan kesan modern, lapang, dan minimalis. Model ini sangat digemari pada pedestrian perkotaan, pelataran plaza gedung pertemuan, dan teras hunian kontemporer.",
+            "Paving model Ubin Persegi menghasilkan kesan modern, lapang, dan minimalis. Model ini sangat digemari pada pedestrian perkotaan, pelataran plaza gedung pertemuan, dan teras hunian kontemporer. Model ini sementara tidak ditawarkan oleh Kaha Block.",
           ],
         },
         {
@@ -159,7 +159,7 @@ export const article1Id: BlogPost = {
       heading: "6. Solusi Terintegrasi Bersama Kaha Block",
       paragraphs: [
         "PT Kaha Sukses Mandiri (Kaha Block) yang beroperasi sejak 2015 di atas fasilitas pabrik seluas 9.080 m² di Cisauk, Tangerang, menyediakan pilihan mutu beton K-250, K-300, dan K-400 pada lini produksi sesuai kebutuhan dan spesifikasi produk/proyek menggunakan mesin full otomatis hidrolik modern.",
-        "Kaha Block memproduksi aneka model paving presisi—termasuk Truepave, Hexagonal, Ubin, Topi Uskup (K-300), dan aneka Kanstein—serta melayani paket pengadaan material dan jasa pemasangan profesional untuk wilayah Jabodetabek. Ketersediaan mutu pada masing-masing produk dikonfirmasi saat konsultasi. Lihat hasil pengerjaan kami di [Galeri Proyek Kaha Block](/id/projects).",
+        "Kaha Block memproduksi aneka model paving presisi—termasuk Truepave, Half/Tahu, Topi Uskup (K-300), dan aneka Kanstein—serta melayani paket pengadaan material dan jasa pemasangan profesional untuk wilayah Jabodetabek. Ketersediaan mutu pada masing-masing produk dikonfirmasi saat konsultasi. Lihat hasil pengerjaan kami di [Galeri Proyek Kaha Block](/id/projects).",
       ],
     },
     {
@@ -228,7 +228,7 @@ export const article1En: BlogPost = {
   category: "Guides & Planning",
   categorySlug: "guide",
   publishedAt: "2026-08-31",
-  updatedAt: "2026-09-12",
+  updatedAt: "2026-12-17",
   readingTime: "7 min read",
   image: "/images/projects/kaha-block-dokumentasi-03.webp",
   imageAlt: "Completed Kaha Block paving block installation documented at a project site",
@@ -308,14 +308,14 @@ export const article1En: BlogPost = {
           id: "hexagonal-shape",
           heading: "Hexagonal Block (Hexa)",
           paragraphs: [
-            "Featuring six interlocking boundary faces, the [Hexagonal Paving Block](/en/products/paving-hexagonal) offers symmetrical stress distribution across all directions. It is widely specified for residential boulevards and expansive parking plazas where clean geometric lines and structural reliability are required.",
+            "Featuring six interlocking boundary faces, the Hexagonal Paving Block offers symmetrical stress distribution across all directions. It is widely specified for residential boulevards and expansive parking plazas where clean geometric lines and structural reliability are required. This model is temporarily not offered by Kaha Block.",
           ],
         },
         {
           id: "square-tile-shape",
           heading: "Square Paver (Tile / Ubin)",
           paragraphs: [
-            "The [Square Tile Paver](/en/products/ubin) produces a clean, contemporary, and architectural aesthetic. They are particularly popular for pedestrian esplanades, public plazas, and modern architectural courtyards.",
+            "The Square Tile Paver produces a clean, contemporary, and architectural aesthetic. They are particularly popular for pedestrian esplanades, public plazas, and modern architectural courtyards. This model is temporarily not offered by Kaha Block.",
           ],
         },
         {
@@ -379,7 +379,7 @@ export const article1En: BlogPost = {
       heading: "6. Integrated Supply and Installation Solutions",
       paragraphs: [
         "PT Kaha Sukses Mandiri (Kaha Block), operating since 2015 from a modern 9,080 m² production facility in Cisauk, Tangerang, offers K-250, K-300, and K-400 concrete grade options across its production range using fully automated hydraulic machinery.",
-        "Kaha Block produces high-precision paving products—including Truepave, Hexa, Square pavers, Bishop Hat (Topi Uskup K-300), and diverse curb units—and provides supply-and-install options across Greater Jakarta (Jabodetabek). Grade availability for each specific product should be confirmed during consultation. View completed project applications in our [Project Gallery](/en/projects), or reach out via our [contact page](/en/contact) for direct consultations.",
+        "Kaha Block produces high-precision paving products—including Truepave, Half, Bishop Hat (Topi Uskup K-300), and diverse curb units—and provides supply-and-install options across Greater Jakarta (Jabodetabek). Grade availability for each specific product should be confirmed during consultation. View completed project applications in our [Project Gallery](/en/projects), or reach out via our [contact page](/en/contact) for direct consultations.",
       ],
     },
     {

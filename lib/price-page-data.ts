@@ -80,7 +80,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       "Untuk kebutuhan jual/beli dan pengadaan vendor paving block, conblock atau konblok, Kaha Block melayani langsung dari fasilitas PT Kaha Sukses Mandiri di Cisauk, Kabupaten Tangerang. Kontraktor, pengembang, perusahaan, dan pemilik proyek dapat meminta penawaran material saja atau paket material + pemasangan untuk Jakarta, Tangerang, Bekasi, Depok, dan Bogor.",
     specTitle: "Harga Menurut Model, Ketebalan & Mutu",
     specDesc:
-      "Buka spesifikasi produk sebelum membandingkan harga. Paving bata/Truepave, Half/Tahu 10,5 × 10,5 cm, Hexagonal/Segi Enam, Ubin, Topi Uskup, dan kanstein memiliki spesifikasi serta kebutuhan material yang berbeda.",
+      "Buka spesifikasi produk sebelum membandingkan harga. Paving bata/Truepave, Half/Tahu 10,5 × 10,5 cm, Topi Uskup, dan kanstein memiliki spesifikasi serta kebutuhan material yang berbeda.",
     areaTitle: "Harga & Pengadaan Berdasarkan Lokasi Proyek",
     areaDesc:
       "Kebutuhan pengadaan dan pemasangan dilayani di Jabodetabek. Pilih halaman wilayah untuk konteks pengiriman, cakupan layanan, dan kebutuhan proyek di lokasi Anda.",
@@ -185,7 +185,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       "Kaha Block supplies concrete pavers directly from PT Kaha Sukses Mandiri's facility in Cisauk, Tangerang Regency. Material-only procurement and integrated installation packages are available across Greater Jakarta.",
     specTitle: "Pricing by Model, Thickness & Grade",
     specDesc:
-      "Review product specifications before comparing quotations. Rectangular pavers, Half blocks, Hexagonal pavers, Tile pavers, edge units, and curbs have different material requirements.",
+      "Review product specifications before comparing quotations. Rectangular pavers, Half blocks, edge units, and curbs have different material requirements.",
     areaTitle: "Pricing & Supply by Project Area",
     areaDesc:
       "Select your Greater Jakarta project area for regional delivery, supply, and installation information.",

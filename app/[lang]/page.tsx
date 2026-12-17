@@ -82,7 +82,6 @@ export default async function Home({
   const featuredKeys = [
     "truepave",
     "half",
-    "hexagonal",
     "topiUskup",
     "kanstein",
   ] as const;
@@ -514,17 +513,14 @@ export default async function Home({
               </div>
 
               {/* Balanced 5 Product Grid */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-x-8 gap-y-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
                 {featuredKeys.map((key, index) => {
                   const product = dict.products.items[key];
                   const productSlug = PRODUCT_KEY_TO_SLUG[key];
                   const productDetailUrl = productSlug
                     ? `/${currentLang}/products/${productSlug}`
                     : `/${currentLang}/products`;
-                  const colSpanClass =
-                    index === 3
-                      ? "lg:col-span-2 lg:col-start-2"
-                      : "lg:col-span-2";
+                  const colSpanClass = "lg:col-span-1";
 
                   return (
                     <Reveal

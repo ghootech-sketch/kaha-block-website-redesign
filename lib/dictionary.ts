@@ -99,7 +99,6 @@ export const dictionaries = {
           products: [
             "Truepave",
             "Half / Tahu",
-            "Hexa & Ubin",
             "Topi Uskup",
             "Kanstein",
             "Stoper",
@@ -254,7 +253,7 @@ export const dictionaries = {
         step1Desc: "Sampaikan tipe paving yang diinginkan, peruntukan lokasi beban, atau kebutuhan jasa pemasangan via WhatsApp.",
         step2Number: "02",
         step2Title: "Penentuan Produk & Volume",
-        step2Desc: "Menentukan model produk (Truepave, Half / Tahu, Topi Uskup, Kanstein, Stoper, Hexa, Ubin), ketebalan, dan estimasi volume.",
+        step2Desc: "Menentukan model produk (Truepave, Half / Tahu, Topi Uskup, Kanstein, Stoper), ketebalan, dan estimasi volume.",
         step3Number: "03",
         step3Title: "Konfirmasi Penawaran & Jadwal",
         step3Desc: "Penerbitan surat penawaran harga resmi serta kesepakatan jadwal pengiriman atau instalasi.",
@@ -577,8 +576,6 @@ export const dictionaries = {
         pavingItems: [
           { name: "Truepave", targetId: "product-truepave" },
           { name: "Half / Tahu", targetId: "product-half-tahu" },
-          { name: "Hexa 8 cm", targetId: "product-hexa" },
-          { name: "Ubin 8 cm", targetId: "product-ubin" },
           { name: "Topi Uskup", targetId: "product-topi-uskup" },
         ],
         supportingItems: [
@@ -596,7 +593,7 @@ export const dictionaries = {
           {
             number: "01",
             title: "Bentuk Produk",
-            desc: "Pilih model paving yang sesuai seperti Truepave, Half, Hexa, Ubin, Topi Uskup, Kanstein, atau Stoper.",
+            desc: "Pilih model paving yang sesuai seperti Truepave, Half, Topi Uskup, Kanstein, atau Stoper.",
           },
           {
             number: "02",
@@ -636,7 +633,7 @@ export const dictionaries = {
           },
           {
             q: "Bagaimana cara mengetahui harga paving block per m² atau per meter persegi di Kaha Block?",
-            a: "Estimasi harga paving block per m2 dihitung berdasarkan model produk (seperti Truepave bata, paving tahu Half, paving hexagon, atau ubin paving), pilihan ketebalan (paving block 6 cm, 8 cm, atau 10 cm), spesifikasi mutu beton (paving K250, K300, atau K400), volume total luas m², dan lokasi proyek di Jabodetabek. Karena Anda membeli langsung dari pabrik produsen, penawaran harga dari Kaha Block lebih kompetitif dan sudah termasuk gratis pengiriman serta penurunan barang di Jabodetabek. Hubungi tim sales via WhatsApp untuk mendapatkan surat penawaran harga resmi.",
+            a: "Estimasi harga paving block per m2 dihitung berdasarkan model produk (seperti Truepave bata, paving tahu Half, atau topi uskup), pilihan ketebalan (paving block 6 cm, 8 cm, atau 10 cm), spesifikasi mutu beton (paving K250, K300, atau K400), volume total luas m², dan lokasi proyek di Jabodetabek. Karena Anda membeli langsung dari pabrik produsen, penawaran harga dari Kaha Block lebih kompetitif dan sudah termasuk gratis pengiriman serta penurunan barang di Jabodetabek. Hubungi tim sales via WhatsApp untuk mendapatkan surat penawaran harga resmi.",
           },
           {
             q: "Bagaimana menentukan produk yang sesuai dengan kebutuhan area?",
@@ -687,7 +684,7 @@ export const dictionaries = {
       nextImage: "Selanjutnya",
       prevImage: "Sebelumnya",
       completeGalleryHeading: "Dokumentasi Jasa Pemasangan Paving Block Jabodetabek",
-      completeGallerySubheading: "Dokumentasi pekerjaan Kaha Block mencakup pengadaan dan pemasangan berbagai model paving block seperti Truepave / Bata, Half / Tahu, Hexagonal, Ubin, serta produk pendukung untuk kebutuhan hunian, komersial, pergudangan, dan area proyek di Jakarta, Tangerang, Bekasi, Depok, Bogor, serta wilayah Jabodetabek. Daftar kota ini menjelaskan jangkauan wilayah layanan kami, bukan lokasi terverifikasi dari masing-masing foto di bawah ini.",
+      completeGallerySubheading: "Dokumentasi pekerjaan Kaha Block mencakup pengadaan dan pemasangan berbagai model paving block seperti Truepave / Bata, Half / Tahu, serta produk pendukung untuk kebutuhan hunian, komersial, pergudangan, dan area proyek di Jakarta, Tangerang, Bekasi, Depok, Bogor, serta wilayah Jabodetabek. Daftar kota ini menjelaskan jangkauan wilayah layanan kami, bukan lokasi terverifikasi dari masing-masing foto di bawah ini.",
       featured: {
         eyebrow: "Dokumentasi Unggulan",
         title: "Sorotan Pekerjaan & Penerapan Lapangan",
@@ -1083,7 +1080,6 @@ export const dictionaries = {
           products: [
             "Truepave",
             "Half / Tahu",
-            "Hexa & Ubin",
             "Topi Uskup",
             "Kanstein",
             "Stoper",
@@ -1230,7 +1226,7 @@ export const dictionaries = {
         step1Desc: "Share your desired paving models, site load requirements, or installation service needs via WhatsApp.",
         step2Number: "02",
         step2Title: "Product & Volume Selection",
-        step2Desc: "Determine product models (Truepave, Half, Bishop Hat, Kanstein, Stoper, Hexa, Tile), thickness, and volume estimates.",
+        step2Desc: "Determine product models (Truepave, Half, Bishop Hat, Kanstein, Stoper), thickness, and volume estimates.",
         step3Number: "03",
         step3Title: "Quotation & Schedule Confirmation",
         step3Desc: "Receive official quotation and confirm delivery or installation schedules.",
@@ -1553,8 +1549,6 @@ export const dictionaries = {
         pavingItems: [
           { name: "Truepave", targetId: "product-truepave" },
           { name: "Half / Tahu", targetId: "product-half-tahu" },
-          { name: "Hexa 8 cm", targetId: "product-hexa" },
-          { name: "Tile 8 cm", targetId: "product-ubin" },
           { name: "Bishop Hat", targetId: "product-topi-uskup" },
         ],
         supportingItems: [
@@ -1572,7 +1566,7 @@ export const dictionaries = {
           {
             number: "01",
             title: "Product Shape",
-            desc: "Select the appropriate paving model such as Truepave, Half, Hexa, Tile, Bishop Hat, Kanstein, or Stoper.",
+            desc: "Select the appropriate paving model such as Truepave, Half, Bishop Hat, Kanstein, or Stoper.",
           },
           {
             number: "02",
@@ -1663,7 +1657,7 @@ export const dictionaries = {
       nextImage: "Next",
       prevImage: "Previous",
       completeGalleryHeading: "Paving Block Installation Documentation Across Greater Jakarta",
-      completeGallerySubheading: "The documentation of Kaha Block's work covers the procurement and installation of various paving block models such as Truepave / Bata, Half / Tahu, Hexagonal, Ubin, and supporting products for residential, commercial, warehouse, and project area needs in Jakarta, Tangerang, Bekasi, Depok, Bogor, and across the Jabodetabek region. This list of cities describes our service coverage area, not the verified physical location of each individual photo below.",
+      completeGallerySubheading: "The documentation of Kaha Block's work covers the procurement and installation of various paving block models such as Truepave / Bata, Half / Tahu, and supporting products for residential, commercial, warehouse, and project area needs in Jakarta, Tangerang, Bekasi, Depok, Bogor, and across the Jabodetabek region. This list of cities describes our service coverage area, not the verified physical location of each individual photo below.",
       featured: {
         eyebrow: "Featured Documentation",
         title: "Field Work & Application Highlights",

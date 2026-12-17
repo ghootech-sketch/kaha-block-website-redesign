@@ -40,6 +40,12 @@ export const PRODUCT_SLUGS = [
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
 
+// Temporary sales hold requested by Kaha Block; keep product records and URLs for restoration.
+export const HELD_PRODUCT_SLUGS: readonly ProductSlug[] = ["paving-hexagonal", "ubin"];
+export function isProductOnHold(slug: string): boolean {
+  return HELD_PRODUCT_SLUGS.some(held => held === slug.toLowerCase());
+}
+
 export const PRODUCT_KEY_TO_SLUG: Record<string, ProductSlug> = {
   truepave: "truepave",
   half: "half-tahu",
@@ -778,9 +784,9 @@ export const PRODUCTS_DATA_EN: Record<ProductSlug, ProductData> = {
   },
 };
 
-export function getProductData(slug: string, lang: Locale = "id"): ProductData | null {
+export function getProductData(slug: string, lang: Locale = "id", includeHeld = false): ProductData | null {
   const normalizedSlug = slug.toLowerCase() as ProductSlug;
-  if (!PRODUCT_SLUGS.includes(normalizedSlug)) {
+  if (!PRODUCT_SLUGS.includes(normalizedSlug) || (!includeHeld && isProductOnHold(normalizedSlug))) {
     return null;
   }
   return lang === "en" ? PRODUCTS_DATA_EN[normalizedSlug] : PRODUCTS_DATA_ID[normalizedSlug];
@@ -788,5 +794,5 @@ export function getProductData(slug: string, lang: Locale = "id"): ProductData |
 
 export function getAllProducts(lang: Locale = "id"): ProductData[] {
   const dataset = lang === "en" ? PRODUCTS_DATA_EN : PRODUCTS_DATA_ID;
-  return PRODUCT_SLUGS.map((slug) => dataset[slug]);
+  return PRODUCT_SLUGS.filter(slug => !isProductOnHold(slug)).map((slug) => dataset[slug]);
 }

@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { isValidLocale, Locale } from "@/lib/dictionary";
-import { getProductData, PRODUCT_SLUGS } from "@/lib/products-data";
+import { getProductData, isProductOnHold, PRODUCT_SLUGS } from "@/lib/products-data";
 import { constructProductMetadata } from "@/lib/metadata";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { BUSINESS_FACTS } from "@/lib/business-facts";
@@ -42,7 +42,7 @@ export async function generateMetadata({
   if (!isValidLocale(lang)) {
     return {};
   }
-  const product = getProductData(slug, lang as Locale);
+  const product = getProductData(slug, lang as Locale, true);
   if (!product) {
     return {};
   }
@@ -50,9 +50,9 @@ export async function generateMetadata({
   return constructProductMetadata({
     slug: product.slug,
     lang: lang as Locale,
-    title: product.metaTitle,
-    description: product.metaDescription,
-    image: product.image,
+    title: isProductOnHold(slug) ? `${product.name} | ${lang === "en" ? "Temporarily unavailable" : "Sementara tidak tersedia"} | Kaha Block` : product.metaTitle,
+    description: isProductOnHold(slug) ? (lang === "en" ? "This model is temporarily not offered. See the current Kaha Block catalogue for alternatives." : "Model ini sementara tidak ditawarkan. Lihat katalog produk Kaha Block yang tersedia saat ini.") : product.metaDescription,
+    image: isProductOnHold(slug) ? undefined : product.image,
   });
 }
 
@@ -66,13 +66,28 @@ export default async function ProductDetailPage({
     notFound();
   }
   const currentLang = lang as Locale;
-  const product = getProductData(slug, currentLang);
+  const product = getProductData(slug, currentLang, true);
 
   if (!product) {
     notFound();
   }
 
   const isEn = currentLang === "en";
+  if (isProductOnHold(slug)) {
+    return (
+      <>
+        <JsonLd page="productDetail" lang={currentLang} product={product} />
+        <main className="min-h-screen bg-surface pt-32 pb-20">
+          <section className="mx-auto max-w-3xl px-6 text-center">
+            <h1 className="font-heading text-3xl sm:text-4xl font-bold text-slate-900">{isEn ? "Product temporarily unavailable" : "Produk sementara tidak tersedia"}</h1>
+            <p className="mt-3 font-semibold text-slate-900">{product.name}</p>
+            <p className="mt-5 text-slate-700">{isEn ? "This model is currently not offered by Kaha Block. Explore our current catalogue for other models." : "Model ini sementara tidak ditawarkan oleh Kaha Block. Silakan lihat katalog produk yang tersedia saat ini untuk pilihan lain."}</p>
+            <Link href={`/${currentLang}/products`} className="mt-8 inline-flex min-h-12 items-center rounded-xl bg-[#166534] px-6 py-3 font-bold text-white">{isEn ? "View current catalogue" : "Lihat katalog produk tersedia"}</Link>
+          </section>
+        </main>
+      </>
+    );
+  }
   const relatedProducts = product.relatedProductSlugs
     .map((s) => getProductData(s, currentLang))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));

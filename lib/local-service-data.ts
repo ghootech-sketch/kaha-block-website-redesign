@@ -171,7 +171,7 @@ export const INSTALLATION_DATA: Record<Locale, InstallationPageContent> = {
     ],
     materialsTitle: "Pilihan Material Paving Block & Kanstein",
     materialsDesc:
-      "Kaha Block menyediakan berbagai varian model seperti Truepave (Bata), Half / Tahu, Hexagonal (Segi Six), Ubin (Segi Four), Grass Block, serta Kanstein Jepit & S.",
+      "Kaha Block menyediakan berbagai varian model seperti Truepave (Bata), Half / Tahu, Topi Uskup, Grass Block, serta Kanstein Jepit & S.",
     coverageTitle: "Area Layanan Jasa Pemasangan Paving Block",
     coverageDesc:
       "Layanan pemasangan dan pengadaan material Kaha Block mencakup seluruh kota dan kabupaten di wilayah Jabodetabek:",
@@ -331,7 +331,7 @@ export const INSTALLATION_DATA: Record<Locale, InstallationPageContent> = {
     ],
     materialsTitle: "Paving Block & Concrete Curb Options",
     materialsDesc:
-      "Kaha Block supplies diverse paver models including Truepave (Rectangular), Half Block, Hexagonal, Square Tile, Grass Block, and Curb Stones.",
+      "Kaha Block supplies diverse paver models including Truepave (Rectangular), Half Block, Bishop Hat, Grass Block, and Curb Stones.",
     coverageTitle: "Installation Service Area Coverage",
     coverageDesc:
       "Our material supply and installation services extend to all municipalities across Greater Jakarta (Jabodetabek):",
@@ -615,7 +615,7 @@ export const REGIONAL_PAGES_DATA: Record<
       useCases: [
         {
           title: "Perumahan & Properti Residensial",
-          desc: "Untuk rumah, carport, garasi, halaman, dan jalan warga, pilihan model seperti Truepave/Bata, Hexagonal, Ubin, atau produk lain dapat disesuaikan dengan pola dan kebutuhan fungsi. Pekerjaan yang baik tidak berhenti pada susunan permukaan; kesiapan tanah dasar, kemiringan, pertemuan dengan saluran, kunci tepi, serta pemadatan akhir ikut menentukan kestabilan bidang.",
+          desc: "Untuk rumah, carport, garasi, halaman, dan jalan warga, pilihan model seperti Truepave/Bata, Half/Tahu, atau produk tersedia lainnya dapat disesuaikan dengan pola dan kebutuhan fungsi. Pekerjaan yang baik tidak berhenti pada susunan permukaan; kesiapan tanah dasar, kemiringan, pertemuan dengan saluran, kunci tepi, serta pemadatan akhir ikut menentukan kestabilan bidang.",
         },
         {
           title: "Kawasan Komersial & Parkir Perkantoran",
@@ -749,7 +749,7 @@ export const REGIONAL_PAGES_DATA: Record<
       useCases: [
         {
           title: "Residential Estates & Private Homes",
-          desc: "Laying Truepave, Hexagonal, or Square pavers for clean driveways and water-permeable residential pathways.",
+          desc: "Laying Truepave or Half pavers for clean driveways and water-permeable residential pathways.",
         },
         {
           title: "Commercial Parks & Office Parking",
@@ -853,7 +853,7 @@ export const REGIONAL_PAGES_DATA: Record<
         },
         {
           title: "Cluster Perumahan & Pemukiman Warga",
-          desc: "Perkerasan jalan komplek dengan pilihan pola Truepave, Hexagonal, atau Ubin warna agar kawasan tampil rapi.",
+          desc: "Perkerasan jalan komplek dengan pilihan pola Truepave atau Half/Tahu agar kawasan tampil rapi.",
         },
         {
           title: "Pelataran Komersial & Pusat Bisnis",
@@ -959,7 +959,7 @@ export const REGIONAL_PAGES_DATA: Record<
         },
         {
           title: "Residential Estates & Community Roads",
-          desc: "Clean residential access paving with Truepave, Hexagonal, or Square tiles in various color options.",
+          desc: "Clean residential access paving with Truepave or Half pavers in various color options.",
         },
         {
           title: "Commercial Forecourts & Retail Hubs",
@@ -1054,7 +1054,7 @@ export const REGIONAL_PAGES_DATA: Record<
         },
         {
           title: "Kawasan Perumahan & Pemukiman",
-          desc: "Penataan jalan komplek perumahan dan halaman rumah warga dengan model Truepave atau Hexagonal agar bebas genangan air.",
+          desc: "Penataan jalan komplek perumahan dan halaman rumah warga dengan model Truepave atau Half/Tahu agar bebas genangan air.",
         },
         {
           title: "Pusat Perbelanjaan & Parkir Ruko",
@@ -1151,7 +1151,7 @@ export const REGIONAL_PAGES_DATA: Record<
         },
         {
           title: "Residential Estates & Housing Communities",
-          desc: "Paving residential access roads and home yards with Truepave or Hexagonal pavers for mud-free surface drainage.",
+          desc: "Paving residential access roads and home yards with Truepave or Half pavers for mud-free surface drainage.",
         },
         {
           title: "Commercial Retail Hubs & Shophouse Parking",
@@ -1233,7 +1233,7 @@ export const REGIONAL_PAGES_DATA: Record<
       useCases: [
         {
           title: "Halaman Garasi & Perumahan Depok",
-          desc: "Pemasangan paving block Truepave atau Segi Enam untuk area garasi dan halaman rumah agar tampil rapi, bersih, dan cepat menyerap air.",
+          desc: "Pemasangan paving block Truepave atau Half/Tahu untuk area garasi dan halaman rumah agar tampil rapi, bersih, dan cepat menyerap air.",
         },
         {
           title: "Jalan Lingkungan & Gang Pemukiman",
@@ -1325,7 +1325,7 @@ export const REGIONAL_PAGES_DATA: Record<
       useCases: [
         {
           title: "Depok Residential Driveways & Yards",
-          desc: "Laying Truepave or Hexagonal pavers for private driveways and gardens to maintain clean, water-permeable surfaces.",
+          desc: "Laying Truepave or Half pavers for private driveways and gardens to maintain clean, water-permeable surfaces.",
         },
         {
           title: "Neighborhood Access & Estate Roads",
@@ -1445,7 +1445,7 @@ export const REGIONAL_PAGES_DATA: Record<
         },
         {
           q: "Apakah Kaha Block melayani jual paving block di Bogor?",
-          a: "Ya, Kaha Block melayani jual paving block berbagai tipe (Truepave, Half, Hexa, Kanstein) dengan pilihan mutu K-250, K-300, dan K-400 langsung ke wilayah Kota dan Kabupaten Bogor.",
+          a: "Ya, Kaha Block melayani jual paving block berbagai tipe (Truepave, Half, Topi Uskup, Kanstein) dengan pilihan mutu K-250, K-300, dan K-400 langsung ke wilayah Kota dan Kabupaten Bogor.",
         },
         {
           q: "Bagaimana cara mendapatkan informasi harga paving block Bogor langsung dari supplier pabrik?",

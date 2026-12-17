@@ -1,7 +1,7 @@
 import { BUSINESS_FACTS } from "./business-facts";
 import { dictionaries, Locale } from "./dictionary";
 import { BlogPost } from "./blog-types";
-import { ProductData, getAllProducts } from "./products-data";
+import { ProductData, getAllProducts, isProductOnHold } from "./products-data";
 import { VideoItem } from "./video-data";
 import { AREA_HUB_DATA, INSTALLATION_DATA, REGIONAL_PAGES_DATA } from "./local-service-data";
 import { PRICE_PAGE_DATA } from "./price-page-data";
@@ -45,6 +45,7 @@ export function generateStructuredDataGraph({
   faqs,
 }: GenerateGraphParams) {
   const isEn = lang === "en";
+  const heldProduct = page === "productDetail" && !!product && isProductOnHold(product.slug);
   const baseUrl = BUSINESS_FACTS.domain;
   const pagePath =
     page === "home"
@@ -223,7 +224,7 @@ export function generateStructuredDataGraph({
       pageType = "WebPage";
       pageName = isEn ? "Kaha Block | Precision Paving Block Manufacturer" : "Kaha Block | Pabrik Paving Block Berkualitas Mesin Hidrolik";
       pageDescription = isEn
-        ? "Direct manufacturer and supplier of hydraulic concrete paving blocks, Truepave, Hexagonal, and curb stones in Cisauk, Tangerang Regency, serving Greater Jakarta (Jabodetabek)."
+        ? "Direct manufacturer and supplier of hydraulic concrete paving blocks, Truepave, Half, Bishop Hat, and curb stones in Cisauk, Tangerang Regency, serving Greater Jakarta (Jabodetabek)."
         : "Pabrik produsen dan supplier conblock serta paving block presisi mesin hidrolik otomatis mutu K-250, K-300, dan K-400 di Cisauk, Kabupaten Tangerang, melayani Jabodetabek.";
       break;
     case "about":
@@ -237,13 +238,13 @@ export function generateStructuredDataGraph({
       pageType = "CollectionPage";
       pageName = isEn ? "Paving Block & Curb Stone Products | Kaha Block" : "Produk Paving Block & Kanstein Beton | Kaha Block";
       pageDescription = isEn
-        ? "Explore Kaha Block concrete paving product specifications: Truepave, Half, Hexagonal, Bishop Hat, and Curb Stones with delivery across Greater Jakarta."
-        : "Jual paving block langsung produsen: spesifikasi Truepave bata, paving tahu, hexagon, ubin, topi uskup, dan kanstein beton dengan pengiriman gratis Jabodetabek.";
+        ? "Explore Kaha Block concrete paving product specifications: Truepave, Half, Bishop Hat, and Curb Stones with delivery across Greater Jakarta."
+        : "Jual paving block langsung produsen: spesifikasi Truepave bata, paving tahu, topi uskup, dan kanstein beton dengan pengiriman gratis Jabodetabek.";
       break;
     case "productDetail":
       pageType = "ItemPage";
-      pageName = product ? product.metaTitle : isEn ? "Product | Kaha Block" : "Produk | Kaha Block";
-      pageDescription = product ? product.metaDescription : "";
+      pageName = heldProduct ? (isEn ? "Product temporarily unavailable" : "Produk sementara tidak tersedia") : product ? product.metaTitle : isEn ? "Product | Kaha Block" : "Produk | Kaha Block";
+      pageDescription = heldProduct ? (isEn ? "This model is temporarily not offered by Kaha Block." : "Model ini sementara tidak ditawarkan oleh Kaha Block.") : product ? product.metaDescription : "";
       break;
     case "projects":
       pageType = "CollectionPage";
@@ -357,7 +358,7 @@ export function generateStructuredDataGraph({
 
   if (page === "products") {
     webPageEntity.mainEntity = { "@id": `${canonicalUrl}#products` };
-  } else if (page === "productDetail" && product) {
+  } else if (page === "productDetail" && product && !heldProduct) {
     webPageEntity.mainEntity = { "@id": `${canonicalUrl}#product` };
   } else if (
     page === "jasaPemasangan" || page === "areaLayanan" || page === "areaJakarta" || page === "areaTangerang" || page === "areaBekasi" || page === "areaDepok" || page === "areaBogor"
@@ -379,7 +380,7 @@ export function generateStructuredDataGraph({
     webPageEntity.hasPart = { "@id": `${canonicalUrl}#faq` };
   }
 
-  if (page === "home" || (page === "productDetail" && product) || page === "projects" || page === "projectsProduction" || (page === "videoWatch" && videoItem) || (page === "blogPost" && post)) {
+  if (page === "home" || (page === "productDetail" && product && !heldProduct) || page === "projects" || page === "projectsProduction" || (page === "videoWatch" && videoItem) || (page === "blogPost" && post)) {
     webPageEntity.primaryImageOfPage = { "@id": `${canonicalUrl}#primaryimage` };
   }
 
@@ -398,7 +399,7 @@ export function generateStructuredDataGraph({
 
   if (page === "home") {
     graph.push({ "@type": "ImageObject", "@id": `${canonicalUrl}#primaryimage`, contentUrl: `${baseUrl}/images/hero/hero-main.webp`, url: `${baseUrl}/images/hero/hero-main.webp`, caption: isEn ? "Kaha Block Paving Plant & Products" : "Pabrik & Produk Paving Block Kaha Block" });
-  } else if (page === "productDetail" && product) {
+  } else if (page === "productDetail" && product && !heldProduct) {
     graph.push({ "@type": "ImageObject", "@id": `${canonicalUrl}#primaryimage`, contentUrl: `${baseUrl}${product.image}`, url: `${baseUrl}${product.image}`, caption: product.imageAlt });
   } else if (page === "projects") {
     graph.push({ "@type": "ImageObject", "@id": `${canonicalUrl}#primaryimage`, contentUrl: `${baseUrl}/images/projects/kaha-block-dokumentasi-03.webp`, url: `${baseUrl}/images/projects/kaha-block-dokumentasi-03.webp`, caption: isEn ? "Paving Block Completed Field Results" : "Hasil Jadi Pemasangan Paving Block" });
@@ -416,7 +417,6 @@ export function generateStructuredDataGraph({
     const featuredSlugs = [
       "truepave",
       "half-tahu",
-      "paving-hexagonal",
       "topi-uskup",
       "kanstein-jepit",
     ];
@@ -494,7 +494,7 @@ export function generateStructuredDataGraph({
     });
   }
 
-  if (page === "productDetail" && product) {
+  if (page === "productDetail" && product && !heldProduct) {
     graph.push({
       // Quote-only catalogue: product-level price and reviews are not published.
       // Keep a descriptive entity without requesting unsupported Product rich results.

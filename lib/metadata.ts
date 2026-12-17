@@ -65,7 +65,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Jual Paving Block & Conblock Langsung Pabrik | Kaha Block",
       description:
-        "Pilih paving bata, hexagonal, tahu dan kanstin langsung pabrik Cisauk. Cek stok, mutu dan harga material mulai Rp90.000/m². Gratis kirim Jabodetabek.",
+        "Pilih paving bata, tahu, topi uskup dan kanstin langsung pabrik Cisauk. Cek stok, mutu dan harga material mulai Rp90.000/m². Gratis kirim Jabodetabek.",
     },
     en: {
       title: "Buy Paving Blocks Direct from Factory | KAHA BLOCK",
@@ -75,7 +75,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   },
   pavingColors: {
     path: "/paving-block-warna",
-    id: { title: "Paving Block Warna Merah, Hitam, Kuning | Kaha Block", description: "Pilihan paving block warna abu-abu, merah, hitam dan kuning sesuai model Truepave, Half, Hexa dan Ubin. Cek stok, harga dan kebutuhan proyek via WhatsApp Kaha Block." },
+    id: { title: "Paving Block Warna Merah, Hitam, Kuning | Kaha Block", description: "Pilihan paving block warna abu-abu, merah, hitam dan kuning sesuai model Truepave, Half/Tahu dan Topi Uskup. Cek stok, harga dan kebutuhan proyek via WhatsApp Kaha Block." },
     en: { title: "Colored Paving Blocks | Red, Black, Yellow & Grey | Kaha Block", description: "Compare available paving colors by model and request a factory quote from Kaha Block in Cisauk, serving Greater Jakarta." },
   },
   hargaPaving: {

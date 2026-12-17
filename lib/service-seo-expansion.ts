@@ -273,7 +273,7 @@ export const REGIONAL_SEO_EXPANSION: Record<
       costTitle: "Faktor Harga Paving Block & Pemasangan di Tangerang",
       costIntro: "Lokasi dekat pabrik membantu jalur distribusi, tetapi harga proyek tetap bergantung pada spesifikasi dan pekerjaan yang benar-benar dibutuhkan.",
       costFactors: [
-        { title: "Model & Mutu", desc: "Truepave, Half/Tahu, Hexagonal, Ubin, Topi Uskup, kanstein, serta mutu produk memiliki kebutuhan berbeda." },
+        { title: "Model & Mutu", desc: "Truepave, Half/Tahu, Topi Uskup, kanstein, serta mutu produk memiliki kebutuhan berbeda." },
         { title: "Ketebalan 6/8/10 cm", desc: "Pilihan ketebalan mengikuti tipe produk dan fungsi area, bukan dipilih hanya berdasarkan harga." },
         { title: "Volume dan Luas Area", desc: "Perhitungan kebutuhan m² digunakan untuk menentukan jumlah material dan jadwal pengadaan." },
         { title: "Kondisi Dasar", desc: "Tanah dasar, leveling, sub-base, bedding, dan kebutuhan pemadatan memengaruhi biaya jasa." },
