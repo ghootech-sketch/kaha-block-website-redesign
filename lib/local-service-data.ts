@@ -86,7 +86,7 @@ export const INSTALLATION_DATA: Record<Locale, InstallationPageContent> = {
     eyebrow: "LAYANAN KONTRAKTOR & KEMITRAAN",
     h1: "Jasa Pasang & Kontraktor Paving Block Jabodetabek",
     heroDesc:
-      "PT Kaha Sukses Mandiri (Kaha Block) adalah produsen, supplier dan kontraktor paving block di Jabodetabek. Kami melayani pengadaan material dan jasa pasang borongan untuk halaman, carport, perumahan, area parkir, pergudangan, kawasan industri dan jalan lingkungan. Estimasi pekerjaan mempertimbangkan luas, kondisi dasar, mutu dan ketebalan paving.",
+      "Kaha Block melayani jasa pasang paving block di Jabodetabek untuk halaman, carport, parkiran, jalan lingkungan dan proyek industri. Pilih tenaga pasang saja atau material sekaligus pemasangan langsung dari pabrik. Estimasi borongan mengikuti kondisi lahan dan spesifikasi paving.",
     advantagesTitle: "Keunggulan Layanan Pemasangan Terintegrasi",
     advantagesIntro:
       "Memilih layanan terintegrasi langsung dari produsen memastikan kualitas material dan presisi pemasangan berada dalam satu standar mutu.",
@@ -246,7 +246,7 @@ export const INSTALLATION_DATA: Record<Locale, InstallationPageContent> = {
     eyebrow: "CONTRACTOR SERVICES & PARTNERSHIP",
     h1: "Paving Block Installation Services Greater Jakarta",
     heroDesc:
-      "PT Kaha Sukses Mandiri (Kaha Block) manufactures, supplies and installs paving blocks across Greater Jakarta. We serve residential, commercial, parking, warehouse and industrial projects. Installation quotations depend on area, base conditions, concrete grade and paving thickness.",
+      "Kaha Block provides paving block installation across Greater Jakarta for homes, driveways, parking areas, neighbourhood roads and industrial projects. Choose installation-only or factory-direct material and installation. Quotations depend on site conditions and paving specifications.",
     advantagesTitle: "Advantages of Integrated Direct Supply & Installation",
     advantagesIntro:
       "Choosing an integrated service directly from the manufacturer ensures material quality and installation precision adhere to a single strict standard.",

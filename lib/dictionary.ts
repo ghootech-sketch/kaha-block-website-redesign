@@ -84,7 +84,7 @@ export const dictionaries = {
       hero: {
         eyebrow: "Produsen Paving Block Sejak 2015",
         h1: "Paving Block Berkualitas untuk Kebutuhan Hunian dan Proyek",
-        description: "Pabrik paving block langsung di Cisauk, Kabupaten Tangerang. Pilihan mutu K-250, K-300, dan K-400, gratis pengiriman serta penurunan barang untuk Jabodetabek, tersedia material saja atau material + pemasangan.",
+        description: "Kaha Block adalah produsen dan supplier paving block di Cisauk, Kabupaten Tangerang, sekaligus kontraktor pemasangan di Jabodetabek. Pilihan mutu K-250, K-300 dan K-400, gratis pengiriman dan penurunan barang di Jabodetabek.",
         ctaPrimary: "Cek Harga Sesuai Luas Proyek",
         ctaSecondary: "Lihat Produk",
         trustNote: "Pabrik Cisauk • K-250/K-300/K-400 • Gratis Kirim & Penurunan Jabodetabek",
@@ -1068,7 +1068,7 @@ export const dictionaries = {
       hero: {
         eyebrow: "Paving Block Manufacturer Since 2015",
         h1: "Quality Paving Blocks for Residential and Project Needs",
-        description: "Direct paving block factory in Cisauk, Tangerang Regency. K-250, K-300, and K-400 options, free delivery and offloading across Greater Jakarta, with materials-only or materials + installation packages.",
+        description: "Kaha Block manufactures and supplies paving blocks in Cisauk, Tangerang Regency, and provides installation across Greater Jakarta. K-250, K-300 and K-400 grades, with free delivery and offloading across Greater Jakarta.",
         ctaPrimary: "Check Price & Stock on WhatsApp",
         ctaSecondary: "View Products",
         trustNote: "Cisauk Factory • K-250/K-300/K-400 • Free Delivery & Offloading in Greater Jakarta",

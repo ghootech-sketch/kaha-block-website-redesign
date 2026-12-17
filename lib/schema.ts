@@ -85,6 +85,8 @@ export function generateStructuredDataGraph({
     name: BUSINESS_FACTS.brandName,
     alternateName: BUSINESS_FACTS.legalName,
     legalName: BUSINESS_FACTS.legalName,
+    description: isEn ? "Paving block manufacturer, supplier and installation contractor serving Greater Jakarta from its Cisauk factory." : "Produsen, supplier dan kontraktor pemasangan paving block di Jabodetabek dari pabrik Cisauk, Kabupaten Tangerang.",
+    knowsAbout: isEn ? ["Concrete paving blocks", "Hydraulic paving block production", "Paving block installation", "Concrete curb stones"] : ["Paving block beton", "Produksi paving block hidrolik", "Jasa pemasangan paving block", "Kanstein beton"],
     url: baseUrl,
     logo: {
       "@type": "ImageObject",

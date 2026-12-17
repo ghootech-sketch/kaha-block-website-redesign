@@ -37,7 +37,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       "*. Gratis pengiriman dan penurunan barang di Jabodetabek. Harga material sesuai spesifikasi dan volume; biaya jasa pasang diberikan melalui penawaran terpisah.",
     unitTitle: "Cara Membaca Harga Paving Block",
     unitIntro:
-      "Saat meminta harga konblok per meter, pastikan satuannya meter persegi (m²), bukan meter panjang. Bandingkan model, ketebalan, mutu, volume, serta cakupan material dan pemasangan yang sama.",
+      "Harga paving block per meter atau harga konblok per meter di Kaha Block dihitung per meter persegi (m²), bukan meter panjang. Estimasi material mengikuti model, ketebalan, mutu beton dan volume. Biaya pemasangan atau borongan dihitung terpisah sesuai kondisi lahan dan lingkup pekerjaan.",
     unitCards: [
       {
         title: "Harga paving block per meter",
@@ -142,7 +142,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       "*. Free delivery and offloading within Greater Jakarta. Material pricing depends on specifications and volume; installation is quoted separately.",
     unitTitle: "How to Read Paving Block Pricing",
     unitIntro:
-      "Buyers may ask for pricing per square meter, per unit, material only, or a complete installation package. Compare quotations using the same unit and scope.",
+      "Kaha Block quotes paving material per square meter (m²), based on model, thickness, concrete grade and quantity. Installation is quoted separately according to site conditions and scope. Compare quotations using the same unit and scope.",
     unitCards: [
       {
         title: "Price per m²",
