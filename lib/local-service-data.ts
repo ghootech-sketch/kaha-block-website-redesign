@@ -86,7 +86,7 @@ export const INSTALLATION_DATA: Record<Locale, InstallationPageContent> = {
     eyebrow: "LAYANAN KONTRAKTOR & KEMITRAAN",
     h1: "Jasa Pasang & Kontraktor Paving Block Jabodetabek",
     heroDesc:
-      "PT Kaha Sukses Mandiri (Kaha Block) melayani jasa pasang, borongan pemasangan, aplikator/kontraktor paving block sekaligus pengadaan material untuk carport, halaman rumah, perumahan, area komersial, pergudangan, kawasan industri, parkir, dan jalan lingkungan di seluruh Jabodetabek.",
+      "PT Kaha Sukses Mandiri (Kaha Block) adalah produsen, supplier dan kontraktor paving block di Jabodetabek. Kami melayani pengadaan material dan jasa pasang borongan untuk halaman, carport, perumahan, area parkir, pergudangan, kawasan industri dan jalan lingkungan. Estimasi pekerjaan mempertimbangkan luas, kondisi dasar, mutu dan ketebalan paving.",
     advantagesTitle: "Keunggulan Layanan Pemasangan Terintegrasi",
     advantagesIntro:
       "Memilih layanan terintegrasi langsung dari produsen memastikan kualitas material dan presisi pemasangan berada dalam satu standar mutu.",
@@ -246,7 +246,7 @@ export const INSTALLATION_DATA: Record<Locale, InstallationPageContent> = {
     eyebrow: "CONTRACTOR SERVICES & PARTNERSHIP",
     h1: "Paving Block Installation Services Greater Jakarta",
     heroDesc:
-      "PT Kaha Sukses Mandiri (Kaha Block) provides direct precision paving block material supply alongside professional installation services by experienced crews for residential estates, commercial hubs, warehouses, and neighborhood access roads across Greater Jakarta (Jabodetabek).",
+      "PT Kaha Sukses Mandiri (Kaha Block) manufactures, supplies and installs paving blocks across Greater Jakarta. We serve residential, commercial, parking, warehouse and industrial projects. Installation quotations depend on area, base conditions, concrete grade and paving thickness.",
     advantagesTitle: "Advantages of Integrated Direct Supply & Installation",
     advantagesIntro:
       "Choosing an integrated service directly from the manufacturer ensures material quality and installation precision adhere to a single strict standard.",
@@ -557,7 +557,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PRODUSEN & SUPPLIER PAVING BLOCK",
       h1: "Jual Paving Block Jakarta & Jasa Pasang",
       heroDesc:
-        "Kaha Block melayani supplier dan jual paving block/conblock untuk Jakarta langsung dari fasilitas produksi di Cisauk, Kabupaten Tangerang, sekaligus jasa pasang paving block dan pekerjaan kontraktor untuk Jakarta Selatan, Jakarta Timur, Jakarta Barat, Jakarta Utara, dan Jakarta Pusat. Layanan ditujukan untuk rumah tinggal, carport, perumahan, ruko, kantor, area parkir, pergudangan, fasilitas umum, serta kebutuhan proyek yang memerlukan pengadaan material dan pemasangan dalam satu koordinasi.",
+        "Kaha Block memasok paving block langsung dari pabrik Cisauk dan melayani jasa pasang serta borongan material dan pemasangan di Jakarta Selatan, Timur, Barat, Utara dan Pusat. Untuk halaman, parkir, perumahan atau proyek komersial, estimasi pekerjaan mengikuti luas area, kondisi tanah dasar, spesifikasi paving dan lingkup pemasangan.",
       factoryContextNotice:
         "Pengiriman material ke wilayah Jakarta dilakukan langsung dari fasilitas Kaha Block di Cisauk, Kabupaten Tangerang. Kaha Block beroperasi sejak 2015, memiliki area produksi sekitar 9.080 m², dan menggunakan mesin full otomatis hidrolik. Untuk wilayah Jabodetabek, pengiriman material tersedia dengan fasilitas gratis pengiriman dan termasuk penurunan barang sesuai kebijakan operasional yang berlaku.",
       keyBenefits: [
@@ -694,7 +694,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PAVING BLOCK MANUFACTURER & SUPPLIER",
       h1: "Paving Block Supplier for Jakarta & Installation Services",
       heroDesc:
-        "Kaha Block manufactures precision hydraulic paving blocks at its Cisauk plant in Tangerang Regency, serving material supply and professional installation across all administrative cities of DKI Jakarta (South, East, West, North, and Central Jakarta).",
+        "Kaha Block supplies paving blocks directly from its Cisauk factory and provides installation across South, East, West, North and Central Jakarta. Quotations for residential, parking and commercial projects depend on area, base conditions, paving specifications and installation scope.",
       factoryContextNotice:
         "Material deliveries to Jakarta sites are dispatched directly from our Cisauk factory in Tangerang Regency, featuring guaranteed free shipping and material offloading included.",
       keyBenefits: [
@@ -801,7 +801,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "SUPPLIER TANGERANG RAYA",
       h1: "Jual Paving Block Tangerang & Jasa Pasang",
       heroDesc:
-        "PT Kaha Sukses Mandiri (Kaha Block) mengoperasikan fasilitas produksi seluas 9.080 m² di Cisauk, Kabupaten Tangerang. Kami melayani pabrik/supplier, jual dan pengadaan paving block/conblock, konsultasi harga sesuai spesifikasi dan volume, pengiriman, serta jasa pasang untuk Kabupaten Tangerang, Kota Tangerang, Tangerang Selatan, dan Cisauk.",
+        "Kaha Block (PT Kaha Sukses Mandiri) adalah pabrik dan supplier paving block di Cisauk, Kabupaten Tangerang, dengan fasilitas produksi 9.080 m². Kami menyediakan material langsung pabrik dan jasa pasang di Kabupaten Tangerang, Kota Tangerang dan Tangerang Selatan. Harga mengikuti model, mutu, ketebalan dan volume pesanan.",
       factoryContextNotice:
         "Pabrik fisik Kaha Block berada di Cisauk, Kabupaten Tangerang. Beroperasi sejak 2015 memproduksi paving mutu K-250, K-300, dan K-400 untuk pengadaan langsung pabrik dan jasa pemasangan di Tangerang Raya.",
       keyBenefits: [
@@ -910,7 +910,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PRIMARY FACTORY & DIRECT SUPPLIER",
       h1: "Paving Block Factory Cisauk, Tangerang & Installation Services",
       heroDesc:
-        "PT Kaha Sukses Mandiri (Kaha Block) operates its 9,080 m² manufacturing facility in Cisauk, Tangerang Regency. We are a direct manufacturer of automatic hydraulic pavers serving Tangerang Regency, Tangerang City, South Tangerang, and Cisauk.",
+        "Kaha Block (PT Kaha Sukses Mandiri) operates a 9,080 m² paving block factory in Cisauk, Tangerang Regency. We supply factory-direct materials and installation across Tangerang Regency, Tangerang City and South Tangerang. Quotations depend on model, concrete grade, thickness and volume.",
       factoryContextNotice:
         "Kaha Block's physical plant is located in Cisauk, Tangerang Regency. Operating since 2015 producing K-250, K-300, and K-400 pavers for direct factory procurement and installation across the Tangerang region.",
       keyBenefits: [
@@ -1007,7 +1007,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PRODUSEN & SUPPLIER PAVING BLOCK",
       h1: "Supplier Paving Block Bekasi & Jasa Pemasangan",
       heroDesc:
-        "Mencari supplier, tempat jual, atau pabrik paving block/conblock untuk proyek Bekasi dan Cikarang? Kaha Block memasok langsung dari Cisauk, Kabupaten Tangerang, serta melayani pengadaan material dan jasa pemasangan untuk Kota Bekasi dan Kabupaten Bekasi.",
+        "Kaha Block melayani pengadaan material dan jasa kontraktor paving block untuk Kota Bekasi, Kabupaten Bekasi dan Cikarang langsung dari pabrik Cisauk. Untuk proyek parkir, pergudangan atau hunian, estimasi mempertimbangkan luas, beban kendaraan, kondisi dasar dan spesifikasi paving.",
       factoryContextNotice:
         "Pasokan material untuk proyek di Bekasi dikirim langsung dari pabrik utama Kaha Block di Cisauk, Kabupaten Tangerang, dengan fasilitas gratis pengiriman dan penurunan barang di lokasi.",
       keyBenefits: [
@@ -1107,7 +1107,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PAVING BLOCK MANUFACTURER & SUPPLIER",
       h1: "Paving Block Supplier for Bekasi & Installation Services",
       heroDesc:
-        "Looking for a paving block manufacturer or supplier for your project in Bekasi? Kaha Block produces precision paving blocks at its Cisauk plant in Tangerang Regency, supplying material and professional installation for Bekasi City and Bekasi Regency.",
+        "Kaha Block supplies materials and paving installation services for Bekasi City, Bekasi Regency and Cikarang from its Cisauk factory. Quotes for parking, warehouse or residential projects depend on area, vehicle loads, base conditions and paving specifications.",
       factoryContextNotice:
         "Material supply for Bekasi projects is dispatched directly from Kaha Block's primary plant in Cisauk, Tangerang Regency, featuring free shipping and offloading included.",
       keyBenefits: [
@@ -1195,7 +1195,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PRODUSEN & SUPPLIER PAVING BLOCK",
       h1: "Jual Paving Block Depok & Jasa Pasang",
       heroDesc:
-        "Kaha Block menyediakan pengadaan paving block presisi langsung dari fasilitas pabrik di Cisauk, Kabupaten Tangerang, untuk melayani kebutuhan proyek perumahan, ruko komersial, dan jalan lingkungan di wilayah Kota Depok.",
+        "Kaha Block melayani jasa pasang paving block dan pengadaan material langsung dari pabrik Cisauk untuk Kota Depok. Untuk halaman rumah, carport, ruko dan jalan lingkungan, siapkan luas area, foto kondisi lahan dan kebutuhan penggunaan agar biaya material dan pemasangan dapat dihitung sesuai proyek.",
       factoryContextNotice:
         "Pengiriman paving block ke lokasi proyek di Depok dipasok langsung dari pabrik Kaha Block di Cisauk, Kabupaten Tangerang, dengan fasilitas gratis pengiriman dan penurunan barang.",
       keyBenefits: [
@@ -1290,7 +1290,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PAVING BLOCK MANUFACTURER & SUPPLIER",
       h1: "Paving Block Supplier for Depok & Installation Services",
       heroDesc:
-        "Kaha Block provides direct precision paving block supply from its production facility in Cisauk, Tangerang Regency, serving housing projects, commercial shophouses, and neighborhood roads in Depok City.",
+        "Kaha Block supplies and installs paving blocks in Depok City directly from its Cisauk factory. For courtyards, carports, shophouses and neighborhood roads, provide the area, site photos and intended use for a material and installation quotation.",
       factoryContextNotice:
         "Material shipments to Depok sites are supplied directly from Kaha Block's factory in Cisauk, Tangerang Regency, with guaranteed free delivery and material offloading included.",
       keyBenefits: [
@@ -1373,7 +1373,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PRODUSEN & SUPPLIER PAVING BLOCK",
       h1: "Supplier Paving Block Bogor & Jasa Pemasangan",
       heroDesc:
-        "Kaha Block memproduksi paving block presisi di Cisauk, Kabupaten Tangerang, untuk melayani pengadaan material dan jasa pemasangan di Kota Bogor dan Kabupaten Bogor.",
+        "Kaha Block adalah produsen dan supplier paving block yang melayani Kota Bogor dan Kabupaten Bogor dari pabrik Cisauk, Kabupaten Tangerang. Tersedia pilihan mutu K-250, K-300 dan K-400 serta jasa pemasangan; pengiriman dan penurunan material gratis untuk wilayah Jabodetabek.",
       factoryContextNotice:
         "Pengiriman paving block ke lokasi proyek di Bogor dipasok langsung dari fasilitas pabrik Kaha Block di Cisauk, Kabupaten Tangerang, dengan fasilitas gratis pengiriman dan penurunan barang.",
       keyBenefits: [
@@ -1473,7 +1473,7 @@ export const REGIONAL_PAGES_DATA: Record<
       eyebrow: "PAVING BLOCK MANUFACTURER & SUPPLIER",
       h1: "Paving Block Supplier for Bogor & Installation Services",
       heroDesc:
-        "Kaha Block manufactures precision paving blocks at its Cisauk facility in Tangerang Regency, serving material supply and installation services for Bogor City and Bogor Regency.",
+        "Kaha Block manufactures and supplies paving blocks to Bogor City and Bogor Regency from its Cisauk factory in Tangerang Regency. K-250, K-300 and K-400 grades and installation services are available, with free material delivery and offloading within Greater Jakarta.",
       factoryContextNotice:
         "Paving block deliveries to Bogor project sites are dispatched directly from Kaha Block's factory in Cisauk, Tangerang Regency, featuring free delivery and offloading included.",
       keyBenefits: [
