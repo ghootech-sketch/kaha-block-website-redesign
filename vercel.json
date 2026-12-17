@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "perf/vercel-resource-guard-20261217": false
+    }
+  }
+}
