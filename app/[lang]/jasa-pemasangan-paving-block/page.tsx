@@ -62,7 +62,7 @@ export default async function JasaPemasanganPage({
         compactMobile
         eyebrow={isEn ? "FACTORY-DIRECT INSTALLATION CONTRACTOR" : "KONTRAKTOR LANGSUNG PABRIK"}
         title={isEn ? data.h1 : "Jasa Pasang Paving Block di Jabodetabek"}
-        description={isEn ? "Installation-only or material and installation for homes, driveways, parking areas, neighbourhood roads and industrial projects. Request a site-specific quotation." : "Jasa pasang paving block untuk halaman, carport, jalan lingkungan, parkiran dan proyek industri. Pilih tenaga pasang saja atau material sekaligus pemasangan langsung dari Kaha Block."}
+        description={data.heroDesc}
       >
         <div className="flex flex-wrap gap-3">
           <a id="installation-hero-whatsapp" href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center rounded-xl bg-[#166534] hover:bg-[#14532d] px-5 py-3 font-bold text-white focus-visible:ring-2 focus-visible:ring-white">
