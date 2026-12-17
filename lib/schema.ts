@@ -17,6 +17,7 @@ export type SchemaPageType =
   | "blog"
   | "blogPost"
   | "jasaPemasangan"
+  | "pavingColors"
   | "hargaPaving"
   | "areaLayanan"
   | "areaJakarta"
@@ -58,6 +59,8 @@ export function generateStructuredDataGraph({
       ? `/videos/${videoItem.slug}`
       : page === "jasaPemasangan"
       ? "/jasa-pemasangan-paving-block"
+      : page === "pavingColors"
+      ? "/paving-block-warna"
       : page === "hargaPaving"
       ? "/harga-paving-block"
       : page === "areaLayanan"
@@ -191,6 +194,8 @@ export function generateStructuredDataGraph({
       items.push({ "@type": "ListItem", position: 3, name: post.title, item: canonicalUrl });
     } else if (page === "jasaPemasangan") {
       items.push({ "@type": "ListItem", position: 2, name: isEn ? "Installation Services" : "Jasa Pemasangan", item: canonicalUrl });
+    } else if (page === "pavingColors") {
+      items.push({ "@type": "ListItem", position: 2, name: isEn ? "Colored Paving Blocks" : "Paving Block Warna", item: canonicalUrl });
     } else if (page === "hargaPaving") {
       items.push({ "@type": "ListItem", position: 2, name: isEn ? "Paving Block Prices" : "Harga Paving Block", item: canonicalUrl });
     } else if (page === "areaLayanan") {
@@ -272,6 +277,11 @@ export function generateStructuredDataGraph({
         pageName = post.title;
         pageDescription = post.seoDescription;
       }
+      break;
+    case "pavingColors":
+      pageType = "CollectionPage";
+      pageName = isEn ? "Colored Paving Blocks | Kaha Block" : "Paving Block Warna | Kaha Block";
+      pageDescription = isEn ? "Catalog of grey, red, black and yellow paving blocks. Confirm model, color and availability with Kaha Block in Cisauk." : "Katalog paving block abu-abu, merah, hitam dan kuning. Konfirmasikan model, warna dan ketersediaan kepada Kaha Block di Cisauk.";
       break;
     case "hargaPaving":
       pageType = "WebPage";
