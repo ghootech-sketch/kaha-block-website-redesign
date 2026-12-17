@@ -37,7 +37,7 @@ export const PRICE_PAGE_DATA: Record<Locale, PricePageContent> = {
       "*. Gratis pengiriman dan penurunan barang di Jabodetabek. Harga material sesuai spesifikasi dan volume; biaya jasa pasang diberikan melalui penawaran terpisah.",
     unitTitle: "Cara Membaca Harga Paving Block",
     unitIntro:
-      "Harga paving block per meter di Kaha Block dihitung per meter persegi (m²), bukan meter panjang. Estimasi material mengikuti model, ketebalan, mutu beton dan volume. Biaya pemasangan atau borongan dihitung terpisah sesuai kondisi lahan dan lingkup pekerjaan.",
+      "Harga paving block per meter atau harga konblok per meter di Kaha Block dihitung per meter persegi (m²), bukan meter panjang. Estimasi material mengikuti model, ketebalan, mutu beton dan volume. Biaya pemasangan atau borongan dihitung terpisah sesuai kondisi lahan dan lingkup pekerjaan.",
     unitCards: [
       {
         title: "Harga paving block per meter",
