@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { MessageCircle, ArrowRight } from "lucide-react";
+import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import LandingProof from "@/components/LandingProof";
 import QualityValueStrip from "@/components/QualityValueStrip";
@@ -26,6 +27,7 @@ export default async function PavingColorsPage({params}: {params: Promise<{lang:
   const en = locale === "en";
   const products = getColorProducts(locale);
   return <>
+    <JsonLd page="pavingColors" lang={locale} />
     <PageHero variant="sales" eyebrow={en ? "DIRECT FROM CISAUK FACTORY" : "LANGSUNG DARI PABRIK CISAUK"} title={en ? "Colored Paving Blocks: Grey, Red, Black & Yellow" : "Paving Block Warna: Abu-abu, Merah, Hitam & Kuning"} description={en ? "Choose your paving model and color for courtyards, pathways, parking areas and projects. Confirm availability and request a factory quotation." : "Pilihan paving block warna untuk halaman, jalur pedestrian, area parkir, dan proyek. Pilih model sesuai kebutuhan, lalu cek ketersediaan dan penawaran langsung dari pabrik."}>
       <div className="flex flex-wrap gap-3">
         <a id="color-hero-whatsapp" href={getWhatsAppUrl("primary","colors",locale)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-[#166534] hover:bg-[#14532d] px-6 py-3 text-white font-bold"><MessageCircle size={20}/>{en ? "Check Color & Price" : "Cek Warna & Harga via WhatsApp"}</a>
