@@ -1,4 +1,3 @@
-import QuickPavingChoices from "@/components/QuickPavingChoices";
 import ColorLandingLink from "@/components/ColorLandingLink";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { dictionaries, isValidLocale, Locale } from "@/lib/dictionary";
@@ -67,7 +66,180 @@ export default async function Products({
       >
         <SalesHeroActions lang={currentLang} topic="products" />
       </PageHero>
-      <QuickPavingChoices lang={currentLang} catalog />
+      {/* =========================================================================
+          2. PRODUCT GRID SECTION (Surface Background)
+         ========================================================================= */}
+      <section id="catalog-models" aria-labelledby="quick-paving-title" className="scroll-mt-28 bg-surface border-b border-stone-200/40 py-6 sm:py-10 lg:py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 max-w-3xl">
+            <h2 id="quick-paving-title" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{currentLang === "en" ? "Choose your model and request a quote" : "Pilih model paving & cek harga sesuai spesifikasi"}</h2>
+            <p className="mt-2 text-sm leading-relaxed text-slate-700">{currentLang === "en" ? "Starting material price: " : "Harga mulai material: "}<strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[currentLang]}</strong>. {currentLang === "en" ? "Ask for your chosen thickness, grade, colour and area. Installation is quoted separately." : "Tanyakan harga model, tebal, mutu K-250/K-300/K-400 sesuai ketersediaan, warna dan luas. Jasa pasang dihitung terpisah."}</p>
+          </div>
+          <div className="grid grid-cols-1 min-[380px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
+            {products.map((product) => {
+              const productDetailUrl = `/${currentLang}/products/${product.slug}`;
+              const anchorId = product.anchorId;
+
+              return (
+                <ScrollReveal
+                  key={product.slug}
+                  immediate
+                  className="bg-white rounded-xl overflow-hidden shadow-xs border border-gray-200/80 border-t-2 border-t-accent/60 hover:border-accent hover:shadow-md transition-all duration-300 group flex flex-col h-full scroll-mt-28"
+                  id={anchorId}
+                >
+                  {/* 3:2 Product Image Container */}
+                  <Link prefetch={false}
+                    href={productDetailUrl}
+                    className="relative aspect-[4/3] max-h-[180px] w-full bg-stone-100 overflow-hidden block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    <Image
+                      unoptimized
+                      src={product.image}
+                      alt={`${dict.imageAltPrefix} ${product.name}`}
+                      fill
+                      loading="lazy"
+                      fetchPriority="low"
+                      sizes="(max-width: 379px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                      className="object-contain p-3 sm:p-4 group-hover:scale-[1.03] transition-transform duration-500"
+                    />
+                    <div className="absolute top-2 right-2 bg-accent text-slate-900 px-2 py-1 rounded-md text-[10px] font-mono font-bold shadow-xs">
+                      {product.badge}
+                    </div>
+                  </Link>
+
+                  {/* Card Content */}
+                  <div className="p-3 sm:p-4 flex-grow flex flex-col justify-between">
+                    <div>
+                      <h2 className="text-base sm:text-lg font-bold text-slate-900 mb-2 font-heading">
+                        <Link prefetch={false}
+                          href={productDetailUrl}
+                          className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
+                        >
+                          {product.name}
+                        </Link>
+                      </h2>
+
+                      {/* Normalized 3-Line Quick Specifications */}
+                      <ul className="space-y-1.5 text-slate-700 font-sans text-xs sm:text-sm mb-2">
+                        {product.quickSpecs.map((spec, i) => {
+                          const parts = spec.split(":");
+                          const isPendingConfirm =
+                            spec.includes("Konfirmasi sebelum pemesanan") ||
+                            spec.includes("Confirm before ordering");
+
+                          return (
+                            <li key={i} className="flex items-start">
+                              <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent mt-1.5 mr-2 shrink-0" aria-hidden="true" />
+                              <span className="leading-snug">
+                                {parts.length > 1 ? (
+                                  <>
+                                    <strong className="text-slate-900 font-semibold">{parts[0]}:</strong>{" "}
+                                    <span className={isPendingConfirm ? "text-amber-800 font-medium" : ""}>
+                                      {parts.slice(1).join(":")}
+                                    </span>
+                                  </>
+                                ) : (
+                                  spec
+                                )}
+                              </span>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    </div>
+
+                    {/* Bottom-Aligned CTAs: Detail Specs Link + WhatsApp Order */}
+                    <div className="mt-auto pt-2 space-y-2">
+                      <Link prefetch={false}
+                        href={productDetailUrl}
+                        className="inline-flex items-center justify-center w-full min-h-[40px] bg-slate-50 hover:bg-slate-100 text-slate-800 border border-slate-200/90 rounded-xl font-semibold text-xs sm:text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading"
+                      >
+                        <span>{dict.detailsLabel}</span>
+                        <ArrowRight className="w-3.5 h-3.5 ml-1.5 text-accent" aria-hidden="true" />
+                      </Link>
+                      <a 
+                        id={`catalog-product-whatsapp-${product.slug}`}
+                        href={getWhatsAppUrl("primary", `product:${product.name}`, currentLang)} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center w-full min-h-[44px] bg-primary text-white py-2 px-2 sm:px-3 rounded-lg font-bold text-xs sm:text-sm hover:bg-primary-hover transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading text-center shadow-xs"
+                      >
+                        <Phone className="w-3.5 h-3.5 mr-1.5 shrink-0" aria-hidden="true" />
+                        {dict.orderCta}
+                      </a>
+                    </div>
+                  </div>
+                </ScrollReveal>
+              );
+            })}
+          </div>
+
+          <div className="mt-4 text-sm leading-relaxed text-slate-700">
+            <p className="font-semibold">{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[currentLang]}</p>
+            <p className="mt-1">{BUSINESS_FACTS.purchaseTerms.testedQuality[currentLang]} · {BUSINESS_FACTS.operations.machineryType[currentLang]}</p>
+            <Link href={`/${currentLang}/jasa-pemasangan-paving-block`} className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline">{currentLang === "en" ? "Need material and installation?" : "Butuh borongan material + pemasangan?"}</Link>
+          </div>
+          {/* Product Navigator Panel */}
+          {dict.navigator && (
+            <ScrollReveal immediate className="mt-5 rounded-lg border border-stone-200/60 bg-white p-3 sm:p-4">
+              <div className="flex items-center justify-between gap-3 mb-2 pb-2 border-b border-slate-100">
+                <div className="flex items-center space-x-2 text-slate-900">
+                  <ArrowDown className="w-4 h-4 text-accent" aria-hidden="true" />
+                  <span className="text-xs sm:text-sm font-bold uppercase tracking-wider font-heading">
+                    {dict.navigator.title}
+                  </span>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-2 sm:gap-3">
+                {/* Category 1: Paving Block */}
+                <div className="bg-slate-50/80 rounded-xl p-2.5 sm:p-3 border border-slate-200/70">
+                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-2.5 font-heading">
+                    {dict.navigator.pavingBlockCategory}
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {dict.navigator.pavingItems.map((item) => (
+                      <a
+                        key={item.targetId}
+                        href={`#${item.targetId}`}
+                        className="inline-flex items-center text-xs font-semibold px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-900 hover:border-accent hover:text-slate-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                      >
+                        {item.name}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Category 2: Supporting Products */}
+                <div className="bg-slate-50/80 rounded-xl p-2.5 sm:p-3 border border-slate-200/70">
+                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-2.5 font-heading">
+                    {dict.navigator.supportingCategory}
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {dict.navigator.supportingItems.map((item) => (
+                      <a
+                        key={item.targetId}
+                        href={`#${item.targetId}`}
+                        className="inline-flex items-center text-xs font-semibold px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-900 hover:border-accent hover:text-slate-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                      >
+                        {item.name}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+          )}
+
+          {/* Clean Bilingual Disclaimer Note Under Grid */}
+          <div className="mt-5 sm:mt-6 text-center max-w-3xl mx-auto px-4">
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed italic bg-white/90 border border-slate-200 rounded-2xl py-3.5 px-6 shadow-2xs">
+              {dict.disclaimer}
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-dark text-white border-b border-stone-800 py-5 sm:py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
@@ -102,178 +274,6 @@ export default async function Products({
           <QualityValueStrip lang={currentLang} />
         </div>
       </div>
-
-      {/* =========================================================================
-          1. PRODUCT NAVIGATOR (White Canvas)
-         ========================================================================= */}
-      <section id="catalog-models" className="scroll-mt-28 bg-white border-b border-stone-200/40 py-8 sm:py-20 lg:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Product Navigator Panel */}
-          {dict.navigator && (
-            <ScrollReveal immediate className="max-w-4xl mx-auto bg-surface/50 border border-stone-200/40 p-6 sm:p-8 hover:border-accent/40 transition-colors">
-              <div className="flex items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-100">
-                <div className="flex items-center space-x-2 text-slate-900">
-                  <ArrowDown className="w-4 h-4 text-accent" aria-hidden="true" />
-                  <span className="text-xs sm:text-sm font-bold uppercase tracking-wider font-heading">
-                    {dict.navigator.title}
-                  </span>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
-                {/* Category 1: Paving Block */}
-                <div className="bg-slate-50/80 rounded-xl p-3.5 sm:p-4 border border-slate-200/70">
-                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-2.5 font-heading">
-                    {dict.navigator.pavingBlockCategory}
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {dict.navigator.pavingItems.map((item) => (
-                      <a
-                        key={item.targetId}
-                        href={`#${item.targetId}`}
-                        className="inline-flex items-center text-xs font-semibold px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-900 hover:border-accent hover:text-slate-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                      >
-                        {item.name}
-                      </a>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Category 2: Supporting Products */}
-                <div className="bg-slate-50/80 rounded-xl p-3.5 sm:p-4 border border-slate-200/70">
-                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-2.5 font-heading">
-                    {dict.navigator.supportingCategory}
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {dict.navigator.supportingItems.map((item) => (
-                      <a
-                        key={item.targetId}
-                        href={`#${item.targetId}`}
-                        className="inline-flex items-center text-xs font-semibold px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-900 hover:border-accent hover:text-slate-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                      >
-                        {item.name}
-                      </a>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-          )}
-        </div>
-      </section>
-
-      {/* =========================================================================
-          2. PRODUCT GRID SECTION (Surface Background)
-         ========================================================================= */}
-      <section className="bg-surface border-b border-stone-200/40 py-8 sm:py-20 lg:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
-            {products.map((product, index) => {
-              const productDetailUrl = `/${currentLang}/products/${product.slug}`;
-              const anchorId = product.anchorId;
-
-              return (
-                <ScrollReveal
-                  key={product.slug}
-                  delay={index * 0.03}
-                  className="bg-white rounded-xl overflow-hidden shadow-xs border border-gray-200/80 border-t-2 border-t-accent/60 hover:border-accent hover:shadow-md transition-all duration-300 group flex flex-col h-full scroll-mt-28"
-                  id={anchorId}
-                >
-                  {/* 3:2 Product Image Container */}
-                  <Link prefetch={false}
-                    href={productDetailUrl}
-                    className="relative aspect-[3/2] w-full bg-gray-100 overflow-hidden block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                  >
-                    <Image
-                      unoptimized
-                      src={product.image}
-                      alt={`${dict.imageAltPrefix} ${product.name}`}
-                      fill
-                      loading="lazy"
-                      fetchPriority="low"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute top-3 right-3 bg-accent text-slate-900 px-3 py-1 rounded-full text-xs font-mono font-bold shadow-xs">
-                      {product.badge}
-                    </div>
-                  </Link>
-
-                  {/* Card Content */}
-                  <div className="p-6 sm:p-7 flex-grow flex flex-col justify-between">
-                    <div>
-                      <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3.5 font-heading">
-                        <Link prefetch={false}
-                          href={productDetailUrl}
-                          className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
-                        >
-                          {product.name}
-                        </Link>
-                      </h2>
-
-                      {/* Normalized 3-Line Quick Specifications */}
-                      <ul className="space-y-2 text-slate-700 font-sans text-xs sm:text-sm mb-4">
-                        {product.quickSpecs.map((spec, i) => {
-                          const parts = spec.split(":");
-                          const isPendingConfirm =
-                            spec.includes("Konfirmasi sebelum pemesanan") ||
-                            spec.includes("Confirm before ordering");
-
-                          return (
-                            <li key={i} className="flex items-start">
-                              <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent mt-1.5 mr-2 shrink-0" aria-hidden="true" />
-                              <span className="leading-snug">
-                                {parts.length > 1 ? (
-                                  <>
-                                    <strong className="text-slate-900 font-semibold">{parts[0]}:</strong>{" "}
-                                    <span className={isPendingConfirm ? "text-amber-800 font-medium" : ""}>
-                                      {parts.slice(1).join(":")}
-                                    </span>
-                                  </>
-                                ) : (
-                                  spec
-                                )}
-                              </span>
-                            </li>
-                          );
-                        })}
-                      </ul>
-                    </div>
-
-                    {/* Bottom-Aligned CTAs: Detail Specs Link + WhatsApp Order */}
-                    <div className="mt-auto pt-3 space-y-2.5">
-                      <Link prefetch={false}
-                        href={productDetailUrl}
-                        className="inline-flex items-center justify-center w-full min-h-[40px] bg-slate-50 hover:bg-slate-100 text-slate-800 border border-slate-200/90 rounded-xl font-semibold text-xs sm:text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading"
-                      >
-                        <span>{dict.detailsLabel}</span>
-                        <ArrowRight className="w-3.5 h-3.5 ml-1.5 text-accent" aria-hidden="true" />
-                      </Link>
-                      <a 
-                        id={`catalog-product-whatsapp-${product.slug}`}
-                        href={getWhatsAppUrl("primary", `product:${product.name}`, currentLang)} 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="flex items-center justify-center w-full min-h-[44px] bg-primary text-white py-3 px-4 rounded-xl font-bold text-sm hover:bg-primary-hover transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading uppercase tracking-wide shadow-xs"
-                      >
-                        <Phone className="w-4 h-4 mr-2" aria-hidden="true" />
-                        {dict.orderCta}
-                      </a>
-                    </div>
-                  </div>
-                </ScrollReveal>
-              );
-            })}
-          </div>
-
-          {/* Clean Bilingual Disclaimer Note Under Grid */}
-          <div className="mt-10 sm:mt-12 text-center max-w-3xl mx-auto px-4">
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed italic bg-white/90 border border-slate-200 rounded-2xl py-3.5 px-6 shadow-2xs">
-              {dict.disclaimer}
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* =========================================================================
           2A-PRICING. PANDUAN HARGA PAVING BLOCK PER METER 2026 (Answer-First Section)
