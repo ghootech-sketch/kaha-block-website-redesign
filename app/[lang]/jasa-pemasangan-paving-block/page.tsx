@@ -62,7 +62,7 @@ export default async function JasaPemasanganPage({
         compactMobile
         eyebrow={isEn ? "FACTORY-DIRECT INSTALLATION CONTRACTOR" : "KONTRAKTOR LANGSUNG PABRIK"}
         title={isEn ? data.h1 : "Jasa Pasang Paving Block di Jabodetabek"}
-        description={data.heroDesc}
+        description={isEn ? data.heroDesc : "Sudah punya paving? Minta upah pasang saja. Untuk borongan material dan pemasangan di Jakarta, Tangerang, Bekasi, Depok, atau Bogor, siapkan luas, lokasi, dan kondisi lahan."}
       >
         <div className="flex flex-wrap gap-3">
           <a id="installation-hero-whatsapp" href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center rounded-xl bg-[#166534] hover:bg-[#14532d] px-5 py-3 font-bold text-white focus-visible:ring-2 focus-visible:ring-white">
@@ -99,8 +99,14 @@ export default async function JasaPemasanganPage({
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{isEn ? "What to compare in an installation quotation" : "Checklist RAB sebelum menyetujui biaya pasang paving"}</h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">{isEn ? "Compare quotations using the same site area and separate paver quantities, labour, site preparation, bedding sand, compaction, curbs and finishing. Confirm which items are included per square metre and which are charged separately. If you already have the pavers, exclude their material subtotal." : "Untuk membandingkan penawaran, gunakan luas yang sama dan pisahkan volume material, upah pasang, persiapan tanah, pasir alas, pemadatan, kanstin dan finishing. Tanyakan pekerjaan mana yang termasuk harga per m², mana yang dihitung terpisah, serta akses penurunan barang. Jika paving sudah tersedia, keluarkan subtotal material paving dari RAB."}</p>
+          <div className="mt-5 rounded-xl border border-stone-200 bg-white p-4 text-slate-800">
+            <h3 className="font-bold">{isEn ? "What changes an installation quote?" : "Contoh menghitung kebutuhan jasa pasang konblok"}</h3>
+            <p className="mt-2 text-sm leading-relaxed">{isEn ? "A 5 × 10 m driveway covers 50 m². For labour only, ask for the rate per m² and check whether removing old paving and levelling are included. For supply and installation, ask for separate material and labour totals." : "Carport 5 × 10 m memiliki luas 50 m². Untuk jasa pasang saja, kalikan 50 m² dengan upah per m² dari kontraktor. Cek apakah bongkar paving lama dan perataan sudah termasuk. Untuk borongan, minta rincian material dan upah secara terpisah."}</p>
+            <p className="mt-2 text-sm leading-relaxed">{isEn ? "For narrow access, tell us how far the unloading point is from the project. For parking areas, include the types of vehicles expected." : "Jika akses sempit, sebutkan jarak dari titik bongkar ke lokasi pemasangan. Untuk area parkir, sertakan jenis kendaraan yang akan melintas."}</p>
+            <a className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline" href="#estimasi-pemasangan">{isEn ? "Enter your site details" : "Isi luas dan kondisi lahan untuk estimasi"}</a>
+          </div>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
-            <Link href={"/" + currentLang + "/harga-paving-block"} className="text-primary hover:underline">{isEn ? "Material price guide" : "Harga paving block per m²"}</Link>
+            <Link href={"/" + currentLang + "/harga-paving-block#estimasi-material"} className="text-primary hover:underline">{isEn ? "Material price guide" : "Harga paving block per m²"}</Link>
             <Link href={"/" + currentLang + "/projects"} className="text-primary hover:underline">{isEn ? "Installation project documentation" : "Dokumentasi proyek pemasangan"}</Link>
             <a href={getWhatsAppUrl("primary", "installation", currentLang)} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">{isEn ? "Request an installation quote" : "Minta estimasi jasa pasang"}</a>
           </div>

@@ -148,7 +148,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Jasa Pasang Paving Block Jabodetabek | Kaha Block",
       description:
-        "Kontraktor paving block Jabodetabek. Minta estimasi upah pasang per m² atau borongan material dan pasang sesuai luas, kondisi lahan dan lokasi proyek.",
+        "Jasa pasang paving block di Jakarta, Tangerang, Bekasi, Depok, dan Bogor. Minta estimasi upah per m² atau borongan material dan pasang sesuai kondisi lahan.",
     },
     en: {
       title: "Paving Block Installation Contractor Jabodetabek | KAHA BLOCK",

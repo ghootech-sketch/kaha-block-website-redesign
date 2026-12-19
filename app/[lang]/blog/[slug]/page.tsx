@@ -269,11 +269,16 @@ export default async function BlogPostPage({
         {(post.slug.startsWith("harga-paving-block-conblock-") || ["mutu-beton-k250-k300-k400-paving-block", "topi-uskup-pengunci-paving-block-jalan-lingkungan", "jasa-pasang-paving-block-biaya-borongan-checklist-proyek", "persiapan-sebelum-pemasangan-paving-block", "perbedaan-ketebalan-paving-block-6cm-8cm-10cm", "paving-block-ramah-lingkungan-resapan-air", "paving-block-parkir-pergudangan-kawasan-industri", "cara-merencanakan-kebutuhan-paving-block"].includes(post.slug)) && (
           <aside className="mb-8 rounded-xl border border-slate-200 bg-white p-5">
             <p className="font-semibold text-slate-900">{isEn ? "Planning to buy or install paving blocks?" : "Butuh material atau pemasangan paving block?"}</p>
+            {["mutu-beton-k250-k300-k400-paving-block", "perbedaan-ketebalan-paving-block-6cm-8cm-10cm"].includes(post.slug) && (
+              <Link href={"/" + currentLang + "/harga-paving-block#harga-spesifikasi"} className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-primary underline">
+                {isEn ? "Compare thickness options by model" : "Cek model paving yang tersedia dalam tebal 6, 8, atau 10 cm"}
+              </Link>
+            )}
             <p className="mt-2 text-sm text-slate-600">{isEn ? "Compare material pricing, installation scope and factory supply." : "Setelah memilih mutu beton dan model, hitung kebutuhan material per m² atau minta estimasi borongan sesuai kondisi lahan. Harga awal material bukan harga paket pemasangan."}</p>
             <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-              <Link href={"/" + currentLang + "/harga-paving-block"} className="text-primary hover:underline">{isEn ? "Calculate paving block material cost" : "Harga paving block per m² & kalkulator material"}</Link>
+              <Link href={"/" + currentLang + "/harga-paving-block#estimasi-material"} className="text-primary hover:underline">{isEn ? "Calculate paving block material cost" : "Harga paving block per m² & kalkulator material"}</Link>
               <Link href={"/" + currentLang + "/products"} className="text-primary hover:underline">{isEn ? "Compare paver models and specifications" : "Katalog paving block: model, tebal & mutu"}</Link>
-              <Link href={"/" + currentLang + "/jasa-pemasangan-paving-block"} className="text-primary hover:underline">{isEn ? "Installation services" : "Jasa pasang paving block & estimasi borongan"}</Link>
+              <Link href={"/" + currentLang + "/jasa-pemasangan-paving-block#estimasi-pemasangan"} className="text-primary hover:underline">{isEn ? "Request an installation estimate" : "Minta estimasi jasa pasang paving block"}</Link>
               <Link href={"/" + currentLang + "/projects/production"} className="text-primary hover:underline">{isEn ? "Factory location and production" : "Pabrik paving block Tangerang"}</Link>
             </div>
           </aside>
