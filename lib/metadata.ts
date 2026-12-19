@@ -39,7 +39,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Pabrik & Supplier Paving Block Jabodetabek | Kaha Block",
       description:
-        "Supplier paving block dan conblock langsung dari pabrik Cisauk. Material mulai Rp90.000/m², gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
+        "Kaha Block, merek PT Kaha Sukses Mandiri, memproduksi paving block di Cisauk, Tangerang. Material mulai Rp90.000/m². Tersedia jasa pasang di Jabodetabek.",
     },
     en: {
       title: "Paving Block Supplier Greater Jakarta | KAHA BLOCK",
