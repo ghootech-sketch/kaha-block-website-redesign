@@ -73,13 +73,17 @@ export default async function HargaPavingBlockPage({
 
       <PageHero variant="sales" compactMobile eyebrow={data.eyebrow} title={data.h1} description={data.heroDesc}>
         <SalesHeroActions lang={currentLang} topic="pricing" />
+        <a href="#estimasi-material" className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-white underline underline-offset-4">
+          <Calculator aria-hidden="true" className="h-4 w-4" />
+          {isEn ? "Calculate material costs" : "Hitung biaya material sesuai luas"}
+        </a>
       </PageHero>
       <div className="bg-surface">
         { !isEn && (
           <section aria-labelledby="simulasi-material" className="border-b border-stone-200 bg-white py-5 sm:py-8">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <h2 id="simulasi-material" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">Harga paving block per meter: simulasi biaya material</h2>
-              <p className="mt-2 text-sm text-slate-700">Harga mulai {BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id} untuk material. Contoh: kebutuhan 100 m² memiliki acuan mulai Rp{(100 * BUSINESS_FACTS.pricing.materialStartingPricePerM2).toLocaleString("id-ID")} untuk material. Gunakan tabel luas × harga mulai; bukan daftar harga per model atau penawaran tetap.</p>
+              <p className="mt-2 text-sm text-slate-700">Harga mulai {BUSINESS_FACTS.pricing.materialStartingPriceDisplay.id} untuk material. Contoh: kebutuhan 100 m² memiliki acuan mulai Rp{(100 * BUSINESS_FACTS.pricing.materialStartingPricePerM2).toLocaleString("id-ID")} untuk material. Untuk harga paving block 8 cm atau mutu K-300, pilih spesifikasi di <a className="font-semibold text-primary underline" href="#estimasi-material">kalkulator</a> lalu minta penawaran. Tabel ini memakai harga awal yang sama untuk semua luas.</p>
               <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200">
                 <table className="w-full text-left text-sm text-slate-800">
                   <thead className="bg-slate-100"><tr><th scope="col" className="p-3">Luas kebutuhan</th><th scope="col" className="p-3">Simulasi material mulai</th></tr></thead>
