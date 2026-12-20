@@ -503,9 +503,18 @@ export function generateStructuredDataGraph({
       url: canonicalUrl,
       name: product.name,
       ...(product.alternateName ? { alternateName: product.alternateName } : {}),
+      subjectOf: { "@id": `${canonicalUrl}#product-specs` },
       description: product.intro,
       image: [`${baseUrl}${product.image}`],
       mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
+    });
+    graph.push({
+      "@type": "WebPageElement",
+      "@id": `${canonicalUrl}#product-specs`,
+      name: isEn ? "Technical Specifications" : "Spesifikasi Teknis",
+      about: { "@id": `${canonicalUrl}#product` },
+      text: product.specs.map(({ label, value }) => label + ": " + value).join(". "),
+      isPartOf: { "@id": `${canonicalUrl}#webpage` },
     });
   }
 

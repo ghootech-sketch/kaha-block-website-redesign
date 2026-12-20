@@ -174,7 +174,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Jual Paving Block Jakarta & Jasa Pasang | Kaha Block",
       description:
-        "Jual paving block Jakarta mulai Rp90.000/m² untuk material. Kirim langsung dari pabrik Cisauk, gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
+        "Paving block Jakarta dari pabrik Cisauk mulai Rp90.000/m² untuk material. Cek akses pengiriman, titik bongkar, dan estimasi jasa pasang di lima wilayah Jakarta.",
     },
     en: {
       title: "Paving Block Supplier Jakarta & Installation | KAHA BLOCK",
@@ -226,7 +226,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Jual Paving Block Bogor & Jasa Pasang | Kaha Block",
       description:
-        "Supplier paving block Kota dan Kabupaten Bogor. Material mulai Rp90.000/m², dikirim dari pabrik Cisauk; jasa pasang tersedia sesuai penawaran.",
+        "Jual paving block untuk Kota dan Kabupaten Bogor. Hitung material mulai Rp90.000/m² dan konsultasikan akses truk serta persiapan lahan sebelum pemasangan.",
     },
     en: {
       title: "Paving Block Supplier Bogor & Installation | KAHA BLOCK",

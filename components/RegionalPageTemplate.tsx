@@ -64,8 +64,18 @@ export default function RegionalPageTemplate({
       action: "Hitung anggaran material untuk rumah di Depok",
       path: "/harga-paving-block#estimasi-material",
     },
-    jakarta: null,
-    bogor: null,
+    jakarta: {
+      title: "Pengiriman paving block dan jasa pasang di Jakarta",
+      text: "Untuk proyek di Jakarta Barat, Selatan, Timur, Utara, atau Pusat, cek jam masuk kendaraan dan batas tinggi gerbang sebelum memilih jadwal kirim dari Cisauk. Jika lokasi berada di gang, ukur jarak dari tempat truk bisa berhenti ke area pemasangan. Minta biaya angkut lanjutan dirinci terpisah dari penurunan barang.",
+      action: "Minta estimasi pemasangan di Jakarta",
+      path: "/jasa-pemasangan-paving-block#estimasi-pemasangan",
+    },
+    bogor: {
+      title: "Menghitung kebutuhan paving block di Kota dan Kabupaten Bogor",
+      text: "Untuk halaman dengan jalur masuk miring, ukur panjang mengikuti permukaan yang akan dipasang. Pisahkan luas carport dan jalan masuk agar tidak terhitung dua kali. Sertakan kecamatan, foto kemiringan, arah aliran air, dan akses truk saat meminta estimasi persiapan lahan.",
+      action: "Hitung anggaran material untuk proyek di Bogor",
+      path: "/harga-paving-block#estimasi-material",
+    },
   } as const)[slug] : null;
 
   const purchaseContext = slug === "tangerang"

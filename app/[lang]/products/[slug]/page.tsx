@@ -102,6 +102,12 @@ export default async function ProductDetailPage({
   const consultationDesc = isEn
     ? `Connect with Kaha Block's sales team directly to request an official quotation tailored to your model, thickness, color, and area volume (m²). ${BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading.en}`
     : `Hubungi tim sales Kaha Block via WhatsApp untuk mendapatkan surat penawaran harga resmi yang disesuaikan dengan tipe model, ketebalan, pilihan warna, dan volume luas area (m²). ${BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading.id}`;
+  const byArea = ["truepave", "half-tahu", "topi-uskup"].includes(slug);
+  const quantityHint = byArea
+    ? (isEn ? "Send the area in m², preferred thickness and delivery location. For edge pieces, include the perimeter length." : "Kirim luas dalam m², pilihan tebal, dan lokasi pengiriman. Untuk pengunci tepi, tambahkan panjang sisi yang perlu ditutup.")
+    : slug === "stoper"
+      ? (isEn ? "Include the number of parking spaces, stops required per space and delivery address." : "Sertakan jumlah petak parkir, kebutuhan stoper per petak, dan lokasi pengiriman.")
+      : (isEn ? "Include the total edge length in metres, curb model and delivery location." : "Sertakan panjang total tepi dalam meter, tipe kanstin, dan lokasi pengiriman.");
   const specsTitle = isEn ? "Technical Specifications" : "Spesifikasi Teknis";
   const applicationsTitle = isEn ? "Applications & Use Cases" : "Peruntukan & Aplikasi Lapangan";
   const functionsTitle = isEn ? "Key Characteristics & Functions" : "Karakteristik & Fungsi Produk";
@@ -124,7 +130,7 @@ export default async function ProductDetailPage({
             <nav aria-label="Breadcrumb" className="mb-6">
               <ol className="flex items-center flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-500 font-sans">
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}`}
                     className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                   >
@@ -135,7 +141,7 @@ export default async function ProductDetailPage({
                   <ChevronRight className="w-3.5 h-3.5 text-slate-400" aria-hidden="true" />
                 </li>
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/products`}
                     className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                   >
@@ -153,7 +159,7 @@ export default async function ProductDetailPage({
 
             {/* Back link to catalog */}
             <div className="mb-6">
-              <Link
+              <Link prefetch={false}
                 href={`/${currentLang}/products`}
                 className="inline-flex items-center text-xs font-bold text-slate-600 hover:text-primary uppercase tracking-wider font-heading transition-colors"
               >
@@ -196,14 +202,14 @@ export default async function ProductDetailPage({
                     </span>
                   </div>
                   <div className="pt-2 border-t border-slate-200/60 flex flex-wrap gap-x-4 gap-y-1 font-medium">
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/projects/production`}
                       className="text-primary hover:underline inline-flex items-center gap-1 font-semibold"
                     >
                       <span>{isEn ? "Factory Production Documentation" : "Dokumentasi Produksi Pabrik"}</span>
                       <ArrowRight className="w-3 h-3 text-accent" aria-hidden="true" />
                     </Link>
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/about`}
                       className="text-slate-700 hover:text-primary hover:underline inline-flex items-center gap-1"
                     >
@@ -248,7 +254,7 @@ export default async function ProductDetailPage({
                         <span className="text-slate-500 block text-[11px] font-medium mb-0.5">
                           {spec.label}
                         </span>
-                        <span className="font-semibold text-slate-900 block truncate">
+                        <span className="font-semibold text-slate-900 block break-words">
                           {spec.value}
                         </span>
                       </div>
@@ -256,6 +262,11 @@ export default async function ProductDetailPage({
                   </div>
                 </div>
 
+                <p className="text-sm leading-relaxed text-slate-700">{quantityHint}</p>
+                <div className="flex flex-wrap gap-x-5 text-sm font-semibold text-primary underline underline-offset-4">
+                  <a className="inline-flex min-h-11 items-center" href="#product-specs">{isEn ? "Full specifications" : "Spesifikasi lengkap"}</a>
+                  {byArea && <Link prefetch={false} className="inline-flex min-h-11 items-center" href={`/${currentLang}/harga-paving-block#estimasi-material`}>{isEn ? "Estimate starting material costs" : "Hitung biaya awal material"}</Link>}
+                </div>
                 {/* Primary CTA Buttons */}
                 <div className="flex flex-col sm:flex-row gap-3 pt-2">
                   <a
@@ -267,7 +278,7 @@ export default async function ProductDetailPage({
                     <Phone className="w-4 h-4 mr-2" aria-hidden="true" />
                     {orderCtaLabel}
                   </a>
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/jasa-pemasangan-paving-block`}
                     className="inline-flex items-center justify-center bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-5 sm:px-6 py-3.5 rounded-xl font-semibold text-xs sm:text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading min-h-[44px]"
                   >
@@ -283,7 +294,7 @@ export default async function ProductDetailPage({
         {/* =========================================================================
             TECHNICAL SPECIFICATIONS SECTION
            ========================================================================= */}
-        <section className="py-14 sm:py-18 lg:py-24 border-b border-stone-200/60 bg-surface">
+        <section id="product-specs" className="scroll-mt-28 py-14 sm:py-18 lg:py-24 border-b border-stone-200/60 bg-surface">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <ScrollReveal className="text-center max-w-2xl mx-auto mb-10">
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-primary font-heading block mb-2">
@@ -353,18 +364,18 @@ export default async function ProductDetailPage({
                 </div>
 
                 <div className="pt-6 mt-6 border-t border-slate-200/80">
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/jasa-pemasangan-paving-block`}
                     className="inline-flex items-center text-xs sm:text-sm font-bold text-primary hover:text-primary-hover font-heading uppercase tracking-wide transition-colors"
                   >
                     <span>{installationLabel}</span>
                     <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                   </Link>
-                  <Link
-                    href={"/" + currentLang + "/harga-paving-block"}
+                  <Link prefetch={false}
+                    href={byArea ? "/" + currentLang + "/harga-paving-block" : "/" + currentLang + "/products"}
                     className="mt-3 inline-flex items-center text-xs sm:text-sm font-bold text-slate-700 hover:text-primary font-heading uppercase tracking-wide transition-colors"
                   >
-                    <span>{isEn ? "View Price per m² & Unit Guide" : "Lihat Harga per m² & Satuan"}</span>
+                    <span>{byArea ? (isEn ? "Material pricing guide" : "Panduan harga material") : (isEn ? "Compare catalogue models" : "Bandingkan model di katalog")}</span>
                     <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                   </Link>
                 </div>
@@ -395,7 +406,7 @@ export default async function ProductDetailPage({
                 </div>
 
                 <div className="pt-6 mt-6 border-t border-slate-200/80">
-                  <Link
+                  <Link prefetch={false}
                     href={`/${currentLang}/area-layanan`}
                     className="inline-flex items-center text-xs sm:text-sm font-bold text-slate-700 hover:text-primary font-heading uppercase tracking-wide transition-colors"
                   >
@@ -435,7 +446,7 @@ export default async function ProductDetailPage({
                   <Phone className="w-4 h-4 mr-2" aria-hidden="true" />
                   {orderCtaLabel}
                 </a>
-                <Link
+                <Link prefetch={false}
                   href={`/${currentLang}/products`}
                   className="w-full sm:w-auto inline-flex items-center justify-center bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 sm:px-8 py-3.5 rounded-xl font-semibold text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent font-heading min-h-[44px]"
                 >
@@ -461,7 +472,7 @@ export default async function ProductDetailPage({
                     {relatedTitle}
                   </h2>
                 </div>
-                <Link
+                <Link prefetch={false}
                   href={`/${currentLang}/products`}
                   className="inline-flex items-center text-xs font-bold text-slate-700 hover:text-primary font-heading uppercase tracking-wide transition-colors"
                 >
@@ -477,7 +488,7 @@ export default async function ProductDetailPage({
                     delay={idx * 0.04}
                     className="bg-white rounded-xl overflow-hidden border border-slate-200/80 hover:border-accent hover:shadow-md transition-all duration-300 flex flex-col group"
                   >
-                    <Link
+                    <Link prefetch={false}
                       href={`/${currentLang}/products/${rel.slug}`}
                       className="block relative aspect-[3/2] w-full bg-slate-100 overflow-hidden"
                     >
@@ -507,7 +518,7 @@ export default async function ProductDetailPage({
                         </p>
                       </div>
 
-                      <Link
+                      <Link prefetch={false}
                         href={`/${currentLang}/products/${rel.slug}`}
                         className="inline-flex items-center text-xs font-bold text-primary group-hover:text-primary-hover font-heading uppercase tracking-wider pt-2 border-t border-slate-100"
                       >

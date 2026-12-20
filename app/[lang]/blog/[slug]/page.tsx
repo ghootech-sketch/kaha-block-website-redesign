@@ -266,6 +266,17 @@ export default async function BlogPostPage({
           </div>
         </aside>
 
+        {["panduan-memilih-paving-block-hunian-proyek", "mutu-beton-k250-k300-k400-paving-block"].includes(post.slug) && (
+          <aside className="mb-5 border-l-4 border-primary pl-4 text-sm leading-relaxed text-slate-700">
+            <strong>{isEn ? "Related guide" : "Panduan terkait"}</strong>{" · "}
+            {post.slug === "panduan-memilih-paving-block-hunian-proyek" ? (
+              <Link prefetch={false} className="underline underline-offset-4" href={`/${currentLang}/blog/mutu-beton-k250-k300-k400-paving-block`}>{isEn ? "Compare K-250, K-300 and K-400 concrete grades" : "Bandingkan mutu beton K-250, K-300, dan K-400"}</Link>
+            ) : (
+              <Link prefetch={false} className="underline underline-offset-4" href={`/${currentLang}/blog/panduan-memilih-paving-block-hunian-proyek`}>{isEn ? "Choose a paving model for your project" : "Pilih model paving sesuai kebutuhan rumah atau proyek"}</Link>
+            )}
+          </aside>
+        )}
+
         {(post.slug.startsWith("harga-paving-block-conblock-") || ["mutu-beton-k250-k300-k400-paving-block", "topi-uskup-pengunci-paving-block-jalan-lingkungan", "jasa-pasang-paving-block-biaya-borongan-checklist-proyek", "persiapan-sebelum-pemasangan-paving-block", "perbedaan-ketebalan-paving-block-6cm-8cm-10cm", "paving-block-ramah-lingkungan-resapan-air", "paving-block-parkir-pergudangan-kawasan-industri", "cara-merencanakan-kebutuhan-paving-block"].includes(post.slug)) && (
           <aside className="mb-8 rounded-xl border border-slate-200 bg-white p-5">
             <p className="font-semibold text-slate-900">{isEn ? "Planning to buy or install paving blocks?" : "Butuh material atau pemasangan paving block?"}</p>
