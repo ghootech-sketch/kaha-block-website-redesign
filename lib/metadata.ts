@@ -185,7 +185,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaTangerang: {
     path: "/area-layanan/tangerang",
     id: {
-      title: "Jual Paving Block Tangerang & Jasa Pasang | Kaha Block",
+      title: "Pabrik Paving Block Cisauk, Tangerang | Kaha Block",
       description:
         "Jual paving block Tangerang dari pabrik Cisauk. Cek harga mulai Rp90.000/m² untuk material, stok dan jasa pasang. Gratis kirim dan penurunan Jabodetabek.",
     },
@@ -198,9 +198,9 @@ const PAGE_META: Record<string, PageMetaConfig> = {
   areaBekasi: {
     path: "/area-layanan/bekasi",
     id: {
-      title: "Jual Paving Block Bekasi & Jasa Pasang | Kaha Block",
+      title: "Jual & Jasa Pasang Paving Block Bekasi | Kaha Block",
       description:
-        "Jual paving block Bekasi, Cikarang dan Tambun langsung dari pabrik Cisauk. Cek stok, harga material dan estimasi jasa pasang. Gratis kirim Jabodetabek.",
+        "Jasa pasang paving block di Bekasi, Tambun, dan Cikarang untuk rumah, gudang, dan area parkir. Pilih upah pasang saja atau borongan dengan material dari Cisauk.",
     },
     en: {
       title: "Paving Block Supplier Bekasi & Installation | KAHA BLOCK",
@@ -213,7 +213,7 @@ const PAGE_META: Record<string, PageMetaConfig> = {
     id: {
       title: "Jual Paving Block Depok & Jasa Pasang | Kaha Block",
       description:
-        "Jual paving block Depok mulai Rp90.000/m² untuk material. Pengiriman dari pabrik Cisauk, gratis kirim dan penurunan Jabodetabek. Jasa pasang tersedia.",
+        "Paving block Depok untuk carport, halaman, dan jalan masuk. Hitung biaya material mulai Rp90.000/m² dari pabrik Cisauk atau minta estimasi pemasangan.",
     },
     en: {
       title: "Paving Block Supplier Depok & Installation | KAHA BLOCK",

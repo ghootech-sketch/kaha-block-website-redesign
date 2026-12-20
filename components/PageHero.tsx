@@ -21,13 +21,13 @@ export default function PageHero({
   variant = "default",
   compactMobile = false,
 }: PageHeroProps) {
-  const common = { unoptimized: variant === "sales", alt: "", fill: true, priority: true, className: "object-cover object-center" };
+  const common = { sizes: "100vw", alt: "", fill: true, priority: true, className: "object-cover object-center" };
   const {
     props: { srcSet: desktopSrcSet },
   } = getImageProps({ ...common, src: "/images/hero/hero-main.webp" });
-  const mobileSource = variant === "sales" ? "/images/hero/hero-mobile-sales.webp" : "/images/hero/hero-mobile.webp";
+  const mobileSource = "/images/hero/hero-mobile.webp";
   const { props: mobileProps } = getImageProps({ ...common, src: mobileSource });
-  const mobileFallbackSrc = variant === "sales" ? mobileSource : "/_next/image?url=%2Fimages%2Fhero%2Fhero-mobile.webp&w=750&q=75";
+  const mobileFallbackSrc = mobileProps.src;
 
   return (
     <>
@@ -36,7 +36,6 @@ export default function PageHero({
         rel="preload"
         as="image"
         media="(max-width: 767px)"
-        href={variant === "sales" ? mobileSource : undefined}
         imageSrcSet={mobileProps.srcSet}
         imageSizes="100vw"
         fetchPriority="high"
@@ -45,7 +44,6 @@ export default function PageHero({
         rel="preload"
         as="image"
         media="(min-width: 768px)"
-        href={variant === "sales" ? "/images/hero/hero-main.webp" : undefined}
         imageSrcSet={desktopSrcSet}
         imageSizes="100vw"
         fetchPriority="high"

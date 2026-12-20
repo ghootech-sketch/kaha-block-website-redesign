@@ -65,6 +65,9 @@ export default async function Products({
 
       >
         <SalesHeroActions lang={currentLang} topic="products" />
+        <Link prefetch={false} href={`/${currentLang}/harga-paving-block#estimasi-material`} className="mt-2 inline-flex min-h-11 items-center font-semibold text-white underline underline-offset-4">
+          {currentLang === "id" ? "Hitung harga paving block per m² sesuai luas proyek" : "Calculate material costs by project area"}
+        </Link>
       </PageHero>
       {/* =========================================================================
           2. PRODUCT GRID SECTION (Surface Background)
@@ -93,7 +96,6 @@ export default async function Products({
                     className="relative aspect-[4/3] max-h-[180px] w-full bg-stone-100 overflow-hidden block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     <Image
-                      unoptimized
                       src={product.image}
                       alt={`${dict.imageAltPrefix} ${product.name}`}
                       fill

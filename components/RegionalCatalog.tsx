@@ -34,7 +34,7 @@ export default function RegionalCatalog({ lang, regionName }: { lang: Locale; re
         <p className="mt-5 text-sm text-slate-700"><strong>{isEn ? "Material starts from " : "Harga material mulai "}{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong>{" "}{BUSINESS_FACTS.pricing.scope[lang]}</p>
         <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
           <Link prefetch={false} href={`/${lang}/products`} className="rounded-lg border border-slate-200 bg-white px-4 py-3 text-primary">{isEn ? "Full catalogue and curbs" : "Katalog lengkap & kanstein"}</Link>
-          <Link prefetch={false} href={`/${lang}/harga-paving-block`} className="rounded-lg bg-primary px-4 py-3 text-white">{isEn ? "Estimate material cost" : "Hitung estimasi material"}</Link>
+          <Link prefetch={false} href={`/${lang}/harga-paving-block#estimasi-material`} className="rounded-lg bg-primary px-4 py-3 text-white">{isEn ? "Estimate material cost" : "Hitung estimasi material"}</Link>
           <Link prefetch={false} href={`/${lang}/jasa-pemasangan-paving-block#estimasi-pemasangan`} className="rounded-lg border border-slate-200 bg-white px-4 py-3 text-primary">{isEn ? "Installation quotation" : "Penawaran jasa pasang"}</Link>
         </div>
       </div>

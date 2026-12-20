@@ -45,6 +45,29 @@ export default function RegionalPageTemplate({
 
   const regionName = slug === "jakarta" ? "DKI Jakarta" : slug.charAt(0).toUpperCase() + slug.slice(1);
   const priorityCity = true;
+  const localGuide = lang === "id" ? ({
+    tangerang: {
+      title: "Beli paving block langsung dari pabrik Cisauk, Tangerang",
+      text: "Untuk pengambilan di Jalan Cibadak No. 7, Suradita, konfirmasikan stok, jumlah, dan jadwal muat sebelum berangkat. Untuk pengiriman ke Kota Tangerang, Tangerang Selatan, atau Kabupaten Tangerang, sertakan kecamatan dan titik bongkar.",
+      action: "Lihat proses produksi di Cisauk",
+      path: "/projects/production",
+    },
+    bekasi: {
+      title: "Jasa pasang paving block di Bekasi dan Cikarang",
+      text: "Untuk halaman gudang atau area parkir, pisahkan luas jalur truk dari area kendaraan ringan. Sertakan foto permukaan lama, akses kendaraan, dan jam bongkar yang diizinkan. Jika material sudah tersedia, minta rincian upah pasang dan persiapan lahan saja.",
+      action: "Minta estimasi pemasangan di Bekasi",
+      path: "/jasa-pemasangan-paving-block#estimasi-pemasangan",
+    },
+    depok: {
+      title: "Hitung kebutuhan paving block untuk rumah di Depok",
+      text: "Untuk carport 3 × 5 m dan jalan masuk 1 × 4 m yang tidak tumpang tindih, luas bersihnya 19 m². Masukkan angka itu ke kalkulator sebelum menambahkan cadangan potongan. Jika truk tidak bisa masuk gang, sertakan jarak dari titik bongkar ke rumah saat meminta penawaran.",
+      action: "Hitung anggaran material untuk rumah di Depok",
+      path: "/harga-paving-block#estimasi-material",
+    },
+    jakarta: null,
+    bogor: null,
+  } as const)[slug] : null;
+
   const purchaseContext = slug === "tangerang"
     ? (isEn ? "Our physical factory is in Cisauk, Tangerang Regency. Confirm pickup or delivery arrangements before ordering." : "Pabrik fisik berada di Cisauk, Kabupaten Tangerang. Konfirmasi jadwal pengambilan atau pengiriman sebelum memesan.")
     : slug === "jakarta"
@@ -154,14 +177,15 @@ export default function RegionalPageTemplate({
               {isEn ? "Check Price & Stock" : "Cek Harga & Stok via WhatsApp"}
             </a>
             <p className="text-xs text-slate-200">{BUSINESS_FACTS.pricing.scope[lang]}</p>
+            {localGuide && <Link prefetch={false} className="inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4" href={"/id" + localGuide.path}>{localGuide.action}</Link>}
           </div>
         )}
       </PageHero>
 
       <section aria-labelledby="regional-buying-guide" className="bg-white border-b border-stone-200 py-8 sm:py-10">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h2 id="regional-buying-guide" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{isEn ? `Ordering paving blocks for ${regionName}` : `Cara membeli paving block untuk ${regionName}`}</h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed">{purchaseContext}</p>
+            <h2 id="regional-buying-guide" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{localGuide?.title ?? (isEn ? `Ordering paving blocks for ${regionName}` : `Cara membeli paving block untuk ${regionName}`)}</h2>
+            <p className="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed">{localGuide?.text ?? purchaseContext}</p>
             <nav aria-label={isEn ? "Project area" : "Wilayah proyek"} className="mt-4 flex flex-wrap gap-2">
               {data.subregions.map((sub, idx) => (
                 <a key={sub.name} href={`#${REGIONAL_SUBAREA_IDS[slug][idx]}`} className="rounded-full border border-slate-200 bg-surface px-3 py-2 text-xs sm:text-sm font-semibold text-primary hover:underline">{sub.name}</a>
@@ -169,7 +193,7 @@ export default function RegionalPageTemplate({
             </nav>
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
               <Link href={`/${lang}/products`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Compare models & specifications" : "Bandingkan model & spesifikasi paving"}</Link>
-              <Link href={`/${lang}/harga-paving-block`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : `Cek harga paving block per m² untuk ${regionName}`}</Link>
+              <Link href={`/${lang}/harga-paving-block#estimasi-material`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "Calculate material cost per m²" : `Cek harga paving block per m² untuk ${regionName}`}</Link>
               <Link href={`/${lang}/projects/production`} className="rounded-xl border border-slate-200 p-4 font-semibold text-primary hover:underline">{isEn ? "See the Cisauk factory" : "Lihat pabrik paving block di Cisauk"}</Link>
             </div>
             <p className="mt-4 text-sm text-slate-700"><strong>{BUSINESS_FACTS.pricing.materialStartingPriceDisplay[lang]}*</strong>{" — "}{BUSINESS_FACTS.pricing.scope[lang]}{" "}{BUSINESS_FACTS.operations.deliveryPolicy.freeDeliveryAndOffloading[lang]}</p>
@@ -372,7 +396,7 @@ export default function RegionalPageTemplate({
                 </p>
                 <div className="mt-3 flex flex-wrap gap-x-3 gap-y-2 text-xs font-semibold">
                   <a href="#pilihan-produk" className="text-primary underline">{isEn ? "Choose products" : "Pilih produk"}</a>
-                  <Link prefetch={false} href={`/${lang}/harga-paving-block`} className="text-primary underline">{isEn ? "Material cost" : "Harga material"}</Link>
+                  <Link prefetch={false} href={`/${lang}/harga-paving-block#estimasi-material`} className="text-primary underline">{isEn ? "Material cost" : "Harga material"}</Link>
                   <Link prefetch={false} href={`/${lang}/jasa-pemasangan-paving-block#estimasi-pemasangan`} className="text-primary underline">{isEn ? "Installation quote" : "Estimasi jasa pasang"}</Link>
                 </div>
               </div>
