@@ -293,7 +293,7 @@ export default function Navbar({
             />
             <button
               type="button"
-              onClick={() => setIsOpen(!isOpen)}
+              onClick={() => { setMobileProjectsOpen(false); setIsOpen(!isOpen); }}
               className="inline-flex items-center justify-center w-11 h-11 min-w-[44px] min-h-[44px] p-2 rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent text-white hover:text-accent hover:bg-white/10 active:bg-white/20"
               aria-expanded={isOpen}
               aria-controls="mobile-menu"
@@ -318,8 +318,7 @@ export default function Navbar({
       </div>
 
       {/* Mobile Dropdown Menu */}
-      {isOpen && (
-        <div
+      <div hidden={!isOpen}
           className="xl:hidden shadow-xl mobile-menu-enter border-t border-white/10 bg-black/95 backdrop-blur-none"
           id="mobile-menu"
         >
@@ -402,8 +401,7 @@ export default function Navbar({
               </a>
             </div>
           </div>
-        </div>
-      )}
+      </div>
     </nav>
   );
 }

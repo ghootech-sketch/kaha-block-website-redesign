@@ -105,3 +105,17 @@ h1, h2, h3, h4, h5, h6 {
     animation: kaha-reveal-motion 0.45s ease-out;
   }
 }
+
+/* Small copy on light home sections needs stronger contrast. */
+:where(#clients-partners-section, #solutions-by-area-section, #gallery-preview-section, #google-reviews-section, #benefits-payment-section) :is(.text-slate-500, .text-slate-400) {
+  color: #475569;
+}
+#ordering-process-section .bg-white.text-accent:not(.group:hover *) {
+  color: #806415;
+}
+main a.bg-\[\#25D366\].text-white.inline-flex {
+  background-color: #15733a;
+}
+main a.bg-\[\#25D366\].text-white.inline-flex:hover {
+  background-color: #14532d;
+}

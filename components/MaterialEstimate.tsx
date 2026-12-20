@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { BUSINESS_FACTS } from "@/lib/business-facts";
 import { appendWebsiteSourceMarker } from "@/lib/whatsapp-constants";
 import type { Locale } from "@/lib/dictionary";
@@ -17,7 +17,8 @@ export default function MaterialEstimate({ lang }: { lang: Locale }) {
   const [scope, setScope] = useState(en ? "Material only" : "Material saja");
   const size = Number(area);
   const valid = area.trim() !== "" && Number.isFinite(size) && size >= 0.01 && Number.isFinite(size * BUSINESS_FACTS.pricing.materialStartingPricePerM2);
-  const format = (value: number) => "Rp" + new Intl.NumberFormat(en ? "en-US" : "id-ID", { maximumFractionDigits: 0 }).format(value);
+  const currency = useMemo(() => new Intl.NumberFormat(en ? "en-US" : "id-ID", { maximumFractionDigits: 0 }), [en]);
+  const format = (value: number) => "Rp" + currency.format(value);
   const total = valid ? format(size * BUSINESS_FACTS.pricing.materialStartingPricePerM2) : "—";
   const message = en
     ? ["Hello Kaha Block, please quote paving blocks for my project.", "Area: " + (valid ? area + " m²" : "To be confirmed"), "Location: " + (location.trim() || "To be confirmed"), "Model: " + (model || "Please advise"), "Thickness / grade: " + (specification.trim() || "Please advise"), "Scope: " + scope]

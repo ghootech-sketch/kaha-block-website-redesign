@@ -53,7 +53,7 @@ export default function FactoryVideoCard({
             type="button"
             onClick={handlePlay}
             className="absolute inset-0 w-full h-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 text-left"
-            aria-label={accessibleLabel}
+            aria-label={tag && title ? `${tag} ${title} — ${accessibleLabel}` : accessibleLabel}
           >
             <Image
               src={posterSrc}

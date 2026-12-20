@@ -43,7 +43,7 @@ export default function LanguageSwitcher({
       <Link
         href={getTargetUrl("id")}
         aria-current={currentLang === "id" ? "true" : undefined}
-        aria-label="Switch to Indonesian language"
+        aria-label="ID — Switch to Indonesian language"
         className={`px-3 py-1.5 text-xs sm:text-sm rounded-lg font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent min-w-[44px] min-h-[44px] flex items-center justify-center ${
           currentLang === "id"
             ? isDark
@@ -67,7 +67,7 @@ export default function LanguageSwitcher({
       <Link
         href={getTargetUrl("en")}
         aria-current={currentLang === "en" ? "true" : undefined}
-        aria-label="Switch to English language"
+        aria-label="EN — Switch to English language"
         className={`px-3 py-1.5 text-xs sm:text-sm rounded-lg font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent min-w-[44px] min-h-[44px] flex items-center justify-center ${
           currentLang === "en"
             ? isDark
