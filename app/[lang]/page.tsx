@@ -6,7 +6,7 @@ import { constructPageMetadata } from "@/lib/metadata";
 import { PRODUCT_KEY_TO_SLUG } from "@/lib/products-data";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image, { getImageProps } from "next/image";
+import Image from "next/image";
 import { preload } from "react-dom";
 import dynamic from "next/dynamic";
 import { Reveal, RevealGroup } from "@/components/ScrollReveal";
@@ -109,27 +109,18 @@ export default async function Home({
     },
   ];
 
-  const common = { alt: "", fill: true, priority: true, className: "object-cover object-center" };
-  const {
-    props: { srcSet: desktopSrcSet },
-  } = getImageProps({ ...common, src: HERO_MAIN_IMAGE });
-  const { props: mobileProps } = getImageProps({ ...common, src: HERO_MOBILE_IMAGE });
-  const mobileFallbackSrc = "/_next/image?url=%2Fimages%2Fhero%2Fhero-mobile.webp&w=750&q=75";
-  const desktopFallbackSrc = "/_next/image?url=%2Fimages%2Fhero%2Fhero-main.webp&w=1920&q=75";
+  const mobileFallbackSrc = HERO_MOBILE_IMAGE;
+  const desktopFallbackSrc = HERO_MAIN_IMAGE;
 
   // Early Responsive LCP Preload via React DOM Resource Preloading
   preload(mobileFallbackSrc, {
     as: "image",
     media: "(max-width: 767px)",
-    imageSrcSet: mobileProps.srcSet,
-    imageSizes: "100vw",
     fetchPriority: "high",
   });
   preload(desktopFallbackSrc, {
     as: "image",
     media: "(min-width: 768px)",
-    imageSrcSet: desktopSrcSet,
-    imageSizes: "100vw",
     fetchPriority: "high",
   });
 
@@ -154,17 +145,14 @@ export default async function Home({
              ======================================================================= */}
           <div className="absolute inset-0 z-0 pointer-events-none select-none">
             <picture className="block w-full h-full">
-              <source media="(min-width: 768px)" sizes="100vw" srcSet={desktopSrcSet} />
+              <source media="(min-width: 768px)" srcSet={desktopFallbackSrc} />
               <img
-                alt={mobileProps.alt}
+                alt=""
                 aria-hidden="true"
-                srcSet={mobileProps.srcSet}
-                sizes="100vw"
                 src={mobileFallbackSrc}
                 fetchPriority="high"
                 loading="eager"
                 decoding="sync"
-                style={mobileProps.style}
                 className="object-cover object-center w-full h-full"
               />
             </picture>
@@ -334,7 +322,7 @@ export default async function Home({
                     },
                   ].map((cat, idx, arr) => (
                     <span key={cat.label} className="inline-flex items-center">
-                      <Link
+                      <Link prefetch={false}
                         href={cat.href}
                         className="hover:text-accent text-slate-300/90 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent py-0.5"
                       >
@@ -530,7 +518,7 @@ export default async function Home({
                       className={`${colSpanClass} group flex flex-col h-full`}
                     >
                       {/* Visual Image */}
-                      <Link
+                      <Link prefetch={false}
                         href={productDetailUrl}
                         className="relative aspect-[4/3] w-full overflow-hidden bg-stone-100 mb-5 flex items-center justify-center block focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                       >
@@ -554,7 +542,7 @@ export default async function Home({
                         <div className="flex items-center space-x-2 mb-3">
                           <span className="w-4 h-px bg-accent" aria-hidden="true" />
                           <h3 className="text-xl font-medium font-heading text-slate-900">
-                            <Link
+                            <Link prefetch={false}
                               href={productDetailUrl}
                               className="hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                             >
@@ -571,7 +559,7 @@ export default async function Home({
 
                       {/* Card Action Link */}
                       <div className="mt-auto pl-6 ml-2">
-                        <Link
+                        <Link prefetch={false}
                           href={productDetailUrl}
                           className="inline-flex items-center text-[10px] uppercase tracking-widest font-bold text-slate-900 hover:text-primary transition-colors group/link focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent"
                         >
@@ -741,7 +729,7 @@ export default async function Home({
                         {item.desc}
                       </p>
 
-                      <Link
+                      <Link prefetch={false}
                         href={item.id === "industrial" ? `/${currentLang}/blog/paving-block-parkir-pergudangan-kawasan-industri` : item.href}
                         className="inline-flex items-center text-[11px] uppercase tracking-widest font-bold text-slate-900 hover:text-primary transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent mt-auto"
                       >
@@ -920,7 +908,7 @@ export default async function Home({
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5" aria-hidden="true" />
                       </Link>
                       {[{ slug: "tangerang", name: "Tangerang" }, { slug: "depok", name: "Depok" }, { slug: "jakarta", name: "Jakarta" }, { slug: "bekasi", name: "Bekasi" }, { slug: "bogor", name: "Bogor" }].map((area) => (
-                        <Link key={area.slug} href={`/${currentLang}/area-layanan/${area.slug}`} className="inline-flex items-center min-h-[36px] text-slate-300 hover:text-white underline underline-offset-4">
+                        <Link prefetch={false} key={area.slug} href={`/${currentLang}/area-layanan/${area.slug}`} className="inline-flex items-center min-h-[36px] text-slate-300 hover:text-white underline underline-offset-4">
                           {currentLang === "id" ? `Paving Block ${area.name}` : `Paving blocks for ${area.name}`}
                         </Link>
                       ))}
