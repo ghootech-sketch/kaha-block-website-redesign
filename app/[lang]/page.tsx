@@ -224,7 +224,7 @@ export default async function Home({
                   <Phone className="w-4 h-4 mr-2.5 text-dark fill-dark/20 flex-shrink-0" aria-hidden="true" />
                   <span>
                     {currentLang === "id"
-                      ? "CEK HARGA & STOK"
+                      ? "HARGA & STOK VIA WA"
                       : "CHECK PRICE & STOCK"}
                   </span>
                   <ArrowRight className="w-4 h-4 ml-2.5 text-dark group-hover:translate-x-1 transition-transform flex-shrink-0" aria-hidden="true" />
@@ -245,7 +245,7 @@ export default async function Home({
               </div>
               <p className="text-[11px] sm:text-xs text-slate-300/90 font-sans mb-5 lg:mb-6 -mt-1">
                 {currentLang === "id"
-                  ? "Untuk pengecekan lebih cepat, cukup siapkan lokasi proyek + perkiraan luas area."
+                  ? "Kirim lokasi dan perkiraan luas via WhatsApp. Belum tahu luasnya? Kirim ukuran panjang dan lebar."
                   : "For a faster check, simply prepare your project location + estimated area."}
               </p>
 

@@ -196,6 +196,17 @@ export default function RegionalPageTemplate({
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <h2 id="regional-buying-guide" className="text-xl sm:text-2xl font-bold font-heading text-slate-900">{localGuide?.title ?? (isEn ? `Ordering paving blocks for ${regionName}` : `Cara membeli paving block untuk ${regionName}`)}</h2>
             <p className="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed">{localGuide?.text ?? purchaseContext}</p>
+            {slug === "tangerang" && !isEn && (
+              <div className="mt-5 max-w-3xl">
+                <h3 className="text-lg font-bold text-slate-900">Persiapan pengiriman paving ke BSD, Pagedangan, dan Serpong</h3>
+                <p className="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Jika proyek berada di dalam klaster, cek jam masuk truk dan batas kendaraan dari pengelola sebelum memesan. Sertakan foto akses dari gerbang hingga titik bongkar. Untuk carport, ukur panjang dan lebar bidang lalu tandai saluran air atau bak kontrol yang harus tetap bisa dibuka.
+                </p>
+                <p className="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Bandingkan kondisi lahan Anda dengan <Link href="/id/projects" className="font-semibold text-primary underline">dokumentasi persiapan lahan dan pemasangan</Link>. Sebutkan apakah Anda memerlukan material saja atau sekaligus jasa pasang agar rincian biaya sesuai kebutuhan.
+                </p>
+              </div>
+            )}
             <nav aria-label={isEn ? "Project area" : "Wilayah proyek"} className="mt-4 flex flex-wrap gap-2">
               {data.subregions.map((sub, idx) => (
                 <a key={sub.name} href={`#${REGIONAL_SUBAREA_IDS[slug][idx]}`} className="rounded-full border border-slate-200 bg-surface px-3 py-2 text-xs sm:text-sm font-semibold text-primary hover:underline">{sub.name}</a>
