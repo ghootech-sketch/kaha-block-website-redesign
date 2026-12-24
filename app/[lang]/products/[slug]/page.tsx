@@ -1,3 +1,4 @@
+import StockStamp from "@/components/StockStamp";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -79,9 +80,12 @@ export default async function ProductDetailPage({
         <JsonLd page="productDetail" lang={currentLang} product={product} />
         <main className="min-h-screen bg-surface pt-32 pb-20">
           <section className="mx-auto max-w-3xl px-6 text-center">
-            <h1 className="font-heading text-3xl sm:text-4xl font-bold text-slate-900">{isEn ? "Product temporarily unavailable" : "Produk sementara tidak tersedia"}</h1>
-            <p className="mt-3 font-semibold text-slate-900">{product.name}</p>
-            <p className="mt-5 text-slate-700">{isEn ? "This model is currently not offered by Kaha Block. Explore our current catalogue for other models." : "Model ini sementara tidak ditawarkan oleh Kaha Block. Silakan lihat katalog produk yang tersedia saat ini untuk pilihan lain."}</p>
+            <h1 className="font-heading text-3xl sm:text-4xl font-bold text-slate-900">{product.name}</h1>
+            <div className="relative mx-auto mt-6 aspect-[4/3] max-w-md overflow-hidden rounded-xl border border-slate-200 bg-stone-100">
+              <Image src={product.image} alt={product.imageAlt} fill sizes="(max-width: 480px) 100vw, 448px" className="object-contain p-4" />
+              <StockStamp lang={currentLang} />
+            </div>
+            <p className="mt-5 text-slate-700">{isEn ? "This model is currently out of stock. Browse the catalogue for available alternatives." : "Stok model ini sedang habis. Lihat katalog untuk pilihan paving yang tersedia."}</p>
             <Link href={`/${currentLang}/products`} className="mt-8 inline-flex min-h-12 items-center rounded-xl bg-[#166534] px-6 py-3 font-bold text-white">{isEn ? "View current catalogue" : "Lihat katalog produk tersedia"}</Link>
           </section>
         </main>

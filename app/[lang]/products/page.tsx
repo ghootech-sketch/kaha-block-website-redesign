@@ -1,8 +1,9 @@
+import StockStamp from "@/components/StockStamp";
 import ColorLandingLink from "@/components/ColorLandingLink";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { dictionaries, isValidLocale, Locale } from "@/lib/dictionary";
 import { constructPageMetadata } from "@/lib/metadata";
-import { getAllProducts } from "@/lib/products-data";
+import { getAllProducts, isProductOnHold } from "@/lib/products-data";
 import { BUSINESS_FACTS } from "@/lib/business-facts";
 import { notFound } from "next/navigation";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -39,7 +40,7 @@ export default async function Products({
   }
   const currentLang = lang as Locale;
   const dict = dictionaries[currentLang].products;
-  const products = getAllProducts(currentLang);
+  const products = getAllProducts(currentLang, true);
   const productFaqs = [...dict.faq.items];
   if (currentLang === "id") productFaqs.unshift({
     q: "Bagaimana memilih tempat jual paving block terdekat?",
@@ -82,6 +83,7 @@ export default async function Products({
             {products.map((product) => {
               const productDetailUrl = `/${currentLang}/products/${product.slug}`;
               const anchorId = product.anchorId;
+              const outOfStock = isProductOnHold(product.slug);
 
               return (
                 <ScrollReveal
@@ -104,6 +106,7 @@ export default async function Products({
                       sizes="(max-width: 379px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
                       className="object-contain p-3 sm:p-4 group-hover:scale-[1.03] transition-transform duration-500"
                     />
+                    {outOfStock && <StockStamp lang={currentLang} />}
                     <div className="absolute top-2 right-2 bg-accent text-slate-900 px-2 py-1 rounded-md text-[10px] font-mono font-bold shadow-xs">
                       {product.badge}
                     </div>
@@ -159,7 +162,7 @@ export default async function Products({
                         <span>{dict.detailsLabel}</span>
                         <ArrowRight className="w-3.5 h-3.5 ml-1.5 text-accent" aria-hidden="true" />
                       </Link>
-                      <a 
+                      {!outOfStock && (<a 
                         id={`catalog-product-whatsapp-${product.slug}`}
                         href={getWhatsAppUrl("primary", `product:${product.name}`, currentLang)} 
                         target="_blank" 
@@ -168,7 +171,7 @@ export default async function Products({
                       >
                         <Phone className="w-3.5 h-3.5 mr-1.5 shrink-0" aria-hidden="true" />
                         {dict.orderCta}
-                      </a>
+                      </a>)}
                     </div>
                   </div>
                 </ScrollReveal>

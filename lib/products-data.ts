@@ -792,7 +792,7 @@ export function getProductData(slug: string, lang: Locale = "id", includeHeld = 
   return lang === "en" ? PRODUCTS_DATA_EN[normalizedSlug] : PRODUCTS_DATA_ID[normalizedSlug];
 }
 
-export function getAllProducts(lang: Locale = "id"): ProductData[] {
+export function getAllProducts(lang: Locale = "id", includeHeld = false): ProductData[] {
   const dataset = lang === "en" ? PRODUCTS_DATA_EN : PRODUCTS_DATA_ID;
-  return PRODUCT_SLUGS.filter(slug => !isProductOnHold(slug)).map((slug) => dataset[slug]);
+  return PRODUCT_SLUGS.filter(slug => includeHeld || !isProductOnHold(slug)).map((slug) => dataset[slug]);
 }
